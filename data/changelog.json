@@ -1,48 +1,85 @@
 {
-  "updatedAt": "2026-11-28T03:54:25.267Z",
-  "previousSnapshot": "data/archive/2026-11-27.json",
+  "updatedAt": "2026-11-29T03:02:23.752Z",
+  "previousSnapshot": "data/archive/2026-11-28.json",
   "current": "data/items.json",
   "summary": {
-    "added": 32,
-    "removed": 31,
-    "changed": 4
+    "added": 10,
+    "removed": 12,
+    "changed": 6
   },
   "added": [
     {
-      "id": "pmid-42826761",
-      "titleZh": "Mdivi-1通过CaMK2/Drp1通路调控肌萎缩侧索硬化中的线粒体分裂与功能",
+      "id": "pmid-43106015",
+      "titleZh": "适配体在神经退行性疾病中的应用：适配体-蛋白质相互作用的系统综述与计算分析",
+      "category": "治疗",
+      "priority": "medium",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106015/"
+    },
+    {
+      "id": "pmid-43104057",
+      "titleZh": "神经系统疾病中X染色体的遗传分析",
       "category": "临床试验",
       "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42826761/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104057/"
     },
     {
-      "id": "pmid-43102721",
-      "titleZh": "应对神经退行性疾病的尖端纳米技术方法",
-      "category": "临床试验",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43102721/"
-    },
-    {
-      "id": "pmid-43102653",
-      "titleZh": "衰老驱动的神经退行性变中蛋白质组化学计量失衡：蛋白复合物失衡、翻译应激、细胞状态脆弱性与治疗机会",
-      "category": "临床试验",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43102653/"
-    },
-    {
-      "id": "pmid-43102520",
-      "titleZh": "TDP-43在神经退行性疾病谱系中的作用",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43102520/"
-    },
-    {
-      "id": "pmid-43044226",
-      "titleZh": "卒中后细胞分辨率脑机接口记录的长期稳定性",
+      "id": "epmc-PMC-PMC13812394",
+      "titleZh": "应激颗粒组装是SH-SY5Y神经母细胞瘤细胞产生肿瘤坏死因子α的触发因素",
       "category": "机制",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044226/"
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13812394"
     },
+    {
+      "id": "epmc-PMC-PMC13811929",
+      "titleZh": "生命早期环境神经毒性：点头综合征作为神经发育启动与神经退行性易感的模型",
+      "category": "机制",
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13811929"
+    },
+    {
+      "id": "epmc-PMC-PMC13811939",
+      "titleZh": "使用可解释机器学习复合频谱图方法检测帕金森病的候选声学生物标志物",
+      "category": "生物标志物",
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13811939"
+    },
+    {
+      "id": "pmid-43104715",
+      "titleZh": "肌萎缩侧索硬化中神经丝轻链的个体内波动：对重复测量的意义",
+      "category": "治疗",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104715/"
+    },
+    {
+      "id": "pmid-43104703",
+      "titleZh": "靶向HML-2的联合抗逆转录病毒治疗在肌萎缩侧索硬化中的非随机临床试验",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104703/"
+    },
+    {
+      "id": "epmc-PMC-PMC13812801",
+      "titleZh": "富含麦角硫因的平菇与麦角硫因改善衰老加速倾向1小鼠的运动功能障碍并伴随神经肌肉接头形态的保留",
+      "category": "临床试验",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13812801"
+    },
+    {
+      "id": "epmc-MED-43101951",
+      "titleZh": "血清尿酸与全因及特定原因死亡率的关联：基于英国生物银行和NHANES数据的队列研究",
+      "category": "生物标志物",
+      "priority": "low",
+      "url": "https://doi.org/10.7189/jogh.16.04344"
+    },
+    {
+      "id": "epmc-MED-43100034",
+      "titleZh": "Survival Benefit and Treatment Patterns of Edaravone-Treated People With 肌萎缩侧索硬化症 in the ALS/MND Natural History Consortium.",
+      "category": "治疗",
+      "priority": "medium",
+      "url": "https://doi.org/10.1002/mus.70459"
+    }
+  ],
+  "removed": [
     {
       "id": "epmc-PMC-PMC13810018",
       "titleZh": "磁化率源分离技术：原理、验证与临床转化的叙述性综述",
@@ -126,330 +163,6 @@
       "category": "机制",
       "priority": "low",
       "url": "https://doi.org/10.2169/internalmedicine.7912-26"
-    },
-    {
-      "id": "trial-NCT07082192",
-      "titleZh": "A Study to Evaluate the Efficacy and Safety of Different Doses of CB03-154 in Adult Patients With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07082192"
-    },
-    {
-      "id": "trial-NCT05189106",
-      "titleZh": "Neurodegenerative Alzheimer's Disease and 肌萎缩侧索硬化症 (NADALS) Basket Trial",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05189106"
-    },
-    {
-      "id": "trial-NCT04875416",
-      "titleZh": "Phenotype, Genotype and 生物标志物s 2",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04875416"
-    },
-    {
-      "id": "trial-NCT06172621",
-      "titleZh": "待复核翻译：Spinal Cord Associative Plasticity for ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06172621"
-    },
-    {
-      "id": "trial-NCT07473765",
-      "titleZh": "Virtual Reality for Anxiety Management in Persons With 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07473765"
-    },
-    {
-      "id": "trial-NCT06820008",
-      "titleZh": "Measurement and Impact of Physical Impairment in 肌萎缩侧索硬化症: Use of Digital Technologies - A Precision ALS Project",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06820008"
-    },
-    {
-      "id": "trial-NCT06595212",
-      "titleZh": "待复核翻译：Genetics and Environment iNtersection In the ALS-FTD Spectrum: an Italian Twins Cohort studY With a Multi-Omics Approach",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06595212"
-    },
-    {
-      "id": "trial-NCT05021536",
-      "titleZh": "Phase III Trial of AMX0035 for 肌萎缩侧索硬化症 Treatment",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05021536"
-    },
-    {
-      "id": "trial-NCT06320444",
-      "titleZh": "Non-invasive Spinal, Cortical, and Sensorimotor 生物标志物s in 运动神经元病",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06320444"
-    },
-    {
-      "id": "trial-NCT03377309",
-      "titleZh": "Safety and Tolerability of Perampanel in 肌萎缩侧索硬化症 Patients",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03377309"
-    },
-    {
-      "id": "trial-NCT04960540",
-      "titleZh": "待复核翻译：Multimodal Brain Imaging Study",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04960540"
-    },
-    {
-      "id": "trial-NCT03019419",
-      "titleZh": "Perampanel for Sporadic 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03019419"
-    },
-    {
-      "id": "trial-NCT03338114",
-      "titleZh": "待复核翻译：Study to Evaluate the Safety & Efficacy of FLX-787-ODT to Treat Fasciculations in Tongue and Upper or Lower Extremity Muscles Most Affected in Subjects With ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03338114"
-    },
-    {
-      "id": "trial-NCT01933321",
-      "titleZh": "Effect of Intrathecal Administration of Hematopoietic 干细胞s in Patients With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01933321"
-    },
-    {
-      "id": "trial-NCT00070993",
-      "titleZh": "Creatine for the Treatment of 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00070993"
-    }
-  ],
-  "removed": [
-    {
-      "id": "pmid-42966163",
-      "titleZh": "神经退行性疾病中反应性小胶质细胞和星形胶质细胞的免疫代谢失调：机制见解与治疗意义",
-      "category": "临床试验",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42966163/"
-    },
-    {
-      "id": "pmid-42955216",
-      "titleZh": "重金属诱导的神经炎症与神经退行性变中的小胶质细胞扰动：机制、表型可塑性与治疗前景",
-      "category": "临床试验",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42955216/"
-    },
-    {
-      "id": "pmid-43096161",
-      "titleZh": "肌萎缩侧索硬化症患者的体育锻炼干预：一项系统综述与荟萃分析",
-      "category": "临床试验",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43096161/"
-    },
-    {
-      "id": "pmid-43095897",
-      "titleZh": "将生物标志物与其在肌萎缩侧索硬化临床试验中的使用场景相匹配：多少证据才算足够？",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43095897/"
-    },
-    {
-      "id": "pmid-43085940",
-      "titleZh": "马查多-约瑟夫病伴双上肢肌肉萎缩及广泛肌束颤动：一例病例报告",
-      "category": "遗传",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085940/"
-    },
-    {
-      "id": "epmc-PMC-PMC13802016",
-      "titleZh": "鼻腔微生物群通过鼻-脑轴参与帕金森病从嗅球到脑的病理过程",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13802016"
-    },
-    {
-      "id": "epmc-PMC-PMC13801798",
-      "titleZh": "脂多糖诱导的急性全身性炎症与抑郁样行为及海马EphA4表达增加相关",
-      "category": "生物标志物",
-      "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13801798"
-    },
-    {
-      "id": "epmc-PMC-PMC13796361",
-      "titleZh": "基于事件的模型诊断报告框架",
-      "category": "生物标志物",
-      "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13796361"
-    },
-    {
-      "id": "epmc-PMC-PMC13798297",
-      "titleZh": "健康与疾病中的蛋白酶特征：迈向智能诊断平台",
-      "category": "生物标志物",
-      "priority": "medium",
-      "url": "https://europepmc.org/article/PMC/PMC13798297"
-    },
-    {
-      "id": "epmc-PMC-PMC13796962",
-      "titleZh": "WJ-MSC ATMP表征的候选预测因子：一个整合机器学习框架",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13796962"
-    },
-    {
-      "id": "pmid-43086515",
-      "titleZh": "硒蛋白在神经退行性疾病中作用的最新进展",
-      "category": "机制",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43086515/"
-    },
-    {
-      "id": "pmid-43085525",
-      "titleZh": "血液转录组分析提示肌萎缩侧索硬化中剪接体机器和先天免疫的基因表达改变",
-      "category": "机制",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085525/"
-    },
-    {
-      "id": "pmid-43081733",
-      "titleZh": "待复核翻译：Current rehabilitation approaches in ALS/MND and use of digital health technology; an international survey of occupational therapists and physiotherapists.",
-      "category": "治疗",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43081733/"
-    },
-    {
-      "id": "pmid-43081698",
-      "titleZh": "Prevalence of C9orf72 hexanucleotide repeat expansions in a Mexican cohort of sporadic and familial 肌萎缩侧索硬化症.",
-      "category": "遗传",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43081698/"
-    },
-    {
-      "id": "epmc-PMC-PMC13094203",
-      "titleZh": "Industry updates from the field of 干细胞 research and regenerative medicine in October 2025",
-      "category": "治疗",
-      "priority": "medium",
-      "url": "https://europepmc.org/article/PMC/PMC13094203"
-    },
-    {
-      "id": "epmc-PPR-PPR1377524",
-      "titleZh": "待复核翻译：Shared and subtype-specific proteomic signatures in C9ORF72 and sporadic ALS indicate two molecularly distinct ALS subtypes",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://doi.org/10.21203/rs.3.rs-11738177/v1"
-    },
-    {
-      "id": "trial-NCT04363684",
-      "titleZh": "待复核翻译：ARTFL LEFFTDS Longitudinal Frontotemporal Lobar Degeneration (ALLFTD)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04363684"
-    },
-    {
-      "id": "trial-NCT03766321",
-      "titleZh": "Fecal Microbiota Transplantation Effect on 肌萎缩侧索硬化症 Patients",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03766321"
-    },
-    {
-      "id": "trial-NCT04244630",
-      "titleZh": "线粒体l Capacity Boost in ALS (MICABO-ALS) Trial",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04244630"
-    },
-    {
-      "id": "trial-NCT06891716",
-      "titleZh": "待复核翻译：[18F]ACI-19626 PET in TDP-43 Proteinopathies",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06891716"
-    },
-    {
-      "id": "trial-NCT01492686",
-      "titleZh": "III 期 Study of MCI-186 for Treatment of 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01492686"
-    },
-    {
-      "id": "trial-NCT03362658",
-      "titleZh": "Novel MRI 生物标志物s for Monitoring Disease Progression in ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03362658"
-    },
-    {
-      "id": "trial-NCT05928416",
-      "titleZh": "待复核翻译：ALS Diagnosis From a Saliva Sample: a Non-coding RNA Analysis Approach",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05928416"
-    },
-    {
-      "id": "trial-NCT03321487",
-      "titleZh": "Blood-Brain Barrier Opening Using MR-Guided Focused Ultrasound in Patients With 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03321487"
-    },
-    {
-      "id": "trial-NCT03664206",
-      "titleZh": "Assessing 运动神经元病 Mechanisms by Threshold Tracking Transcranial Magnetic Stimulation and Magnetic Resonance Spectroscopy",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03664206"
-    },
-    {
-      "id": "trial-NCT03764384",
-      "titleZh": "待复核翻译：Validation Of Tidal/End -Tidal CO2 in ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03764384"
-    },
-    {
-      "id": "trial-NCT02852278",
-      "titleZh": "A Patient Centric 运动神经元病 Activities of Daily Living Scale",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02852278"
-    },
-    {
-      "id": "trial-NCT00334516",
-      "titleZh": "Brain Function in Primary Lateral Sclerosis and 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00334516"
-    },
-    {
-      "id": "trial-NCT01777646",
-      "titleZh": "Autologous Mesenchymal Bone Marrow Stromal Cells Secreting Neurotrophic Factors (MSC-NTF), in Patients With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01777646"
-    },
-    {
-      "id": "trial-NCT02582385",
-      "titleZh": "In-situ Cytokines Expression in the CNS in 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02582385"
-    },
-    {
-      "id": "trial-NCT00386464",
-      "titleZh": "待复核翻译：Noninvasive Ventilation in ALS Patients With Mild Respiratory Involvement",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00386464"
     }
   ],
   "changed": [
@@ -459,46 +172,63 @@
       "changes": [
         {
           "field": "evidenceLevel",
-          "before": "细胞实验（含计算模拟与虚拟筛选）",
-          "after": "动物/细胞实验"
+          "before": "动物/细胞实验",
+          "after": "细胞实验（含计算模拟与虚拟筛选）"
         }
       ]
     },
     {
       "id": "pmid-43038492",
-      "titleZh": "通过系统筛查成人起病神经系统疾病基因拓展肌萎缩侧索硬化遗传谱",
-      "changes": [
-        {
-          "field": "priority",
-          "before": "high",
-          "after": "medium"
-        }
-      ]
-    },
-    {
-      "id": "epmc-PMC-PMC13796102",
-      "titleZh": "待复核翻译：Changes in bioelectrical impedance during chemotherapy in women with early breast cancer",
-      "changes": [
-        {
-          "field": "priority",
-          "before": "low",
-          "after": "medium"
-        },
-        {
-          "field": "evidenceLevel",
-          "before": "待人工判定（元数据未提供摘要，无法判断研究设计与证据等级）",
-          "after": "待人工判定"
-        }
-      ]
-    },
-    {
-      "id": "epmc-PMC-PMC13796307",
-      "titleZh": "待复核翻译：Frequency-embedded sequence learning for multi-class EEG-to-text interface",
+      "titleZh": "通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化遗传谱",
       "changes": [
         {
           "field": "priority",
           "before": "medium",
-          "after": "low"
+          "after": "high"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43038487",
+      "titleZh": "阿尔茨海默病血浆P-Tau217诊断阈值在不同临床人群和实验室环境中的稳健性",
+      "changes": [
+        {
+          "field": "priority",
+          "before": "medium",
+          "after": "high"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43038501",
+      "titleZh": "神经系统疾病中的健康相关生活质量：一项使用真实世界患者报告结局的横断面队列研究",
+      "changes": [
+        {
+          "field": "evidenceLevel",
+          "before": "观察性临床研究",
+          "after": "观察性临床研究（横断面队列）"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43102653",
+      "titleZh": "衰老驱动的神经退行性变中蛋白质组化学计量失衡：蛋白复合物失衡、翻译应激、细胞状态脆弱性与治疗机会",
+      "changes": [
+        {
+          "field": "evidenceLevel",
+          "before": "叙述性综述（非系统综述/荟萃分析，无原始数据）",
+          "after": "综述/荟萃分析（叙述性综述）"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43044226",
+      "titleZh": "卒中后细胞分辨率脑机接口记录的长期稳定性",
+      "changes": [
+        {
+          "field": "evidenceLevel",
+          "before": "人体病例研究（单参与者、长期随访）",
+          "after": "单例人体长期植入观察研究（非动物/细胞实验）"
         }
       ]
     }
