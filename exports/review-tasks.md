@@ -1,51 +1,47 @@
 # 复核任务清单
 
-- [ ] 靶向TTBK1的DFG-out构象可实现选择性II型神经保护抑制剂的发现 (pmid-42981879)
-  - https://pubmed.ncbi.nlm.nih.gov/42981879/
-- [ ] 适配体在神经退行性疾病中的应用：适配体-蛋白质相互作用的系统综述与计算分析 (pmid-43106015)
-  - https://pubmed.ncbi.nlm.nih.gov/43106015/
-- [ ] [高优先级] 通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化遗传谱 (pmid-43038492)
+- [ ] [高优先级] 通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化的遗传谱 (pmid-43038492)
   - https://pubmed.ncbi.nlm.nih.gov/43038492/
-- [ ] [高优先级] 阿尔茨海默病血浆P-Tau217诊断阈值在不同临床人群和实验室环境中的稳健性 (pmid-43038487)
+- [ ] 血浆P-Tau217诊断阈值在不同临床人群和实验室环境中的稳健性 (pmid-43038487)
   - https://pubmed.ncbi.nlm.nih.gov/43038487/
-- [ ] 神经系统疾病中X染色体的遗传分析 (pmid-43104057)
+- [ ] 神经系统疾病中X染色体的遗传学分析 (pmid-43104057)
   - https://pubmed.ncbi.nlm.nih.gov/43104057/
 - [ ] 神经系统疾病中的健康相关生活质量：一项使用真实世界患者报告结局的横断面队列研究 (pmid-43038501)
   - https://pubmed.ncbi.nlm.nih.gov/43038501/
-- [ ] Sephin1 对谷氨酸应激具有保护作用，与对含 GluN2B 的 NMDA 受体的负向别构调节一致 (pmid-43036320)
+- [ ] Sephin1 对谷氨酸应激具有保护作用，与对含 GluN2B 的 NMDA 受体的负向变构调节一致 (pmid-43036320)
   - https://pubmed.ncbi.nlm.nih.gov/43036320/
-- [ ] 自然杀伤细胞对SOD1 G93A ALS发病机制的贡献有限：来自全面免疫表型分析和Ncr1与Properdin基因敲除的证据 (pmid-43032804)
+- [ ] 自然杀伤细胞对SOD1 G93A ALS发病机制的贡献有限：来自全面免疫表型分析和Ncr1与Properdin基因缺失的证据 (pmid-43032804)
   - https://pubmed.ncbi.nlm.nih.gov/43032804/
 - [ ] Mdivi-1通过CaMK2/Drp1通路调控肌萎缩侧索硬化中的线粒体分裂与功能 (pmid-42826761)
   - https://pubmed.ncbi.nlm.nih.gov/42826761/
-- [ ] [疑似误收] 应激颗粒组装是SH-SY5Y神经母细胞瘤细胞产生肿瘤坏死因子α的触发因素 (epmc-PMC-PMC13812394)
-  - https://europepmc.org/article/PMC/PMC13812394
-- [ ] [疑似误收] 生命早期环境神经毒性：点头综合征作为神经发育启动与神经退行性易感的模型 (epmc-PMC-PMC13811929)
-  - https://europepmc.org/article/PMC/PMC13811929
-- [ ] [疑似误收] 使用可解释机器学习复合频谱图方法检测帕金森病的候选声学生物标志物 (epmc-PMC-PMC13811939)
-  - https://europepmc.org/article/PMC/PMC13811939
+- [ ] [疑似误收] 两名携带相同GRN变异的阿塞拜疆同胞中的额颞叶变性：临床与神经影像特征的家族内异质性 (epmc-MED-43106106)
+  - https://doi.org/10.1080/21678421.2026.2762729
 - [ ] [高优先级] 肌萎缩侧索硬化中神经丝轻链的个体内波动：对重复测量的意义 (pmid-43104715)
   - https://pubmed.ncbi.nlm.nih.gov/43104715/
 - [ ] [高优先级] 靶向HML-2的联合抗逆转录病毒治疗在肌萎缩侧索硬化中的非随机临床试验 (pmid-43104703)
   - https://pubmed.ncbi.nlm.nih.gov/43104703/
-- [ ] 对抗神经退行性疾病的前沿纳米技术方法 (pmid-43102721)
+- [ ] 应对神经退行性疾病的尖端纳米技术方法 (pmid-43102721)
   - https://pubmed.ncbi.nlm.nih.gov/43102721/
 - [ ] 衰老驱动的神经退行性变中蛋白质组化学计量失衡：蛋白复合物失衡、翻译应激、细胞状态脆弱性与治疗机会 (pmid-43102653)
   - https://pubmed.ncbi.nlm.nih.gov/43102653/
-- [ ] [高优先级] TDP-43在神经退行性疾病谱系中的研究 (pmid-43102520)
+- [ ] [高优先级] TDP-43在神经退行性疾病谱系中的作用 (pmid-43102520)
   - https://pubmed.ncbi.nlm.nih.gov/43102520/
 - [ ] [高优先级] 卒中后细胞分辨率脑机接口记录的长期稳定性 (pmid-43044226)
   - https://pubmed.ncbi.nlm.nih.gov/43044226/
-- [ ] [疑似误收] 富含麦角硫因的平菇与麦角硫因改善衰老加速倾向1小鼠的运动功能障碍并伴随神经肌肉接头形态的保留 (epmc-PMC-PMC13812801)
-  - https://europepmc.org/article/PMC/PMC13812801
+- [ ] [疑似误收] 富含麦角硫因的平菇与麦角硫因改善衰老加速倾向1小鼠的运动功能障碍并伴随神经肌肉接头形态的保留 (epmc-MED-43105203)
+  - https://doi.org/10.1002/fsn3.72522
 - [ ] [疑似误收] 血清尿酸与全因及特定原因死亡率的关联：基于英国生物银行和NHANES数据的队列研究 (epmc-MED-43101951)
   - https://doi.org/10.7189/jogh.16.04344
-- [ ] [疑似误收] 待复核翻译：Changes in bioelectrical impedance during chemotherapy in women with early breast cancer (epmc-PMC-PMC13796102)
+- [ ] 在ALS/MND自然史联盟中接受依达拉奉治疗的肌萎缩侧索硬化患者的生存获益与治疗模式 (pmid-43100034)
+  - https://pubmed.ncbi.nlm.nih.gov/43100034/
+- [ ] [疑似误收] 生物样本库规模的AR基因CAG重复序列关联研究 (pmid-43098724)
+  - https://pubmed.ncbi.nlm.nih.gov/43098724/
+- [ ] [疑似误收] 早期乳腺癌女性化疗期间生物电阻抗的变化 (epmc-PMC-PMC13796102)
   - https://europepmc.org/article/PMC/PMC13796102
-- [ ] [疑似误收] 待复核翻译：Frequency-embedded sequence learning for multi-class EEG-to-text interface (epmc-PMC-PMC13796307)
+- [ ] [疑似误收] 面向多类脑电到文本接口的频率嵌入序列学习 (epmc-PMC-PMC13796307)
   - https://europepmc.org/article/PMC/PMC13796307
-- [ ] Survival Benefit and Treatment Patterns of Edaravone-Treated People With 肌萎缩侧索硬化症 in the ALS/MND Natural History Consortium. (epmc-MED-43100034)
-  - https://doi.org/10.1002/mus.70459
+- [ ] [疑似误收] 待复核翻译：RNA G-quadruplexes in neurodegenerative disease: from structural regulation to proteinopathy. (epmc-MED-43098244)
+  - https://doi.org/10.1016/j.brainres.2026.150657
 - [ ] [高优先级] A Study to Evaluate the Efficacy and Safety of Different Doses of CB03-154 in Adult Patients With 肌萎缩侧索硬化症 (ALS) (trial-NCT07082192)
   - https://clinicaltrials.gov/study/NCT07082192
 - [ ] [高优先级] Neurodegenerative Alzheimer's Disease and 肌萎缩侧索硬化症 (NADALS) Basket Trial (trial-NCT05189106)

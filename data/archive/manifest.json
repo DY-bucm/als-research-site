@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "snapshots": [
+    {
+      "date": "2026-11-30",
+      "path": "data/archive/2026-11-30.json",
+      "count": 36,
+      "sources": [
+        {
+          "source": "PubMed",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "source": "Europe PMC",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "ok": true,
+          "count": 15
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "path": "data/archive/2026-11-29.json",
@@ -2604,28 +2626,6 @@
     {
       "date": "2026-07-19",
       "path": "data/archive/2026-07-19.json",
-      "count": 45,
-      "sources": [
-        {
-          "source": "PubMed",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "source": "Europe PMC",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "source": "ClinicalTrials.gov",
-          "ok": true,
-          "count": 15
-        }
-      ]
-    },
-    {
-      "date": "2026-07-18",
-      "path": "data/archive/2026-07-18.json",
       "count": 45,
       "sources": [
         {
