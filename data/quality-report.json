@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T10:50:40.048Z",
+  "updatedAt": "2026-12-02T17:26:48.966Z",
   "summary": {
-    "totalItems": 39,
-    "issueCount": 38
+    "totalItems": 37,
+    "issueCount": 34
   },
   "sources": [
     {
@@ -23,201 +23,190 @@
   ],
   "lowRelevance": [
     {
+      "id": "pmid-43121208",
+      "title": "Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration.",
+      "titleZh": "重新认识婴儿型脊髓性肌萎缩症：一种神经发育与神经退行性疾病",
+      "category": "治疗",
+      "evidenceLevel": "观察性临床研究（综述/观点性文章）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121208/"
+    },
+    {
+      "id": "epmc-MED-43106181",
+      "title": "Improving Reliability of Nerve Excitability Using a Standardized Warming Procedure-Implications for Early-Phase Clinical Trials.",
+      "titleZh": "采用标准化加温程序提高神经兴奋性检测的可靠性——对早期临床试验的意义",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验研究（来源未提供摘要，具体设计未知）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://doi.org/10.1111/cts.70790"
+    },
+    {
       "id": "epmc-MED-43099881",
       "title": "Identification of MAM-Related Biomarkers NBEAL2 and TNIP1 in Osteoporosis: Evidence From Bioinformatics and Experimental Validation.",
-      "titleZh": "骨质疏松症中MAM相关生物标志物NBEAL2和TNIP1的鉴定：来自生物信息学与实验验证的证据",
+      "titleZh": "骨质疏松中MAM相关生物标志物NBEAL2和TNIP1的鉴定：来自生物信息学与实验验证的证据",
       "category": "生物标志物",
-      "evidenceLevel": "待人工判定（元数据未提供摘要，无法评估研究设计与验证强度）",
+      "evidenceLevel": "仅题名与登记信息，无摘要；研究类型与证据等级待人工判定",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "low",
       "url": "https://doi.org/10.1002/iid3.70616"
     },
     {
-      "id": "epmc-MED-43070348",
-      "title": "Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
-      "titleZh": "纵向CT测量的呼吸肌丢失可预测脓毒症患者的死亡：一项多中心研究",
+      "id": "epmc-MED-43095914",
+      "title": "A Systems Level Logic Model of the Neuroinflammatory Response in Late Stage G93A SOD1 Mice.",
+      "titleZh": "晚期G93A SOD1小鼠神经炎症反应的系统级逻辑模型",
+      "category": "生物标志物",
+      "evidenceLevel": "动物/细胞实验",
+      "relevanceScore": 2,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://doi.org/10.1002/psp4.70357"
+    },
+    {
+      "id": "epmc-MED-43078795",
+      "title": "Whole-Brain Cell-Cell Interaction Axes Explaining Tissue Vulnerability Across the Neurodegenerative Spectrum.",
+      "titleZh": "解释神经退行性疾病谱系中组织易感性的全脑细胞-细胞相互作用轴",
       "category": "机制",
-      "evidenceLevel": "多中心纵向观察性研究（摘要不可用，仅据题名判断）",
+      "evidenceLevel": "动物/细胞实验",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "medium",
+      "url": "https://doi.org/10.1002/hbm.70648"
+    },
+    {
+      "id": "epmc-MED-43070348",
+      "title": "Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
+      "titleZh": "待复核翻译：Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
       "url": "https://doi.org/10.1002/jcsm.70444"
     },
     {
       "id": "epmc-MED-43070015",
       "title": "Cerebral microvascular vasospasm after stroke and cardiac arrest: mechanisms of no-reflow and therapeutic opportunities.",
-      "titleZh": "卒中与心脏骤停后的脑微血管痉挛：无复流机制与治疗机会",
+      "titleZh": "待复核翻译：Cerebral microvascular vasospasm after stroke and cardiac arrest: mechanisms of no-reflow and therapeutic opportunities.",
       "category": "治疗",
-      "evidenceLevel": "综述（原始元数据未提供摘要，证据等级待人工判定）",
+      "evidenceLevel": "待人工判定",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "medium",
       "url": "https://doi.org/10.1042/cs20261916"
-    },
-    {
-      "id": "epmc-MED-43068918",
-      "title": "Rasch analysis of the revised Dimensions of Home Measure (DOHM2.0): An evaluation of structural validity and reliability.",
-      "titleZh": "修订版家庭环境测量量表（DOHM2.0）的Rasch分析：结构效度与信度评估",
-      "category": "机制",
-      "evidenceLevel": "机制研究（心理测量学/量表验证研究；仅题名与元数据，无摘要）",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1111/1440-1630.70135"
-    },
-    {
-      "id": "epmc-MED-43036088",
-      "title": "Small Molecule-Mediated Nrf2 Activation as a Neuroprotective Approach in Multiple Sclerosis.",
-      "titleZh": "待复核翻译：Small Molecule-Mediated Nrf2 Activation as a Neuroprotective Approach in Multiple Sclerosis.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/ddr.70406"
-    },
-    {
-      "id": "epmc-MED-42995481",
-      "title": "Metabolomics Reveals Multiple Metabolic Alterations and Biomarkers of Disease Severity in Facioscapulohumeral Muscle Dystrophy.",
-      "titleZh": "Metabolomics Reveals Multiple Metabolic Alterations and 生物标志物s of Disease Severity in Facioscapulohumeral Muscle Dystrophy.",
-      "category": "生物标志物",
-      "evidenceLevel": "待人工判定",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/jcsm.70414"
-    },
-    {
-      "id": "epmc-MED-42985784",
-      "title": "Mitochondrial Transplantation Preserves Regenerative Capacity of Denervated Skeletal Muscle by Disrupting a Ca&lt;sup&gt;2+&lt;/sup&gt; Overload-Mitophagy-Ferroptosis Circuit.",
-      "titleZh": "线粒体l Transplantation Preserves Regenerative Capacity of Denervated Skeletal Muscle by Disrupting a Ca&lt;sup&gt;2+&lt;/sup&gt; Overload-Mitophagy-Ferroptosis Circuit.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/jcsm.70416"
-    },
-    {
-      "id": "epmc-MED-42978237",
-      "title": "A Scoping Review of Patient-Reported Measures Administered to Adults Receiving Home Enteral Tube Feeding and Contextual Factors Surrounding Their Use.",
-      "titleZh": "待复核翻译：A Scoping Review of Patient-Reported Measures Administered to Adults Receiving Home Enteral Tube Feeding and Contextual Factors Surrounding Their Use.",
-      "category": "机制",
-      "evidenceLevel": "综述/荟萃分析",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1111/jhn.70370"
     }
   ],
   "missingIdentifiers": [],
   "missingAbstract": [
     {
+      "id": "pmid-43120690",
+      "title": "Extinguishing the Excitotoxic Fire: A Multistep, Modulatory Hypothesis for Amyotrophic Lateral Sclerosis.",
+      "titleZh": "熄灭兴奋性毒性之火：肌萎缩侧索硬化症的多步骤调控假说",
+      "category": "机制",
+      "evidenceLevel": "机制研究（假说性文章，无摘要，未见原始实验数据）",
+      "relevanceScore": 5,
+      "relevanceFlag": "medium",
+      "priority": "medium",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120690/"
+    },
+    {
+      "id": "pmid-43117623",
+      "title": "A third independently ascertained Turkish family with the ALS2 c.4573dup allele, in trans with a canonical intron 7 splice-donor variant.",
+      "titleZh": "第三个独立确认的土耳其家系：ALS2 c.4573dup等位基因与经典7号内含子剪接供体变异反式排列",
+      "category": "临床试验",
+      "evidenceLevel": "观察性临床研究（单个家系病例报告及文献比较）",
+      "relevanceScore": 5,
+      "relevanceFlag": "medium",
+      "priority": "medium",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117623/"
+    },
+    {
+      "id": "epmc-MED-43106181",
+      "title": "Improving Reliability of Nerve Excitability Using a Standardized Warming Procedure-Implications for Early-Phase Clinical Trials.",
+      "titleZh": "采用标准化加温程序提高神经兴奋性检测的可靠性——对早期临床试验的意义",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验研究（来源未提供摘要，具体设计未知）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://doi.org/10.1111/cts.70790"
+    },
+    {
+      "id": "epmc-MED-43104589",
+      "title": "Transcriptomic and Epigenomic Profiling Uncovers Shared Muscle-Intrinsic Remodelling Pathways in Spinal Muscular Atrophy and Amyotrophic Lateral Sclerosis.",
+      "titleZh": "转录组与表观基因组分析揭示脊髓性肌萎缩症与肌萎缩侧索硬化症共享的肌肉内在重塑通路",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 5,
+      "relevanceFlag": "medium",
+      "priority": "medium",
+      "url": "https://doi.org/10.1002/jcsm.70433"
+    },
+    {
       "id": "epmc-MED-43099881",
       "title": "Identification of MAM-Related Biomarkers NBEAL2 and TNIP1 in Osteoporosis: Evidence From Bioinformatics and Experimental Validation.",
-      "titleZh": "骨质疏松症中MAM相关生物标志物NBEAL2和TNIP1的鉴定：来自生物信息学与实验验证的证据",
+      "titleZh": "骨质疏松中MAM相关生物标志物NBEAL2和TNIP1的鉴定：来自生物信息学与实验验证的证据",
       "category": "生物标志物",
-      "evidenceLevel": "待人工判定（元数据未提供摘要，无法评估研究设计与验证强度）",
+      "evidenceLevel": "仅题名与登记信息，无摘要；研究类型与证据等级待人工判定",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "low",
       "url": "https://doi.org/10.1002/iid3.70616"
     },
     {
-      "id": "epmc-MED-43070348",
-      "title": "Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
-      "titleZh": "纵向CT测量的呼吸肌丢失可预测脓毒症患者的死亡：一项多中心研究",
+      "id": "epmc-MED-43095914",
+      "title": "A Systems Level Logic Model of the Neuroinflammatory Response in Late Stage G93A SOD1 Mice.",
+      "titleZh": "晚期G93A SOD1小鼠神经炎症反应的系统级逻辑模型",
+      "category": "生物标志物",
+      "evidenceLevel": "动物/细胞实验",
+      "relevanceScore": 2,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://doi.org/10.1002/psp4.70357"
+    },
+    {
+      "id": "epmc-MED-43078795",
+      "title": "Whole-Brain Cell-Cell Interaction Axes Explaining Tissue Vulnerability Across the Neurodegenerative Spectrum.",
+      "titleZh": "解释神经退行性疾病谱系中组织易感性的全脑细胞-细胞相互作用轴",
       "category": "机制",
-      "evidenceLevel": "多中心纵向观察性研究（摘要不可用，仅据题名判断）",
+      "evidenceLevel": "动物/细胞实验",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "medium",
+      "url": "https://doi.org/10.1002/hbm.70648"
+    },
+    {
+      "id": "epmc-MED-43070348",
+      "title": "Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
+      "titleZh": "待复核翻译：Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
       "url": "https://doi.org/10.1002/jcsm.70444"
     },
     {
       "id": "epmc-MED-43070015",
       "title": "Cerebral microvascular vasospasm after stroke and cardiac arrest: mechanisms of no-reflow and therapeutic opportunities.",
-      "titleZh": "卒中与心脏骤停后的脑微血管痉挛：无复流机制与治疗机会",
+      "titleZh": "待复核翻译：Cerebral microvascular vasospasm after stroke and cardiac arrest: mechanisms of no-reflow and therapeutic opportunities.",
       "category": "治疗",
-      "evidenceLevel": "综述（原始元数据未提供摘要，证据等级待人工判定）",
+      "evidenceLevel": "待人工判定",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "medium",
       "url": "https://doi.org/10.1042/cs20261916"
-    },
-    {
-      "id": "epmc-MED-43068918",
-      "title": "Rasch analysis of the revised Dimensions of Home Measure (DOHM2.0): An evaluation of structural validity and reliability.",
-      "titleZh": "修订版家庭环境测量量表（DOHM2.0）的Rasch分析：结构效度与信度评估",
-      "category": "机制",
-      "evidenceLevel": "机制研究（心理测量学/量表验证研究；仅题名与元数据，无摘要）",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1111/1440-1630.70135"
-    },
-    {
-      "id": "epmc-MED-43051186",
-      "title": "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial.",
-      "titleZh": "每日口服依达拉奉（FNP122）在肌萎缩侧索硬化患者中的安全性和有效性（ADORE）：一项多中心、双盲、3期随机对照试验",
-      "category": "临床试验",
-      "evidenceLevel": "随机对照试验（3期、多中心、双盲）",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "high",
-      "url": "https://doi.org/10.1016/s1474-4422(26)00336-4"
-    },
-    {
-      "id": "epmc-MED-43036088",
-      "title": "Small Molecule-Mediated Nrf2 Activation as a Neuroprotective Approach in Multiple Sclerosis.",
-      "titleZh": "待复核翻译：Small Molecule-Mediated Nrf2 Activation as a Neuroprotective Approach in Multiple Sclerosis.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/ddr.70406"
-    },
-    {
-      "id": "epmc-MED-42995481",
-      "title": "Metabolomics Reveals Multiple Metabolic Alterations and Biomarkers of Disease Severity in Facioscapulohumeral Muscle Dystrophy.",
-      "titleZh": "Metabolomics Reveals Multiple Metabolic Alterations and 生物标志物s of Disease Severity in Facioscapulohumeral Muscle Dystrophy.",
-      "category": "生物标志物",
-      "evidenceLevel": "待人工判定",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/jcsm.70414"
-    },
-    {
-      "id": "epmc-MED-42985784",
-      "title": "Mitochondrial Transplantation Preserves Regenerative Capacity of Denervated Skeletal Muscle by Disrupting a Ca&lt;sup&gt;2+&lt;/sup&gt; Overload-Mitophagy-Ferroptosis Circuit.",
-      "titleZh": "线粒体l Transplantation Preserves Regenerative Capacity of Denervated Skeletal Muscle by Disrupting a Ca&lt;sup&gt;2+&lt;/sup&gt; Overload-Mitophagy-Ferroptosis Circuit.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/jcsm.70416"
-    },
-    {
-      "id": "epmc-MED-42978237",
-      "title": "A Scoping Review of Patient-Reported Measures Administered to Adults Receiving Home Enteral Tube Feeding and Contextual Factors Surrounding Their Use.",
-      "titleZh": "待复核翻译：A Scoping Review of Patient-Reported Measures Administered to Adults Receiving Home Enteral Tube Feeding and Contextual Factors Surrounding Their Use.",
-      "category": "机制",
-      "evidenceLevel": "综述/荟萃分析",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1111/jhn.70370"
     }
   ],
   "highPriorityNeedsReview": [
     {
       "id": "pmid-43038492",
       "title": "Expanding Amyotrophic Lateral Sclerosis Genetic Spectrum via Systematic Screening of Adult-Onset Neurologic Disease Genes.",
-      "titleZh": "通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化遗传谱",
+      "titleZh": "通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化的遗传谱",
       "category": "生物标志物",
       "evidenceLevel": "观察性临床研究",
       "relevanceScore": 9,
@@ -226,240 +215,207 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43038492/"
     },
     {
-      "id": "pmid-43104589",
-      "title": "Transcriptomic and Epigenomic Profiling Uncovers Shared Muscle-Intrinsic Remodelling Pathways in Spinal Muscular Atrophy and Amyotrophic Lateral Sclerosis.",
-      "titleZh": "转录组与表观基因组分析揭示脊髓性肌萎缩症和肌萎缩侧索硬化症中共有的肌肉内在重塑通路",
+      "id": "pmid-43121208",
+      "title": "Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration.",
+      "titleZh": "重新认识婴儿型脊髓性肌萎缩症：一种神经发育与神经退行性疾病",
       "category": "治疗",
-      "evidenceLevel": "动物/细胞实验",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
+      "evidenceLevel": "观察性临床研究（综述/观点性文章）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
       "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43104589/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121208/"
     },
     {
-      "id": "pmid-43104057",
-      "title": "Genetic analysis of the X chromosome in neurological disorders.",
-      "titleZh": "神经系统疾病中X染色体的遗传分析",
-      "category": "临床试验",
-      "evidenceLevel": "综述/视角文章",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43104057/"
-    },
-    {
-      "id": "pmid-43078795",
-      "title": "Whole-Brain Cell-Cell Interaction Axes Explaining Tissue Vulnerability Across the Neurodegenerative Spectrum.",
-      "titleZh": "全脑细胞-细胞相互作用轴解释神经退行性疾病谱系中的组织易损性",
+      "id": "pmid-43119889",
+      "title": "Duropathy-related upper-limb motor syndrome (DRUMS): a unified framework for an underrecognized flail-arm ALS mimic.",
+      "titleZh": "硬脊膜病相关上肢运动综合征（DRUMS）：一种被低估的连枷臂型ALS模拟病的统一框架",
       "category": "治疗",
-      "evidenceLevel": "观察性临床研究（多队列整合分析，含独立尸检队列验证）",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
+      "evidenceLevel": "观察性临床研究（回顾性连续病例系列，n=8）",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078795/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119889/"
     },
     {
-      "id": "pmid-43051186",
-      "title": "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial.",
-      "titleZh": "每日口服依达拉奉（FNP122）在肌萎缩侧索硬化患者中的安全性和有效性（ADORE）：一项多中心、双盲、3期、随机对照试验",
-      "category": "临床试验",
-      "evidenceLevel": "随机对照试验",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051186/"
-    },
-    {
-      "id": "epmc-MED-43051186",
-      "title": "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial.",
-      "titleZh": "每日口服依达拉奉（FNP122）在肌萎缩侧索硬化患者中的安全性和有效性（ADORE）：一项多中心、双盲、3期随机对照试验",
-      "category": "临床试验",
-      "evidenceLevel": "随机对照试验（3期、多中心、双盲）",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "high",
-      "url": "https://doi.org/10.1016/s1474-4422(26)00336-4"
-    },
-    {
-      "id": "trial-NCT07933549",
-      "title": "REstoration of Communication and LAnguage With Intracortical Microelectrodes",
-      "titleZh": "待复核翻译：REstoration of Communication and LAnguage With Intracortical Microelectrodes",
+      "id": "trial-NCT07088159",
+      "title": "Intermediate-size Patient Population Expanded Access Protocol",
+      "titleZh": "待复核翻译：Intermediate-size Patient Population Expanded Access Protocol",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 11,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07933549"
+      "url": "https://clinicaltrials.gov/study/NCT07088159"
     },
     {
-      "id": "trial-NCT07142291",
-      "title": "PHENOGENE-1A (Cromolyn) Treatment in Patients With Mild to Moderate ALS",
-      "titleZh": "待复核翻译：PHENOGENE-1A (Cromolyn) Treatment in Patients With Mild to Moderate ALS",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07142291"
-    },
-    {
-      "id": "trial-NCT04297683",
-      "title": "HEALEY ALS Platform Trial - Master Protocol",
-      "titleZh": "待复核翻译：HEALEY ALS Platform Trial - Master Protocol",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04297683"
-    },
-    {
-      "id": "trial-NCT04820478",
-      "title": "Efficacy and Tolerability of Beta Hydroxybutyrate Ester in Patients With Amyotrophic Lateral Sclerosis (ALS)",
-      "titleZh": "Efficacy and Tolerability of Beta Hydroxybutyrate Ester in Patients With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04820478"
-    },
-    {
-      "id": "trial-NCT04745299",
-      "title": "Evaluation the Efficacy and Safety of Mutiple Lenzumestrocel (Neuronata-R® Inj.) Treatment in Patients With ALS",
-      "titleZh": "待复核翻译：Evaluation the Efficacy and Safety of Mutiple Lenzumestrocel (Neuronata-R® Inj.) Treatment in Patients With ALS",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04745299"
-    },
-    {
-      "id": "trial-NCT07413718",
-      "title": "Inspiratory Muscle Training in Amiotrophyc Lateral Sclerosis",
-      "titleZh": "待复核翻译：Inspiratory Muscle Training in Amiotrophyc Lateral Sclerosis",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 4,
-      "relevanceFlag": "medium",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07413718"
-    },
-    {
-      "id": "trial-NCT05621213",
-      "title": "Satisfaction of Patients With Amyotrophic Lateral Sclerosis Regarding Home Assisted Teleconsultation",
-      "titleZh": "Satisfaction of Patients With 肌萎缩侧索硬化症 Regarding Home Assisted Teleconsultation",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05621213"
-    },
-    {
-      "id": "trial-NCT03482050",
-      "title": "A Study to Evaluate Transplantation of Astrocytes Derived From Human Embryonic Stem Cells, in Patients With Amyotrophic Lateral Sclerosis (ALS)",
-      "titleZh": "A Study to Evaluate Transplantation of Astrocytes Derived From Human Embryonic 干细胞s, in Patients With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03482050"
-    },
-    {
-      "id": "trial-NCT03114215",
-      "title": "Effect of MD1003 in Amyotrophic Lateral Sclerosis",
-      "titleZh": "Effect of MD1003 in 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 15,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03114215"
-    },
-    {
-      "id": "trial-NCT00706147",
-      "title": "Phase II/III Randomized, Placebo-controlled Trial of Arimoclomol in SOD1 Positive Familial Amyotrophic Lateral Sclerosis",
-      "titleZh": "Phase II/III 随机, Placebo-controlled Trial of Arimoclomol in SOD1 Positive Familial 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00706147"
-    },
-    {
-      "id": "trial-NCT01160367",
-      "title": "Trial of Ascertaining Individual Preferences for Loved One's Role in End-of-Life",
-      "titleZh": "待复核翻译：Trial of Ascertaining Individual Preferences for Loved One's Role in End-of-Life",
+      "id": "trial-NCT01823380",
+      "title": "Influence of the Vitamin D Blood Levels on the Amyotrophic Lateral Sclerosis Phenotype",
+      "titleZh": "Influence of the Vitamin D Blood Levels on the 肌萎缩侧索硬化症 Phenotype",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 9,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01160367"
+      "url": "https://clinicaltrials.gov/study/NCT01823380"
     },
     {
-      "id": "trial-NCT02537132",
-      "title": "\"New Perspectives of Adaptation to NIV in ALS\"",
-      "titleZh": "待复核翻译：\"New Perspectives of Adaptation to NIV in ALS\"",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02537132"
-    },
-    {
-      "id": "trial-NCT00846560",
-      "title": "Involvement of Lymphocyte Type B in Amyotrophic Lateral Sclerosis (ALS)",
-      "titleZh": "Involvement of Lymphocyte Type B in 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00846560"
-    },
-    {
-      "id": "trial-NCT01495390",
-      "title": "A Longitudinal Study of Amyotrophic Lateral Sclerosis (ALS) Biomarkers",
-      "titleZh": "A Longitudinal Study of 肌萎缩侧索硬化症 (ALS) 生物标志物s",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 15,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01495390"
-    },
-    {
-      "id": "trial-NCT00136110",
-      "title": "Trial of Sodium Valproate in Amyotrophic Lateral Sclerosis",
-      "titleZh": "Trial of Sodium Valproate in 肌萎缩侧索硬化症",
+      "id": "trial-NCT06450691",
+      "title": "Modeling Amyotrophic Lateral Sclerosis With Fibroblasts",
+      "titleZh": "Modeling 肌萎缩侧索硬化症 With Fibroblasts",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 9,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00136110"
+      "url": "https://clinicaltrials.gov/study/NCT06450691"
+    },
+    {
+      "id": "trial-NCT07479017",
+      "title": "Characterization of Platelet Molecular Profiles in ALS for the Identification of Specific Diagnostic Biomarkers - A Pilot Study",
+      "titleZh": "Characterization of Platelet Molecular Profiles in ALS for the Identification of Specific Diagnostic 生物标志物s - A Pilot Study",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT07479017"
+    },
+    {
+      "id": "trial-NCT03757351",
+      "title": "Study to Evaluate DNL747 in Subjects With Amyotrophic Lateral Sclerosis",
+      "titleZh": "Study to Evaluate DNL747 in Subjects With 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03757351"
+    },
+    {
+      "id": "trial-NCT03472950",
+      "title": "Safety and Efficacy of Ranolazine for the Treatment of Amyotrophic Lateral Sclerosis",
+      "titleZh": "Safety and Efficacy of Ranolazine for the Treatment of 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03472950"
+    },
+    {
+      "id": "trial-NCT04931862",
+      "title": "Study of WVE-004 in Patients With C9orf72-associated Amyotrophic Lateral Sclerosis (ALS) or Frontotemporal Dementia (FTD)",
+      "titleZh": "Study of WVE-004 in Patients With C9orf72-associated 肌萎缩侧索硬化症 (ALS) or 额颞叶痴呆 (FTD)",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 13,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT04931862"
+    },
+    {
+      "id": "trial-NCT02588677",
+      "title": "Masitinib in Combination With Riluzole for the Treatment of Patients Suffering From Amyotrophic Lateral Sclerosis (ALS)",
+      "titleZh": "Masitinib in Combination With Riluzole for the Treatment of Patients Suffering From 肌萎缩侧索硬化症 (ALS)",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT02588677"
+    },
+    {
+      "id": "trial-NCT03811301",
+      "title": "[BrainConnexion] - Neurodevice Phase I Trial",
+      "titleZh": "待复核翻译：[BrainConnexion] - Neurodevice Phase I Trial",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 13,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03811301"
+    },
+    {
+      "id": "trial-NCT05136222",
+      "title": "Polysomnographic Titration of Non-invasive Ventilation in Motor Neurone Disease",
+      "titleZh": "Polysomnographic Titration of Non-invasive Ventilation in 运动神经元病",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 13,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT05136222"
+    },
+    {
+      "id": "trial-NCT05031351",
+      "title": "NF-κB Inhibition in Amyotrophic Lateral Sclerosis",
+      "titleZh": "NF-κB Inhibition in 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT05031351"
+    },
+    {
+      "id": "trial-NCT02559869",
+      "title": "Imaging and BioFluid Biomarkers in Amyotrophic Lateral Sclerosis",
+      "titleZh": "Imaging and BioFluid 生物标志物s in 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT02559869"
+    },
+    {
+      "id": "trial-NCT01995903",
+      "title": "Developing a Discrimination Model to Diagnose ALS",
+      "titleZh": "待复核翻译：Developing a Discrimination Model to Diagnose ALS",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01995903"
+    },
+    {
+      "id": "trial-NCT01777646",
+      "title": "Autologous Mesenchymal Bone Marrow Stromal Cells Secreting Neurotrophic Factors (MSC-NTF), in Patients With Amyotrophic Lateral Sclerosis (ALS)",
+      "titleZh": "Autologous Mesenchymal Bone Marrow Stromal Cells Secreting Neurotrophic Factors (MSC-NTF), in Patients With 肌萎缩侧索硬化症 (ALS)",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01777646"
+    },
+    {
+      "id": "trial-NCT01583088",
+      "title": "Early Stage Amyotrophic Lateral Sclerosis Phrenic Stimulation",
+      "titleZh": "Early Stage 肌萎缩侧索硬化症 Phrenic Stimulation",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01583088"
     }
   ],
   "failedSources": [],
   "issueCounts": {
-    "疑似误收": 8,
+    "疑似误收": 7,
     "缺标识符": 0,
     "缺摘要": 9,
-    "高优先级待复核": 21,
+    "高优先级待复核": 18,
     "来源失败": 0
   },
   "reviewCounts": {
-    "待复核": 39
+    "待复核": 37
   },
   "relevanceCounts": {
     "high": 25,
-    "medium": 6,
-    "low": 8
+    "low": 7,
+    "medium": 5
   }
 }
