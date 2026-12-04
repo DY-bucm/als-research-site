@@ -1,76 +1,86 @@
 # 复核任务清单
 
+- [ ] [高优先级] 基因靶向治疗时代扩大肌萎缩侧索硬化遗传诊断的可及性 (pmid-43131498)
+  - https://pubmed.ncbi.nlm.nih.gov/43131498/
+- [ ] 神经影像教学：肌萎缩侧索硬化症脑MRI上的高脚杯征 (pmid-43131458)
+  - https://pubmed.ncbi.nlm.nih.gov/43131458/
 - [ ] [高优先级] 通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化的遗传谱 (pmid-43038492)
   - https://pubmed.ncbi.nlm.nih.gov/43038492/
-- [ ] 血浆P-Tau217诊断阿尔茨海默病的阈值在不同临床人群和实验室环境中的稳健性 (pmid-43038487)
+- [ ] 血浆P-Tau217诊断阈值在多种临床人群和实验室环境中的稳健性 (pmid-43038487)
   - https://pubmed.ncbi.nlm.nih.gov/43038487/
-- [ ] 肌萎缩侧索硬化症的流行病学及潜在危险因素探索：一项全国性巢式病例对照研究 (pmid-43122489)
+- [ ] [高优先级] 与ALS和FTD相关的C9orf72 G4C2重复序列与扩展片段ES9S相互作用促进核糖体聚集 (pmid-43132976)
+  - https://pubmed.ncbi.nlm.nih.gov/43132976/
+- [ ] VCP调控的蛋白质稳态：神经退行性疾病中的机制与治疗前景 (pmid-43132231)
+  - https://pubmed.ncbi.nlm.nih.gov/43132231/
+- [ ] [高优先级] 衰老中的TDP-43蛋白病：失调的修饰网络作为临床异质性和治疗机会的潜在因素 (pmid-43132196)
+  - https://pubmed.ncbi.nlm.nih.gov/43132196/
+- [ ] [疑似误收] GRN突变型额颞叶痴呆中血管周围间隙弥散性受损：一种独特的病理生理特征 (pmid-43130650)
+  - https://pubmed.ncbi.nlm.nih.gov/43130650/
+- [ ] [疑似误收] 来自巴拉圭蝎（Tityus paraguayensis）的新型富二硫键毒液肽增强胆碱能激动剂卡巴胆碱诱发的神经母细胞瘤钙信号 (pmid-43098209)
+  - https://pubmed.ncbi.nlm.nih.gov/43098209/
+- [ ] [疑似误收] 儿童神经炎症性疾病中免疫与胶质细胞多样性的单核测序图谱：原发性中枢神经系统血管炎与Rasmussen脑炎 (epmc-PMC-PMC13823679)
+  - https://europepmc.org/article/PMC/PMC13823679
+- [ ] [疑似误收] 社论：衰老神经科学领域的女性：神经退行性疾病 (epmc-PMC-PMC13823454)
+  - https://europepmc.org/article/PMC/PMC13823454
+- [ ] [疑似误收] 临床试验中等待植入式脑机接口资格评估的患者心理体验与信息需求：一项定性研究 (epmc-PMC-PMC13825181)
+  - https://europepmc.org/article/PMC/PMC13825181
+- [ ] [疑似误收] 同一患者中未报道的脱髓鞘性神经病、结缔组织病、早期淋巴细胞白血病与浆细胞瘤组合：一例病例报告 (epmc-PMC-PMC13827421)
+  - https://europepmc.org/article/PMC/PMC13827421
+- [ ] [疑似误收] 开放权重语言模型用于跨多医院数据仓库从临床记录中进行患者级神经系统疾病识别：一项开发、验证与人群规模研究 (epmc-PPR-PPR1385040)
+  - https://doi.org/10.64898/2026.12.03.26369365
+- [ ] [疑似误收] 同义变异改变ALS基因中的剪接、RNA结构和miRNA结合 (epmc-PPR-PPR1384954)
+  - https://doi.org/10.64898/2026.11.30.26368931
+- [ ] 基因靶向治疗时代扩大肌萎缩侧索硬化遗传诊断的可及性 (epmc-MED-43131498)
+  - https://doi.org/10.1212/cpj.0000000000200692
+- [ ] 神经影像教学：肌萎缩侧索硬化症脑MRI上的酒杯征 (epmc-MED-43131458)
+  - https://doi.org/10.1212/wnl.0000000000218868
+- [ ] 扑灭兴奋性毒性之火：肌萎缩侧索硬化症的多步骤调节假说 (epmc-MED-43120690)
+  - https://doi.org/10.1097/cnd.0000000000000580
+- [ ] [疑似误收] 与杂合MME变异相关的早发性纯运动神经病：扩展表型谱 (epmc-MED-43120682)
+  - https://doi.org/10.1097/cnd.0000000000000578
+- [ ] 肌萎缩侧索硬化中的脂质代谢失调：机制、生物标志物与治疗机会 (pmid-43126216)
+  - https://pubmed.ncbi.nlm.nih.gov/43126216/
+- [ ] TDP43 dysfunction and 线粒体l ATAD3A loss form a neurodegenerative feedback loop in 肌萎缩侧索硬化症. (pmid-43126131)
+  - https://pubmed.ncbi.nlm.nih.gov/43126131/
+- [ ] 待复核翻译：AFTG-Net: A Deep Attention-Based Fusion Framework of Topological and Gradient Features for Pathological Image Analysis. (pmid-43123409)
+  - https://pubmed.ncbi.nlm.nih.gov/43123409/
+- [ ] Epidemiology of 肌萎缩侧索硬化症 and exploration of potential risk factors: a nationwide nested case-control study. (pmid-43122489)
   - https://pubmed.ncbi.nlm.nih.gov/43122489/
-- [ ] 印度肌萎缩侧索硬化症患者对医疗保健的看法：APPeal研究 (pmid-43121233)
+- [ ] 肌萎缩侧索硬化症 patient perspectives on healthcare in India: the APPeal study. (pmid-43121233)
   - https://pubmed.ncbi.nlm.nih.gov/43121233/
-- [ ] [疑似误收] [高优先级] 重新认识婴儿型脊髓性肌萎缩症：一种神经发育与神经退行性疾病 (pmid-43121208)
+- [ ] [疑似误收] 待复核翻译：Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration. (pmid-43121208)
   - https://pubmed.ncbi.nlm.nih.gov/43121208/
-- [ ] 在秀丽隐杆线虫sod-1G85R肌萎缩侧索硬化模型中筛选神经元变性抑制因子的遗传筛选 (pmid-42817823)
-  - https://pubmed.ncbi.nlm.nih.gov/42817823/
-- [ ] 神经科医生应了解的气候变化与大脑相关知识 (pmid-43122800)
-  - https://pubmed.ncbi.nlm.nih.gov/43122800/
-- [ ] 熄灭兴奋性毒性之火：肌萎缩侧索硬化症的多步骤调控假说 (pmid-43120690)
-  - https://pubmed.ncbi.nlm.nih.gov/43120690/
-- [ ] 与杂合MME变异相关的早发性纯运动神经病：扩展表型谱 (pmid-43120682)
-  - https://pubmed.ncbi.nlm.nih.gov/43120682/
-- [ ] 肌萎缩侧索硬化中的应激源与应对：来自患者-照护伙伴二元组的见解 (pmid-43120381)
-  - https://pubmed.ncbi.nlm.nih.gov/43120381/
-- [ ] 神经元五聚蛋白2在肌萎缩侧索硬化患者脑脊液中降低 (pmid-43119956)
-  - https://pubmed.ncbi.nlm.nih.gov/43119956/
-- [ ] [高优先级] 硬脊膜病相关上肢运动综合征（DRUMS）：一种被低估的连枷臂型ALS模拟病的统一框架 (pmid-43119889)
-  - https://pubmed.ncbi.nlm.nih.gov/43119889/
-- [ ] 通过靶向内源性大麻素系统管理肌萎缩侧索硬化症中的疼痛 (pmid-43119823)
-  - https://pubmed.ncbi.nlm.nih.gov/43119823/
-- [ ] 第三个独立确认的土耳其家系：ALS2 c.4573dup等位基因与经典7号内含子剪接供体变异反式排列 (pmid-43117623)
-  - https://pubmed.ncbi.nlm.nih.gov/43117623/
-- [ ] 肌萎缩侧索硬化中脑铁与髓鞘化的改变：一项磁化率源分离成像研究 (pmid-43108579)
-  - https://pubmed.ncbi.nlm.nih.gov/43108579/
-- [ ] [疑似误收] 采用标准化加温程序提高神经兴奋性检测的可靠性——对早期临床试验的意义 (epmc-MED-43106181)
-  - https://doi.org/10.1111/cts.70790
-- [ ] 转录组与表观基因组分析揭示脊髓性肌萎缩症与肌萎缩侧索硬化症共享的肌肉内在重塑通路 (epmc-MED-43104589)
-  - https://doi.org/10.1002/jcsm.70433
-- [ ] [疑似误收] 骨质疏松中MAM相关生物标志物NBEAL2和TNIP1的鉴定：来自生物信息学与实验验证的证据 (epmc-MED-43099881)
-  - https://doi.org/10.1002/iid3.70616
-- [ ] [疑似误收] 晚期G93A SOD1小鼠神经炎症反应的系统级逻辑模型 (epmc-MED-43095914)
-  - https://doi.org/10.1002/psp4.70357
-- [ ] [疑似误收] 解释神经退行性疾病谱系中组织易感性的全脑细胞-细胞相互作用轴 (epmc-MED-43078795)
-  - https://doi.org/10.1002/hbm.70648
-- [ ] [疑似误收] 待复核翻译：Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study. (epmc-MED-43070348)
-  - https://doi.org/10.1002/jcsm.70444
-- [ ] [疑似误收] 待复核翻译：Cerebral microvascular vasospasm after stroke and cardiac arrest: mechanisms of no-reflow and therapeutic opportunities. (epmc-MED-43070015)
-  - https://doi.org/10.1042/cs20261916
-- [ ] [高优先级] 待复核翻译：Intermediate-size Patient Population Expanded Access Protocol (trial-NCT07088159)
-  - https://clinicaltrials.gov/study/NCT07088159
-- [ ] [高优先级] Influence of the Vitamin D Blood Levels on the 肌萎缩侧索硬化症 Phenotype (trial-NCT01823380)
-  - https://clinicaltrials.gov/study/NCT01823380
-- [ ] [高优先级] Modeling 肌萎缩侧索硬化症 With Fibroblasts (trial-NCT06450691)
-  - https://clinicaltrials.gov/study/NCT06450691
-- [ ] [高优先级] Characterization of Platelet Molecular Profiles in ALS for the Identification of Specific Diagnostic 生物标志物s - A Pilot Study (trial-NCT07479017)
-  - https://clinicaltrials.gov/study/NCT07479017
-- [ ] [高优先级] Study to Evaluate DNL747 in Subjects With 肌萎缩侧索硬化症 (trial-NCT03757351)
-  - https://clinicaltrials.gov/study/NCT03757351
-- [ ] [高优先级] Safety and Efficacy of Ranolazine for the Treatment of 肌萎缩侧索硬化症 (trial-NCT03472950)
-  - https://clinicaltrials.gov/study/NCT03472950
-- [ ] [高优先级] Study of WVE-004 in Patients With C9orf72-associated 肌萎缩侧索硬化症 (ALS) or 额颞叶痴呆 (FTD) (trial-NCT04931862)
-  - https://clinicaltrials.gov/study/NCT04931862
-- [ ] [高优先级] Masitinib in Combination With Riluzole for the Treatment of Patients Suffering From 肌萎缩侧索硬化症 (ALS) (trial-NCT02588677)
-  - https://clinicaltrials.gov/study/NCT02588677
-- [ ] [高优先级] 待复核翻译：[BrainConnexion] - Neurodevice Phase I Trial (trial-NCT03811301)
-  - https://clinicaltrials.gov/study/NCT03811301
-- [ ] [高优先级] Polysomnographic Titration of Non-invasive Ventilation in 运动神经元病 (trial-NCT05136222)
-  - https://clinicaltrials.gov/study/NCT05136222
-- [ ] [高优先级] NF-κB Inhibition in 肌萎缩侧索硬化症 (trial-NCT05031351)
-  - https://clinicaltrials.gov/study/NCT05031351
-- [ ] [高优先级] Imaging and BioFluid 生物标志物s in 肌萎缩侧索硬化症 (trial-NCT02559869)
-  - https://clinicaltrials.gov/study/NCT02559869
-- [ ] [高优先级] 待复核翻译：Developing a Discrimination Model to Diagnose ALS (trial-NCT01995903)
-  - https://clinicaltrials.gov/study/NCT01995903
-- [ ] [高优先级] Autologous Mesenchymal Bone Marrow Stromal Cells Secreting Neurotrophic Factors (MSC-NTF), in Patients With 肌萎缩侧索硬化症 (ALS) (trial-NCT01777646)
-  - https://clinicaltrials.gov/study/NCT01777646
-- [ ] [高优先级] Early Stage 肌萎缩侧索硬化症 Phrenic Stimulation (trial-NCT01583088)
-  - https://clinicaltrials.gov/study/NCT01583088
+- [ ] [疑似误收] Silencing Chchd10 with 反义寡核苷酸s ameliorates disease in a CHCHD10-S55L mouse model of 线粒体l cardiomyopathy (epmc-PPR-PPR1383995)
+  - https://doi.org/10.64898/2026.11.30.770316
+- [ ] C/EBPγ-Associated Iron-Stress Dysregulation Links TDP-43 Pathology to Motor Neuron Vulnerability Providing Potential New Insights into 肌萎缩侧索硬化症 Pathogenesis (epmc-PPR-PPR1383937)
+  - https://doi.org/10.64898/2026.12.01.770603
+- [ ] [高优先级] A Study to Evaluate the Efficacy and Safety of Different Doses of CB03-154 in Adult Patients With 肌萎缩侧索硬化症 (ALS) (trial-NCT07082192)
+  - https://clinicaltrials.gov/study/NCT07082192
+- [ ] [高优先级] 待复核翻译：Disease Biosignatures in ALS/FTD Spectrum: New Impactful Biological Perspectives Beyond Clinical Approaches (trial-NCT06856850)
+  - https://clinicaltrials.gov/study/NCT06856850
+- [ ] [高优先级] Personalized 反义寡核苷酸 for Participants With CHCHD10 ALS (trial-NCT07095686)
+  - https://clinicaltrials.gov/study/NCT07095686
+- [ ] [高优先级] Study of Predictive Factors of Progression of 运动神经元病 (trial-NCT02360891)
+  - https://clinicaltrials.gov/study/NCT02360891
+- [ ] [高优先级] Study to Investigate the Long-term Safety of FAB122 in Patients With 肌萎缩侧索硬化症 (trial-NCT05866926)
+  - https://clinicaltrials.gov/study/NCT05866926
+- [ ] [高优先级] Salivary 生物标志物 Discovery by Raman Spectroscopy in ALS (SalivALS) (trial-NCT04233099)
+  - https://clinicaltrials.gov/study/NCT04233099
+- [ ] [高优先级] Efficacy, Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of ZYIL1 in Patients With 肌萎缩侧索硬化症 (trial-NCT05981040)
+  - https://clinicaltrials.gov/study/NCT05981040
+- [ ] [高优先级] Efficacy and Safety of Deep Cervical Lymph Node-vein Bypass Surgery in ALS 肌萎缩侧索硬化症 (trial-NCT06351735)
+  - https://clinicaltrials.gov/study/NCT06351735
+- [ ] [高优先级] 待复核翻译：Safety and Efficacy of TUDCA as add-on Treatment in Patients Affected by ALS (trial-NCT03800524)
+  - https://clinicaltrials.gov/study/NCT03800524
+- [ ] [高优先级] Ibudilast (MN-166) in Subjects With 肌萎缩侧索硬化症 (ALS) (trial-NCT02238626)
+  - https://clinicaltrials.gov/study/NCT02238626
+- [ ] [高优先级] GM604 II 期A 随机 Double-blind Placebo Controlled Pilot Trial in Amyotrophic Lateral Disease (ALS) (trial-NCT01854294)
+  - https://clinicaltrials.gov/study/NCT01854294
+- [ ] [高优先级] Acoustic and Perceptual Markers of Dysarthria in 肌萎缩侧索硬化症 (ALS) (trial-NCT03560661)
+  - https://clinicaltrials.gov/study/NCT03560661
+- [ ] [高优先级] Dysfunctions and Plasticity Mechanisms of Motor System Assessed by Cortico-cortical and Cortico-muscular Coherence Analysis in 肌萎缩侧索硬化症 (trial-NCT01959373)
+  - https://clinicaltrials.gov/study/NCT01959373
+- [ ] [高优先级] Levetiracetam for Cramps, Spasticity and Neuroprotection in 运动神经元病 (trial-NCT00324454)
+  - https://clinicaltrials.gov/study/NCT00324454
+- [ ] [高优先级] 待复核翻译：A Multicenter, Double-Blind Study to Investigate the Safety and Efficacy of Arimoclomol in Volunteers With ALS (trial-NCT00561366)
+  - https://clinicaltrials.gov/study/NCT00561366

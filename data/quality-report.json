@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T17:26:48.966Z",
+  "updatedAt": "2026-12-04T11:02:42.320Z",
   "summary": {
-    "totalItems": 37,
-    "issueCount": 34
+    "totalItems": 42,
+    "issueCount": 47
   },
   "sources": [
     {
@@ -23,186 +23,330 @@
   ],
   "lowRelevance": [
     {
-      "id": "pmid-43121208",
-      "title": "Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration.",
-      "titleZh": "重新认识婴儿型脊髓性肌萎缩症：一种神经发育与神经退行性疾病",
-      "category": "治疗",
-      "evidenceLevel": "观察性临床研究（综述/观点性文章）",
+      "id": "pmid-43130650",
+      "title": "Impaired perivascular space diffusivity in GRN-mutated frontotemporal dementia: a distinct pathophysiological signature.",
+      "titleZh": "GRN突变型额颞叶痴呆中血管周围间隙弥散性受损：一种独特的病理生理特征",
+      "category": "临床试验",
+      "evidenceLevel": "观察性临床研究",
+      "relevanceScore": 2,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130650/"
+    },
+    {
+      "id": "pmid-43098209",
+      "title": "Novel disulfide-rich venom peptides from the scorpion Tityus paraguayensis potentiate neuroblastoma calcium signalling evoked by the cholinergic agonist carbachol.",
+      "titleZh": "来自巴拉圭蝎（Tityus paraguayensis）的新型富二硫键毒液肽增强胆碱能激动剂卡巴胆碱诱发的神经母细胞瘤钙信号",
+      "category": "临床试验",
+      "evidenceLevel": "动物/细胞实验（SH-SY5Y细胞系及重组/合成肽体外研究）",
       "relevanceScore": 0,
       "relevanceFlag": "low",
-      "priority": "high",
+      "priority": "medium",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098209/"
+    },
+    {
+      "id": "epmc-PMC-PMC13823679",
+      "title": "Single-nuclei mapping of immune and glial diversity in pediatric neuroinflammatory diseases: primary central nervous system vasculitis and Rasmussen encephalitis",
+      "titleZh": "儿童神经炎症性疾病中免疫与胶质细胞多样性的单核测序图谱：原发性中枢神经系统血管炎与Rasmussen脑炎",
+      "category": "生物标志物",
+      "evidenceLevel": "待人工判定（原始元数据未提供摘要，无法评估研究设计与证据强度）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13823679"
+    },
+    {
+      "id": "epmc-PMC-PMC13823454",
+      "title": "Editorial: Women in aging neuroscience: neurodegenerative disorders",
+      "titleZh": "社论：衰老神经科学领域的女性：神经退行性疾病",
+      "category": "机制",
+      "evidenceLevel": "社论（非原始研究，无摘要）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13823454"
+    },
+    {
+      "id": "epmc-PMC-PMC13825181",
+      "title": "Psychological experiences and information needs of patients awaiting eligibility assessment for an implantable brain–computer interface in a clinical trial: a qualitative study",
+      "titleZh": "临床试验中等待植入式脑机接口资格评估的患者心理体验与信息需求：一项定性研究",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验研究（定性研究；原始来源未提供摘要）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13825181"
+    },
+    {
+      "id": "epmc-PMC-PMC13827421",
+      "title": "Undescribed Combination of Demyelinating Neuropathy, Connective Tissue Disease, Early-Stage Lymphocytic Leukemia, and Plasmocytoma in the Same Patient: A Case Report",
+      "titleZh": "同一患者中未报道的脱髓鞘性神经病、结缔组织病、早期淋巴细胞白血病与浆细胞瘤组合：一例病例报告",
+      "category": "机制",
+      "evidenceLevel": "病例报告（单例；无摘要，仅题名与登记字段）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13827421"
+    },
+    {
+      "id": "epmc-PPR-PPR1385040",
+      "title": "Open-weight language models for patient-level identification of neurological diseases from clinical notes across a multi-hospital data warehouse: a development, validation and population-scale study",
+      "titleZh": "开放权重语言模型用于跨多医院数据仓库从临床记录中进行患者级神经系统疾病识别：一项开发、验证与人群规模研究",
+      "category": "机制",
+      "evidenceLevel": "方法学研究（开发、验证与人群规模研究）；摘要信息缺失，无法进一步分级",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://doi.org/10.64898/2026.12.03.26369365"
+    },
+    {
+      "id": "epmc-PPR-PPR1384954",
+      "title": "Synonymous variants alter splicing, RNA structure and miRNA binding in ALS genes",
+      "titleZh": "同义变异改变ALS基因中的剪接、RNA结构和miRNA结合",
+      "category": "遗传",
+      "evidenceLevel": "预印本，摘要缺失，待人工判定",
+      "relevanceScore": 2,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://doi.org/10.64898/2026.11.30.26368931"
+    },
+    {
+      "id": "epmc-MED-43120682",
+      "title": "Early-Onset Pure Motor Neuropathy Associated With a Heterozygous MME Variant: Expanding the Phenotypic Spectrum.",
+      "titleZh": "与杂合MME变异相关的早发性纯运动神经病：扩展表型谱",
+      "category": "遗传",
+      "evidenceLevel": "病例报告/表型描述（原始摘要缺失，待人工判定）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://doi.org/10.1097/cnd.0000000000000578"
+    },
+    {
+      "id": "pmid-43121208",
+      "title": "Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration.",
+      "titleZh": "待复核翻译：Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration.",
+      "category": "治疗",
+      "evidenceLevel": "观察性临床研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121208/"
     },
     {
-      "id": "epmc-MED-43106181",
-      "title": "Improving Reliability of Nerve Excitability Using a Standardized Warming Procedure-Implications for Early-Phase Clinical Trials.",
-      "titleZh": "采用标准化加温程序提高神经兴奋性检测的可靠性——对早期临床试验的意义",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验研究（来源未提供摘要，具体设计未知）",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "medium",
-      "url": "https://doi.org/10.1111/cts.70790"
-    },
-    {
-      "id": "epmc-MED-43099881",
-      "title": "Identification of MAM-Related Biomarkers NBEAL2 and TNIP1 in Osteoporosis: Evidence From Bioinformatics and Experimental Validation.",
-      "titleZh": "骨质疏松中MAM相关生物标志物NBEAL2和TNIP1的鉴定：来自生物信息学与实验验证的证据",
-      "category": "生物标志物",
-      "evidenceLevel": "仅题名与登记信息，无摘要；研究类型与证据等级待人工判定",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/iid3.70616"
-    },
-    {
-      "id": "epmc-MED-43095914",
-      "title": "A Systems Level Logic Model of the Neuroinflammatory Response in Late Stage G93A SOD1 Mice.",
-      "titleZh": "晚期G93A SOD1小鼠神经炎症反应的系统级逻辑模型",
-      "category": "生物标志物",
-      "evidenceLevel": "动物/细胞实验",
-      "relevanceScore": 2,
-      "relevanceFlag": "low",
-      "priority": "medium",
-      "url": "https://doi.org/10.1002/psp4.70357"
-    },
-    {
-      "id": "epmc-MED-43078795",
-      "title": "Whole-Brain Cell-Cell Interaction Axes Explaining Tissue Vulnerability Across the Neurodegenerative Spectrum.",
-      "titleZh": "解释神经退行性疾病谱系中组织易感性的全脑细胞-细胞相互作用轴",
-      "category": "机制",
-      "evidenceLevel": "动物/细胞实验",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "medium",
-      "url": "https://doi.org/10.1002/hbm.70648"
-    },
-    {
-      "id": "epmc-MED-43070348",
-      "title": "Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
-      "titleZh": "待复核翻译：Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/jcsm.70444"
-    },
-    {
-      "id": "epmc-MED-43070015",
-      "title": "Cerebral microvascular vasospasm after stroke and cardiac arrest: mechanisms of no-reflow and therapeutic opportunities.",
-      "titleZh": "待复核翻译：Cerebral microvascular vasospasm after stroke and cardiac arrest: mechanisms of no-reflow and therapeutic opportunities.",
+      "id": "epmc-PPR-PPR1383995",
+      "title": "Silencing Chchd10 with antisense oligonucleotides ameliorates disease in a CHCHD10-S55L mouse model of mitochondrial cardiomyopathy",
+      "titleZh": "Silencing Chchd10 with 反义寡核苷酸s ameliorates disease in a CHCHD10-S55L mouse model of 线粒体l cardiomyopathy",
       "category": "治疗",
-      "evidenceLevel": "待人工判定",
+      "evidenceLevel": "动物/细胞实验",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "medium",
-      "url": "https://doi.org/10.1042/cs20261916"
+      "url": "https://doi.org/10.64898/2026.11.30.770316"
     }
   ],
-  "missingIdentifiers": [],
-  "missingAbstract": [
+  "missingIdentifiers": [
     {
-      "id": "pmid-43120690",
-      "title": "Extinguishing the Excitotoxic Fire: A Multistep, Modulatory Hypothesis for Amyotrophic Lateral Sclerosis.",
-      "titleZh": "熄灭兴奋性毒性之火：肌萎缩侧索硬化症的多步骤调控假说",
-      "category": "机制",
-      "evidenceLevel": "机制研究（假说性文章，无摘要，未见原始实验数据）",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43120690/"
-    },
-    {
-      "id": "pmid-43117623",
-      "title": "A third independently ascertained Turkish family with the ALS2 c.4573dup allele, in trans with a canonical intron 7 splice-donor variant.",
-      "titleZh": "第三个独立确认的土耳其家系：ALS2 c.4573dup等位基因与经典7号内含子剪接供体变异反式排列",
-      "category": "临床试验",
-      "evidenceLevel": "观察性临床研究（单个家系病例报告及文献比较）",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43117623/"
-    },
-    {
-      "id": "epmc-MED-43106181",
-      "title": "Improving Reliability of Nerve Excitability Using a Standardized Warming Procedure-Implications for Early-Phase Clinical Trials.",
-      "titleZh": "采用标准化加温程序提高神经兴奋性检测的可靠性——对早期临床试验的意义",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验研究（来源未提供摘要，具体设计未知）",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "medium",
-      "url": "https://doi.org/10.1111/cts.70790"
-    },
-    {
-      "id": "epmc-MED-43104589",
-      "title": "Transcriptomic and Epigenomic Profiling Uncovers Shared Muscle-Intrinsic Remodelling Pathways in Spinal Muscular Atrophy and Amyotrophic Lateral Sclerosis.",
-      "titleZh": "转录组与表观基因组分析揭示脊髓性肌萎缩症与肌萎缩侧索硬化症共享的肌肉内在重塑通路",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "medium",
-      "url": "https://doi.org/10.1002/jcsm.70433"
-    },
-    {
-      "id": "epmc-MED-43099881",
-      "title": "Identification of MAM-Related Biomarkers NBEAL2 and TNIP1 in Osteoporosis: Evidence From Bioinformatics and Experimental Validation.",
-      "titleZh": "骨质疏松中MAM相关生物标志物NBEAL2和TNIP1的鉴定：来自生物信息学与实验验证的证据",
+      "id": "epmc-PMC-PMC13823679",
+      "title": "Single-nuclei mapping of immune and glial diversity in pediatric neuroinflammatory diseases: primary central nervous system vasculitis and Rasmussen encephalitis",
+      "titleZh": "儿童神经炎症性疾病中免疫与胶质细胞多样性的单核测序图谱：原发性中枢神经系统血管炎与Rasmussen脑炎",
       "category": "生物标志物",
-      "evidenceLevel": "仅题名与登记信息，无摘要；研究类型与证据等级待人工判定",
+      "evidenceLevel": "待人工判定（原始元数据未提供摘要，无法评估研究设计与证据强度）",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "low",
-      "url": "https://doi.org/10.1002/iid3.70616"
+      "url": "https://europepmc.org/article/PMC/PMC13823679"
     },
     {
-      "id": "epmc-MED-43095914",
-      "title": "A Systems Level Logic Model of the Neuroinflammatory Response in Late Stage G93A SOD1 Mice.",
-      "titleZh": "晚期G93A SOD1小鼠神经炎症反应的系统级逻辑模型",
+      "id": "epmc-PMC-PMC13823454",
+      "title": "Editorial: Women in aging neuroscience: neurodegenerative disorders",
+      "titleZh": "社论：衰老神经科学领域的女性：神经退行性疾病",
+      "category": "机制",
+      "evidenceLevel": "社论（非原始研究，无摘要）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13823454"
+    },
+    {
+      "id": "epmc-PMC-PMC13825181",
+      "title": "Psychological experiences and information needs of patients awaiting eligibility assessment for an implantable brain–computer interface in a clinical trial: a qualitative study",
+      "titleZh": "临床试验中等待植入式脑机接口资格评估的患者心理体验与信息需求：一项定性研究",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验研究（定性研究；原始来源未提供摘要）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13825181"
+    },
+    {
+      "id": "epmc-PMC-PMC13827421",
+      "title": "Undescribed Combination of Demyelinating Neuropathy, Connective Tissue Disease, Early-Stage Lymphocytic Leukemia, and Plasmocytoma in the Same Patient: A Case Report",
+      "titleZh": "同一患者中未报道的脱髓鞘性神经病、结缔组织病、早期淋巴细胞白血病与浆细胞瘤组合：一例病例报告",
+      "category": "机制",
+      "evidenceLevel": "病例报告（单例；无摘要，仅题名与登记字段）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13827421"
+    }
+  ],
+  "missingAbstract": [
+    {
+      "id": "pmid-43131458",
+      "title": "Teaching NeuroImage: Wine Glass Sign on Brain MRI in Amyotrophic Lateral Sclerosis.",
+      "titleZh": "神经影像教学：肌萎缩侧索硬化症脑MRI上的高脚杯征",
+      "category": "机制",
+      "evidenceLevel": "教学病例/影像学征象描述（非原始研究）",
+      "relevanceScore": 5,
+      "relevanceFlag": "medium",
+      "priority": "low",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131458/"
+    },
+    {
+      "id": "epmc-PMC-PMC13823679",
+      "title": "Single-nuclei mapping of immune and glial diversity in pediatric neuroinflammatory diseases: primary central nervous system vasculitis and Rasmussen encephalitis",
+      "titleZh": "儿童神经炎症性疾病中免疫与胶质细胞多样性的单核测序图谱：原发性中枢神经系统血管炎与Rasmussen脑炎",
       "category": "生物标志物",
-      "evidenceLevel": "动物/细胞实验",
+      "evidenceLevel": "待人工判定（原始元数据未提供摘要，无法评估研究设计与证据强度）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13823679"
+    },
+    {
+      "id": "epmc-PMC-PMC13823454",
+      "title": "Editorial: Women in aging neuroscience: neurodegenerative disorders",
+      "titleZh": "社论：衰老神经科学领域的女性：神经退行性疾病",
+      "category": "机制",
+      "evidenceLevel": "社论（非原始研究，无摘要）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13823454"
+    },
+    {
+      "id": "epmc-PMC-PMC13825181",
+      "title": "Psychological experiences and information needs of patients awaiting eligibility assessment for an implantable brain–computer interface in a clinical trial: a qualitative study",
+      "titleZh": "临床试验中等待植入式脑机接口资格评估的患者心理体验与信息需求：一项定性研究",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验研究（定性研究；原始来源未提供摘要）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13825181"
+    },
+    {
+      "id": "epmc-PMC-PMC13827421",
+      "title": "Undescribed Combination of Demyelinating Neuropathy, Connective Tissue Disease, Early-Stage Lymphocytic Leukemia, and Plasmocytoma in the Same Patient: A Case Report",
+      "titleZh": "同一患者中未报道的脱髓鞘性神经病、结缔组织病、早期淋巴细胞白血病与浆细胞瘤组合：一例病例报告",
+      "category": "机制",
+      "evidenceLevel": "病例报告（单例；无摘要，仅题名与登记字段）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13827421"
+    },
+    {
+      "id": "epmc-PPR-PPR1385040",
+      "title": "Open-weight language models for patient-level identification of neurological diseases from clinical notes across a multi-hospital data warehouse: a development, validation and population-scale study",
+      "titleZh": "开放权重语言模型用于跨多医院数据仓库从临床记录中进行患者级神经系统疾病识别：一项开发、验证与人群规模研究",
+      "category": "机制",
+      "evidenceLevel": "方法学研究（开发、验证与人群规模研究）；摘要信息缺失，无法进一步分级",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://doi.org/10.64898/2026.12.03.26369365"
+    },
+    {
+      "id": "epmc-PPR-PPR1384954",
+      "title": "Synonymous variants alter splicing, RNA structure and miRNA binding in ALS genes",
+      "titleZh": "同义变异改变ALS基因中的剪接、RNA结构和miRNA结合",
+      "category": "遗传",
+      "evidenceLevel": "预印本，摘要缺失，待人工判定",
       "relevanceScore": 2,
       "relevanceFlag": "low",
       "priority": "medium",
-      "url": "https://doi.org/10.1002/psp4.70357"
+      "url": "https://doi.org/10.64898/2026.11.30.26368931"
     },
     {
-      "id": "epmc-MED-43078795",
-      "title": "Whole-Brain Cell-Cell Interaction Axes Explaining Tissue Vulnerability Across the Neurodegenerative Spectrum.",
-      "titleZh": "解释神经退行性疾病谱系中组织易感性的全脑细胞-细胞相互作用轴",
+      "id": "epmc-MED-43131498",
+      "title": "Expanding Access to Genetic Diagnosis in Amyotrophic Lateral Sclerosis in the Age of Gene-Targeted Therapy.",
+      "titleZh": "基因靶向治疗时代扩大肌萎缩侧索硬化遗传诊断的可及性",
+      "category": "治疗",
+      "evidenceLevel": "待人工判定（仅题名与登记信息，无摘要，无法判断研究设计）",
+      "relevanceScore": 5,
+      "relevanceFlag": "medium",
+      "priority": "medium",
+      "url": "https://doi.org/10.1212/cpj.0000000000200692"
+    },
+    {
+      "id": "epmc-MED-43131458",
+      "title": "Teaching NeuroImage: Wine Glass Sign on Brain MRI in Amyotrophic Lateral Sclerosis.",
+      "titleZh": "神经影像教学：肌萎缩侧索硬化症脑MRI上的酒杯征",
       "category": "机制",
+      "evidenceLevel": "机制研究（神经影像教学病例，无摘要）",
+      "relevanceScore": 5,
+      "relevanceFlag": "medium",
+      "priority": "low",
+      "url": "https://doi.org/10.1212/wnl.0000000000218868"
+    },
+    {
+      "id": "epmc-MED-43120690",
+      "title": "Extinguishing the Excitotoxic Fire: A Multistep, Modulatory Hypothesis for Amyotrophic Lateral Sclerosis.",
+      "titleZh": "扑灭兴奋性毒性之火：肌萎缩侧索硬化症的多步骤调节假说",
+      "category": "机制",
+      "evidenceLevel": "机制研究（假说性论述，原始来源未提供摘要）",
+      "relevanceScore": 5,
+      "relevanceFlag": "medium",
+      "priority": "medium",
+      "url": "https://doi.org/10.1097/cnd.0000000000000580"
+    },
+    {
+      "id": "epmc-MED-43120682",
+      "title": "Early-Onset Pure Motor Neuropathy Associated With a Heterozygous MME Variant: Expanding the Phenotypic Spectrum.",
+      "titleZh": "与杂合MME变异相关的早发性纯运动神经病：扩展表型谱",
+      "category": "遗传",
+      "evidenceLevel": "病例报告/表型描述（原始摘要缺失，待人工判定）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://doi.org/10.1097/cnd.0000000000000578"
+    },
+    {
+      "id": "epmc-PPR-PPR1383995",
+      "title": "Silencing Chchd10 with antisense oligonucleotides ameliorates disease in a CHCHD10-S55L mouse model of mitochondrial cardiomyopathy",
+      "titleZh": "Silencing Chchd10 with 反义寡核苷酸s ameliorates disease in a CHCHD10-S55L mouse model of 线粒体l cardiomyopathy",
+      "category": "治疗",
       "evidenceLevel": "动物/细胞实验",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "medium",
-      "url": "https://doi.org/10.1002/hbm.70648"
+      "url": "https://doi.org/10.64898/2026.11.30.770316"
     },
     {
-      "id": "epmc-MED-43070348",
-      "title": "Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
-      "titleZh": "待复核翻译：Longitudinal CT-measured Respiratory Muscle Loss Predicts Mortality in Sepsis: A Multicentre Study.",
+      "id": "epmc-PPR-PPR1383937",
+      "title": "C/EBPγ-Associated Iron-Stress Dysregulation Links TDP-43 Pathology to Motor Neuron Vulnerability Providing Potential New Insights into Amyotrophic Lateral Sclerosis Pathogenesis",
+      "titleZh": "C/EBPγ-Associated Iron-Stress Dysregulation Links TDP-43 Pathology to Motor Neuron Vulnerability Providing Potential New Insights into 肌萎缩侧索硬化症 Pathogenesis",
       "category": "机制",
       "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/jcsm.70444"
-    },
-    {
-      "id": "epmc-MED-43070015",
-      "title": "Cerebral microvascular vasospasm after stroke and cardiac arrest: mechanisms of no-reflow and therapeutic opportunities.",
-      "titleZh": "待复核翻译：Cerebral microvascular vasospasm after stroke and cardiac arrest: mechanisms of no-reflow and therapeutic opportunities.",
-      "category": "治疗",
-      "evidenceLevel": "待人工判定",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
+      "relevanceScore": 7,
+      "relevanceFlag": "high",
       "priority": "medium",
-      "url": "https://doi.org/10.1042/cs20261916"
+      "url": "https://doi.org/10.64898/2026.12.01.770603"
     }
   ],
   "highPriorityNeedsReview": [
+    {
+      "id": "pmid-43131498",
+      "title": "Expanding Access to Genetic Diagnosis in Amyotrophic Lateral Sclerosis in the Age of Gene-Targeted Therapy.",
+      "titleZh": "基因靶向治疗时代扩大肌萎缩侧索硬化遗传诊断的可及性",
+      "category": "治疗",
+      "evidenceLevel": "横断面调查研究（全国登记处在线问卷）",
+      "relevanceScore": 7,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131498/"
+    },
     {
       "id": "pmid-43038492",
       "title": "Expanding Amyotrophic Lateral Sclerosis Genetic Spectrum via Systematic Screening of Adult-Onset Neurologic Disease Genes.",
@@ -215,207 +359,207 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43038492/"
     },
     {
-      "id": "pmid-43121208",
-      "title": "Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration.",
-      "titleZh": "重新认识婴儿型脊髓性肌萎缩症：一种神经发育与神经退行性疾病",
+      "id": "pmid-43132976",
+      "title": "ALS- and FTD-associated C9orf72 G 4 C 2 repeats interact with expansion segment ES9S to promote ribosome aggregation.",
+      "titleZh": "与ALS和FTD相关的C9orf72 G4C2重复序列与扩展片段ES9S相互作用促进核糖体聚集",
       "category": "治疗",
-      "evidenceLevel": "观察性临床研究（综述/观点性文章）",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
+      "evidenceLevel": "基础研究（冷冻电镜/冷冻电子断层扫描结构生物学）",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121208/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132976/"
     },
     {
-      "id": "pmid-43119889",
-      "title": "Duropathy-related upper-limb motor syndrome (DRUMS): a unified framework for an underrecognized flail-arm ALS mimic.",
-      "titleZh": "硬脊膜病相关上肢运动综合征（DRUMS）：一种被低估的连枷臂型ALS模拟病的统一框架",
+      "id": "pmid-43132196",
+      "title": "TDP-43 Proteinopathy in Aging: Dysregulated Modification Networks as Potential Contributors to Clinical Heterogeneity and Therapeutic Opportunities.",
+      "titleZh": "衰老中的TDP-43蛋白病：失调的修饰网络作为临床异质性和治疗机会的潜在因素",
       "category": "治疗",
-      "evidenceLevel": "观察性临床研究（回顾性连续病例系列，n=8）",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119889/"
-    },
-    {
-      "id": "trial-NCT07088159",
-      "title": "Intermediate-size Patient Population Expanded Access Protocol",
-      "titleZh": "待复核翻译：Intermediate-size Patient Population Expanded Access Protocol",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07088159"
-    },
-    {
-      "id": "trial-NCT01823380",
-      "title": "Influence of the Vitamin D Blood Levels on the Amyotrophic Lateral Sclerosis Phenotype",
-      "titleZh": "Influence of the Vitamin D Blood Levels on the 肌萎缩侧索硬化症 Phenotype",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
+      "evidenceLevel": "综述/荟萃分析",
       "relevanceScore": 9,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01823380"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132196/"
     },
     {
-      "id": "trial-NCT06450691",
-      "title": "Modeling Amyotrophic Lateral Sclerosis With Fibroblasts",
-      "titleZh": "Modeling 肌萎缩侧索硬化症 With Fibroblasts",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 9,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06450691"
-    },
-    {
-      "id": "trial-NCT07479017",
-      "title": "Characterization of Platelet Molecular Profiles in ALS for the Identification of Specific Diagnostic Biomarkers - A Pilot Study",
-      "titleZh": "Characterization of Platelet Molecular Profiles in ALS for the Identification of Specific Diagnostic 生物标志物s - A Pilot Study",
+      "id": "trial-NCT07082192",
+      "title": "A Study to Evaluate the Efficacy and Safety of Different Doses of CB03-154 in Adult Patients With Amyotrophic Lateral Sclerosis (ALS)",
+      "titleZh": "A Study to Evaluate the Efficacy and Safety of Different Doses of CB03-154 in Adult Patients With 肌萎缩侧索硬化症 (ALS)",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 11,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07479017"
+      "url": "https://clinicaltrials.gov/study/NCT07082192"
     },
     {
-      "id": "trial-NCT03757351",
-      "title": "Study to Evaluate DNL747 in Subjects With Amyotrophic Lateral Sclerosis",
-      "titleZh": "Study to Evaluate DNL747 in Subjects With 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 9,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03757351"
-    },
-    {
-      "id": "trial-NCT03472950",
-      "title": "Safety and Efficacy of Ranolazine for the Treatment of Amyotrophic Lateral Sclerosis",
-      "titleZh": "Safety and Efficacy of Ranolazine for the Treatment of 肌萎缩侧索硬化症",
+      "id": "trial-NCT06856850",
+      "title": "Disease Biosignatures in ALS/FTD Spectrum: New Impactful Biological Perspectives Beyond Clinical Approaches",
+      "titleZh": "待复核翻译：Disease Biosignatures in ALS/FTD Spectrum: New Impactful Biological Perspectives Beyond Clinical Approaches",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 11,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03472950"
+      "url": "https://clinicaltrials.gov/study/NCT06856850"
     },
     {
-      "id": "trial-NCT04931862",
-      "title": "Study of WVE-004 in Patients With C9orf72-associated Amyotrophic Lateral Sclerosis (ALS) or Frontotemporal Dementia (FTD)",
-      "titleZh": "Study of WVE-004 in Patients With C9orf72-associated 肌萎缩侧索硬化症 (ALS) or 额颞叶痴呆 (FTD)",
+      "id": "trial-NCT07095686",
+      "title": "Personalized Antisense Oligonucleotide for Participants With CHCHD10 ALS",
+      "titleZh": "Personalized 反义寡核苷酸 for Participants With CHCHD10 ALS",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT07095686"
+    },
+    {
+      "id": "trial-NCT02360891",
+      "title": "Study of Predictive Factors of Progression of Motor Neurone Disease",
+      "titleZh": "Study of Predictive Factors of Progression of 运动神经元病",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 13,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04931862"
+      "url": "https://clinicaltrials.gov/study/NCT02360891"
     },
     {
-      "id": "trial-NCT02588677",
-      "title": "Masitinib in Combination With Riluzole for the Treatment of Patients Suffering From Amyotrophic Lateral Sclerosis (ALS)",
-      "titleZh": "Masitinib in Combination With Riluzole for the Treatment of Patients Suffering From 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02588677"
-    },
-    {
-      "id": "trial-NCT03811301",
-      "title": "[BrainConnexion] - Neurodevice Phase I Trial",
-      "titleZh": "待复核翻译：[BrainConnexion] - Neurodevice Phase I Trial",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 13,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03811301"
-    },
-    {
-      "id": "trial-NCT05136222",
-      "title": "Polysomnographic Titration of Non-invasive Ventilation in Motor Neurone Disease",
-      "titleZh": "Polysomnographic Titration of Non-invasive Ventilation in 运动神经元病",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 13,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05136222"
-    },
-    {
-      "id": "trial-NCT05031351",
-      "title": "NF-κB Inhibition in Amyotrophic Lateral Sclerosis",
-      "titleZh": "NF-κB Inhibition in 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05031351"
-    },
-    {
-      "id": "trial-NCT02559869",
-      "title": "Imaging and BioFluid Biomarkers in Amyotrophic Lateral Sclerosis",
-      "titleZh": "Imaging and BioFluid 生物标志物s in 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02559869"
-    },
-    {
-      "id": "trial-NCT01995903",
-      "title": "Developing a Discrimination Model to Diagnose ALS",
-      "titleZh": "待复核翻译：Developing a Discrimination Model to Diagnose ALS",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01995903"
-    },
-    {
-      "id": "trial-NCT01777646",
-      "title": "Autologous Mesenchymal Bone Marrow Stromal Cells Secreting Neurotrophic Factors (MSC-NTF), in Patients With Amyotrophic Lateral Sclerosis (ALS)",
-      "titleZh": "Autologous Mesenchymal Bone Marrow Stromal Cells Secreting Neurotrophic Factors (MSC-NTF), in Patients With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01777646"
-    },
-    {
-      "id": "trial-NCT01583088",
-      "title": "Early Stage Amyotrophic Lateral Sclerosis Phrenic Stimulation",
-      "titleZh": "Early Stage 肌萎缩侧索硬化症 Phrenic Stimulation",
+      "id": "trial-NCT05866926",
+      "title": "Study to Investigate the Long-term Safety of FAB122 in Patients With Amyotrophic Lateral Sclerosis",
+      "titleZh": "Study to Investigate the Long-term Safety of FAB122 in Patients With 肌萎缩侧索硬化症",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 9,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01583088"
+      "url": "https://clinicaltrials.gov/study/NCT05866926"
+    },
+    {
+      "id": "trial-NCT04233099",
+      "title": "Salivary Biomarker Discovery by Raman Spectroscopy in ALS (SalivALS)",
+      "titleZh": "Salivary 生物标志物 Discovery by Raman Spectroscopy in ALS (SalivALS)",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT04233099"
+    },
+    {
+      "id": "trial-NCT05981040",
+      "title": "Efficacy, Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of ZYIL1 in Patients With Amyotrophic Lateral Sclerosis",
+      "titleZh": "Efficacy, Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of ZYIL1 in Patients With 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT05981040"
+    },
+    {
+      "id": "trial-NCT06351735",
+      "title": "Efficacy and Safety of Deep Cervical Lymph Node-vein Bypass Surgery in ALS Amyotrophic Lateral Sclerosis",
+      "titleZh": "Efficacy and Safety of Deep Cervical Lymph Node-vein Bypass Surgery in ALS 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT06351735"
+    },
+    {
+      "id": "trial-NCT03800524",
+      "title": "Safety and Efficacy of TUDCA as add-on Treatment in Patients Affected by ALS",
+      "titleZh": "待复核翻译：Safety and Efficacy of TUDCA as add-on Treatment in Patients Affected by ALS",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03800524"
+    },
+    {
+      "id": "trial-NCT02238626",
+      "title": "Ibudilast (MN-166) in Subjects With Amyotrophic Lateral Sclerosis (ALS)",
+      "titleZh": "Ibudilast (MN-166) in Subjects With 肌萎缩侧索硬化症 (ALS)",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT02238626"
+    },
+    {
+      "id": "trial-NCT01854294",
+      "title": "GM604 Phase 2A Randomized Double-blind Placebo Controlled Pilot Trial in Amyotrophic Lateral Disease (ALS)",
+      "titleZh": "GM604 II 期A 随机 Double-blind Placebo Controlled Pilot Trial in Amyotrophic Lateral Disease (ALS)",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01854294"
+    },
+    {
+      "id": "trial-NCT03560661",
+      "title": "Acoustic and Perceptual Markers of Dysarthria in Amyotrophic Lateral Sclerosis (ALS)",
+      "titleZh": "Acoustic and Perceptual Markers of Dysarthria in 肌萎缩侧索硬化症 (ALS)",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03560661"
+    },
+    {
+      "id": "trial-NCT01959373",
+      "title": "Dysfunctions and Plasticity Mechanisms of Motor System Assessed by Cortico-cortical and Cortico-muscular Coherence Analysis in Amyotrophic Lateral Sclerosis",
+      "titleZh": "Dysfunctions and Plasticity Mechanisms of Motor System Assessed by Cortico-cortical and Cortico-muscular Coherence Analysis in 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01959373"
+    },
+    {
+      "id": "trial-NCT00324454",
+      "title": "Levetiracetam for Cramps, Spasticity and Neuroprotection in Motor Neuron Disease",
+      "titleZh": "Levetiracetam for Cramps, Spasticity and Neuroprotection in 运动神经元病",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 13,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT00324454"
+    },
+    {
+      "id": "trial-NCT00561366",
+      "title": "A Multicenter, Double-Blind Study to Investigate the Safety and Efficacy of Arimoclomol in Volunteers With ALS",
+      "titleZh": "待复核翻译：A Multicenter, Double-Blind Study to Investigate the Safety and Efficacy of Arimoclomol in Volunteers With ALS",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT00561366"
     }
   ],
   "failedSources": [],
   "issueCounts": {
-    "疑似误收": 7,
-    "缺标识符": 0,
-    "缺摘要": 9,
-    "高优先级待复核": 18,
+    "疑似误收": 11,
+    "缺标识符": 4,
+    "缺摘要": 13,
+    "高优先级待复核": 19,
     "来源失败": 0
   },
   "reviewCounts": {
-    "待复核": 37
+    "待复核": 42
   },
   "relevanceCounts": {
-    "high": 25,
-    "low": 7,
-    "medium": 5
+    "high": 27,
+    "medium": 4,
+    "low": 11
   }
 }
