@@ -1,14 +1,73 @@
 {
-  "updatedAt": "2026-12-04T11:01:19.176Z",
+  "updatedAt": "2026-12-05T03:37:22.613Z",
   "period": {
     "days": 10,
-    "from": "2026-11-25",
-    "to": "2026-12-04"
+    "from": "2026-11-26",
+    "to": "2026-12-05"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 57,
+  "count": 75,
   "articles": [
+    {
+      "id": "pmid-43138521",
+      "pmid": "43138521",
+      "doi": "10.1212/CPJ.0000000000200689",
+      "title": "A 2-Step Blood Neurofilament Algorithm for Biomarker-Supported Diagnosis of Amyotrophic Lateral Sclerosis.",
+      "abstract": "Timely diagnosis of amyotrophic lateral sclerosis (ALS) remains challenging because criteria rely on evolving clinical signs. Although CSF neurofilament (NF) analysis supports diagnosis, it requires a lumbar puncture (LP). We evaluated whether a risk-stratified blood NF-based algorithm could decrease the number of LPs in the event of biomarker-supported clinical diagnosis of ALS. We analyzed blood samples from 178 individuals with suspected motor neuron disease (110 confirmed ALS and 68 ALS mimics) and 47 neurologically relevant controls. Samples originated from a prospectively collected biobank collection at our tertiary care center. Blood neurofilament light chain (NfL, Lumipulse) and phosphorylated neurofilament heavy chain ([pNfH], Euroimmun) were retrospectively measured. We compared binary cutoff and 2-cutoff models based on preset sensitivity and specificity and developed a 2-step blood-based algorithm involving initial risk stratification based on NfL, followed by reflex pNfH testing for indeterminate cases. Primary endpoints included accuracy, positive/negative predictive value (PPV/NPV), and proportion of individuals for whom CSF testing could be avoided. NfL discriminated ALS from controls with an AUC of 0.914 (95% CI 0.875-0.952), outperforming pNfH (AUC of 0.835 (95% CI 0.780-0.889); P DeLong = 0.004). At a high-sensitivity (90%) threshold, NfL excluded ALS in 81.7% of controls (NPV 89.5%) and saved 46.7% of LPs, whereas pNfH ruled-out 42.6% (NPV 81.7%) and saved 26.7% of LPs. At a high-specificity (90%) threshold, NfL ruled-in 81.8% of ALS cases (PPV 88.2%) and reduced 45.3% of LPs, while pNfH ruled in 63.6% (PPV 85.4%) and reduced LPs in 36.4%. A 2-cutoff model increased LP avoidance (NfL: up to 92.0%; pNfH: up to 63.1%) while maintaining a high blood-based accuracy (NfL: 88.9%; pNfH: 83.8%). A 2-step algorithm using NfL with reflex pNfH achieved blood-based accuracies of 88.9%-93.2% and reduced LPs by 59.1%-96.4% across different thresholds. A 2-step, blood neurofilament-based algorithm provides high diagnostic accuracy and substantially reduces the number of LPs in the event of biomarker-supported clinical diagnosis of ALS. External validation could establish this scalable, minimally invasive workflow as a frontline biomarker strategy in routine ALS diagnosis. This study provides Class II evidence that a 2-step blood neurofilament level measurement accurately distinguishes patients with ALS from those with other neurologic disorders.",
+      "journal": "Neurology. Clinical practice",
+      "authors": [
+        "Dubin J",
+        "De Vocht J",
+        "De Schaepdryver M",
+        "Van Damme P",
+        "Poesen K"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138521/"
+    },
+    {
+      "id": "pmid-43136203",
+      "pmid": "43136203",
+      "doi": "10.5603/pjnns.114545",
+      "title": "Brait-Fahn-Schwarz disease: review of the literature and potential new diagnostic criteria.",
+      "abstract": "Brait-Fahn-Schwarz disease (BFS) is a rare overlap syndrome in which Parkinson's disease (PD) is followed by amyotrophic lateral sclerosis (ALS). Key features include a good response to levodopa and the absence of clinically significant dementia in reported cases. In this review, we summarize current knowledge of BFS and analyze all cases reported in the literature, with the aim of proposing provisional diagnostic criteria to improve clinical recognition and diagnostic consistency. Overlap between ALS and parkinsonism has also been described in endemic regions such as Guam and the Kii Peninsula, where ALS-parkinsonism- dementia complex (ALS-PDC) is characterized by muscle atrophy, bulbar paralysis, dysarthria, dysphagia, progressive dementia, and parkinsonism. ALS-PDC is thought to be influenced by environmental factors. In contrast, BFS has been described in nonendemic populations in which PD precedes ALS without the dementia component typical of ALS-PDC. Although parkinsonian features may be observed in up to 17% of patients with ALS, only a small proportion meet full diagnostic criteria for both ALS and PD. Establishing standardized diagnostic criteria for BFS is important for improving recognition, increasing clinical awareness, enhancing diagnostic accuracy, and facilitating appropriate treatment. However, the rarity of reported cases and limited longitudinal data remain important limitations in defining its full clinical spectrum. Further research is needed to validate the proposed diagnostic framework for BFS. Larger studies with longer follow-up are required to confirm the characteristic clinical and biological features described in BFS, assess how frequently they occur, and improve our understanding of disease progression.",
+      "journal": "Neurologia i neurochirurgia polska",
+      "authors": [
+        "Przewodowski W",
+        "Milanowski ŁM",
+        "Koziorowski D",
+        "Acewicz A",
+        "Oskarsson B",
+        "Roemer S",
+        "Wszolek ZK"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136203/"
+    },
+    {
+      "id": "pmid-43138533",
+      "pmid": "43138533",
+      "doi": "10.1212/WNL.0000000000218785",
+      "title": "Effects of Hormone Replacement Therapy on the Risk and Prognosis of Amyotrophic Lateral Sclerosis.",
+      "abstract": "Hormone replacement therapy (HT) has been suggested to protect against the development of amyotrophic lateral sclerosis (ALS) and improve survival after diagnosis of ALS, but evidence from large-scale studies is limited. To determine whether HT lowers or increases the risk of developing ALS, we investigated the magnitude and timing of associated ALS risk. In addition, we assessed whether previous HT improves survival among female patients with ALS. In the nationwide population-based matched case-control study, we used individual-level data linkage across health registers from 1995 to 2021 to identify female patients with first-time ALS. Each patient was matched 1:10 with individuals from the general population by age, sex, and diagnostic index date. We used conditional logistic regression to examine the relative risk of ALS associated with previous HT use. In the cohort analysis of patients with ALS, we used Cox regression to calculate short-term (1 year) and long-term (>1 year) mortality hazard ratios (HRs) after ALS diagnosis, comparing patients with ALS exposed to prediagnostic HT with those with ALS not receiving prediagnostic or postdiagnostic HT. Of the 2,170 female ALS cases and 21,710 controls, an increasing number of ALS cases were diagnosed during the study period, and the median age was 68 years (interquartile range: 60-75 years). A total of 510 cases (23.5%) and 4,830 controls (22.3%) received HT before ALS, yielding a matched odds ratio of 1.1 (95% CI 1.0-1.2) for ALS. No temporal association between HT and reduced ALS risk was found. Compared with patients with ALS who received prediagnostic HT (N = 510), patients with ALS without prediagnostic or postdiagnostic HT (N = 1,630) were followed for similar durations, with a median follow-up of 490 and 450 days, respectively. Short-term survival was 61.9% (95% CI 57.4-62.2) and 60.0% (95% CI 57.4-62.2) for patients with ALS with and without HT, respectively, resulting in a mortality HR of 0.9 (95% CI 0.8-1.1). Long-term survival was similar in patients with ALS with and without HT (mortality HR of 0.9; 95% CI 0.8-1.1). Previous HT did not protect against ALS development or improve survival among women diagnosed with ALS. The study was unable to determine whether HT initiated after diagnosis improves survival; thus, this warrants further investigation.",
+      "journal": "Neurology",
+      "authors": [
+        "Levison L",
+        "Andersen H"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138533/"
+    },
     {
       "id": "pmid-43132976",
       "pmid": "43132976",
@@ -270,6 +329,30 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126216/"
     },
     {
+      "id": "pmid-43138119",
+      "pmid": "43138119",
+      "doi": "10.1159/ene/acsag005",
+      "title": "Needs and Expectations of ALS Patients and Caregivers: An Integrated Perspective.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disease requiring complex multidisciplinary care. As disability advances, patients' and caregivers' needs may diverge. The objectives of the study were to assess needs, priorities and satisfaction with care among people with ALS (pALS) and their caregivers; to examine the association between satisfaction and quality of life (QoL); to explore differences according to clinical characteristics; to understand the Italian ALS community's willingness to engage in research. In this cross-sectional multicenter study, 154 pALS and 211 caregivers were recruited (July 2021-November 2022). Structured interviews explored information received, care priorities, research expectations and satisfaction. Answers to the interview were compared between patients and caregivers and between different patients' subgroups with the chi-square or Fisher's exact test. The scores of QoL questionnaires were compared between satisfied and unsatisfied patients (ALSAQ-40) and caregivers (SF-36) with the Wilcoxon-Mann-Whitney test. Patients prioritized finding a cure (95%) and overcoming disease-related limitations (72%) over safe and tolerable drugs (55%), similarly to caregivers. Research on psychological and emotional support was rated more important by caregivers (70%) than patients (49%). QoL was higher among satisfied patients, with better ALSAQ-40 scores in mobility, daily activities, communication and emotional domains. Caregivers needing urgent psychological support were fewer among the satisfied (35%) than the not satisfied (50%), and SF-36 mental health scores were also higher in satisfied caregivers. Incorporating both pALS and caregiver perspectives into clinical practice and research planning may enhance patient- and family-centered care, improve QoL, and better align healthcare research and resources with societal needs.",
+      "journal": "European neurology",
+      "authors": [
+        "Bianchi E",
+        "Beghi E",
+        "Carlino A",
+        "Cerri F",
+        "Lunetta C",
+        "Vitelli E",
+        "Al-Chalabi A",
+        "Leone MA",
+        "Pupillo E"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138119/"
+    },
+    {
       "id": "pmid-43126131",
       "pmid": "43126131",
       "doi": "10.1016/j.neuron.2026.11.002",
@@ -320,6 +403,26 @@
       ],
       "publishedAt": "2026-12-02",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42581651/"
+    },
+    {
+      "id": "pmid-43138139",
+      "pmid": "43138139",
+      "doi": "10.1159/000550424",
+      "title": "Utility of Simple Speech Measures in Amyotrophic Lateral Sclerosis Assessment: Focus on Alternating Motion Rate as a Screening Tool.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disorder characterized by progressive degeneration of motor neurons. Early detection of bulbar symptoms is crucial for timely diagnosis and intervention; however, variability in symptom progression complicates clinical assessment. This retrospective observational study aimed to classify patients with ALS into three groups - spinal onset, spinal onset with bulbar involvement, and bulbar onset - and to identify speech evaluation metrics that effectively differentiate these groups. Data from 68 patients with ALS were retrospectively analyzed. Speech samples were collected and evaluated for alternating motion rate (AMR), maximum phonation time (MPT), nasality, maximum tongue pressure (MTP), speech rate, and speech intelligibility. Group comparisons and receiver operating characteristic (ROC) curve analyses were conducted to assess discriminatory ability. AMR significantly differed among the three groups, with the spinal-onset group demonstrating the highest rates and the bulbar-onset group showing the lowest rates. ROC analysis indicated that AMR exhibited excellent discriminatory power, particularly in distinguishing spinal-from bulbar-onset ALS. Significant differences were also observed in MTP, nasality, speech rate, and speech intelligibility, although some metrics were less effective in differentiating the intermediate group. No significant group differences were found in MPT. These findings suggest that the AMR is a sensitive and easily administered measure for detecting bulbar symptoms and distinguishing ALS subtypes. The intermediate characteristics observed in the spinal-onset with bulbar involvement group support this classification as a distinct clinical phenotype. Combining AMR with secondary measures such as MTP, nasality, speech rate, and speech intelligibility may enhance early detection of bulbar symptoms and improve clinical decision-making.",
+      "journal": "Folia phoniatrica et logopaedica : official organ of the International Association of Logopedics and Phoniatrics (IALP)",
+      "authors": [
+        "Tsujisawa Y",
+        "Takahashi-Iwata I",
+        "Yabe I",
+        "Mukaino M",
+        "Shibamoto I"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138139/"
     },
     {
       "id": "pmid-43122800",
@@ -411,6 +514,434 @@
       ],
       "publishedAt": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43117623/"
+    },
+    {
+      "id": "pmid-43137388",
+      "pmid": "43137388",
+      "doi": "10.1002/alz71965_009081",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Frontotemporal dementia (FTD) involves deterioration of behavior, executive function, personality/traits and frontotemporal lobar degeneration (FTLD). FTLD with TDP43-positive inclusions (FTLD-TDP), frequently coexists with amyotrophic lateral sclerosis (ALS), which is also marked by TDP-43 pathology. Individuals carrying mutations in the ERBB4 gene develop autosomal dominant FTLD/ALS or ALS alone. ERBB4 variants p.R927Q or p.I712M demonstrate reduced phosphorylation in response to neuregulin-1β stimulation, suggesting that impaired ERBB4 signaling contributes to pathogenesis of FTLD/ALS or ALS. Determining the neuropathological changes associated with ERBB4 mutations is our goal. We generated mice carrying p.I712M (familial FTLD/ALS) or p.R927Q (familial ALS only) Erbb4 mutations. Behavioral studies were performed using Barnes Maze (BM) and Open Field Assays (OFA); gait and mobility were assessed with CatWalk (CW); and body composition was measured by DXA scans in Erbb4-R927Q mutants and wild-type (WT) littermates. At two years of age, multiple organs and tissues were collected for histological imaging and molecular analyses. Plasma was obtained for biomarker studies using Quanterix TM Simoa-assays. FLIPR ion flux assays were conducted on cortical and hippocampal neurons from mutant and WT mouse embryos and on differentiated motor neurons from WT and mutant human stem cells. Mutant mice took longer to find the goal box in the Barnes Maze (BM) and remained closer to the perimeters in BM and Open Field Assay (OFA), indicating impaired spatial learning and increased anxiety. CW analysis (six compliant walks per animal) showed lower hindlimb paw-print intensities and altered gait in mutants. DXA scans showed reduced lean mass in heterozygotes compared to wild-type mice, particularly in the limbs. Human ERBB4-R927Q motor neurons show decreased neuronal length/branching. Histopathological analysis of mouse tissues revealed phenotypes in brain regions and sciatic nerves, with the most pronounced changes in the gastrocnemius muscles of heterozygotes. Findings suggest that Erbb4-R927Q mutations contribute to FTLD and ALS phenotypes. Further studies are ongoing, including expanded behavioral testing across additional animals and ages, and analyses of Erbb4-I712M mutants. Neuropathological assessments are in progress, including stereology and morphometry to evaluate the loss of ErbB4-expressing inhibitory interneurons and motor neurons, synaptic loss, and the temporal progression of these changes.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Spyropoulos DD",
+        "Jenkins DP",
+        "Ivey BT",
+        "Hamlett ED",
+        "Pytel D",
+        "Carroll SL"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137388/"
+    },
+    {
+      "id": "pmid-43137252",
+      "pmid": "43137252",
+      "doi": "10.1002/alz71965_001520",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "In amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), the nuclear RNA-binding protein TDP-43 mislocalises to the cytoplasm and forms insoluble aggregates, but the mechanisms controlling this remain unclear. We define a native TDP-43 interactome in human SH-SY5Y cells and identify proteins linked to the 5-methylcytosine (m5C) RNA modification as highly enriched. Using a Drosophila model of TDP-43 pathology, we show that aberrant activity of m5C-RNA methyltransferases Nsun1 drives TDP-43-induced m5C-RNA hypermethylation, whereas Nsun1 down-regulation alleviates TDP-43-induced degeneration, lifespan deficits, and cytoplasmic accumulation. In human cells, TDP-43 selectively interacts with NSUN1 isoform 3 independently of RNA. Furthermore, NSUN1 is nucleolar and TDP-43 is largely nucleoplasmic, yet they interact in both compartments, suggesting functional roles beyond their predominant localisations. In ALS/FTD postmortem frontal cortex, NSUN1 isoform 3 persists, whereas the shorter isoform is reduced, suggesting that a pool of NSUN1 capable of contributing to pathological TDP-43 interactions remains in disease. These findings suggest that TDP-43 neurotoxicity is coupled to NSUN1 activation and m5C-RNA methylation, revealing a potential therapeutic axis in ALS/FTD.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Torres MP"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137252/"
+    },
+    {
+      "id": "pmid-43137248",
+      "pmid": "43137248",
+      "doi": "10.1002/alz71965_000898",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Dysfunctional TDP43, driven by genetic mutations, hyperphosphorylation, ubiquitination, and cleavage, forms insoluble aggregates in the cell cytoplasm. These aggregates are pathological hallmarks in the brain and spinal cord of patients with amyotrophic lateral sclerosis (ALS), frontotemporal lobar degeneration (FTLD), and limbic predominant age-related TDP-43 encephalopathy (LATE). These inclusions are also present in other neurodegenerative diseases, including Alzheimer's disease, chronic traumatic encephalopathy (CTE), and Parkinson's disease. As an RNA-binding protein, TDP43 dysfunction can also disrupt proper RNA processing, resulting in unstable or alternative splicing. We sought to develop research tools to specifically detect and evaluate TDP43 mislocalization, phosphorylation, aggregation, and dysfunction, as well as the protein products resulting from TDP43-mediated improper RNA processing. Rabbits were immunized with antigens against key markers and readouts for TDP43 dysfunction, including phospho-TDP43, stathmin-2, cryptic HDGFL2, and NPTX2. Novel antibodies were validated by western blot using endogenous, TDP43 knockout (KO), and transfected cell models. Cells were treated with the proteasome inhibitor MG-132 or sodium arsenite to induce oxidative stress, TDP43 phosphorylation, and aggregation. A library of internal and commercially available monoclonal antibodies with distinct epitopes was validated by ELISA using relevant cell models to identify specific and sensitive matched pairs. We developed and extensively validated a number of monoclonal antibody research tools to detect total and phospho-TDP43, Stathmin-2, cryptic HDGFL2, and NPTX2. Antibody pairs were also identified that can be leveraged to characterize and study neurodegenerative diseases associated with TDP43 pathology. We continue to develop novel monoclonal antibodies and immuno-based assays to investigate TDP43 dysfunction, developing antibodies to key TDP43 post-translational modifications (PTMs) and disease-relevant targets affected downstream. These reagents will enable researchers to examine the consequences of TDP43 dysfunction in immortalized cells, iPSCs, and patient-derived tissues and biofluids utilizing methods such as western blot, immuno-based imaging, and pair-based assays.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Hirschfeld J",
+        "Wiersma V",
+        "Aiello A",
+        "Polymenidou M",
+        "Cho RW"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137248/"
+    },
+    {
+      "id": "pmid-43137174",
+      "pmid": "43137174",
+      "doi": "10.1002/alz71965_001688",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Genetic variation affects neurodegenerative diseases through complex regulatory mechanisms, opening up the possibility of measuring this in the CSF proteomic profiles. However, strong correlations and interactions among CSF proteins complicate the identification of upstream regulatory drivers and limit biological interpretation. Using whole-genome sequencing data and CSF proteomics measurements (Olink Explore 3072 platform) from the BioFINDER-2 cohort (n = 1,711), we performed genome-wide protein quantitative trait locus (pQTL) analyses for CSF proteins (n = 1,183). Independent lead pQTLs were defined at p < 5 × 10 -8 following LD-based clumping (Figure 1). We also curated genome-wide significant risk variants reported for Alzheimer's disease (AD), Parkinson's disease (PD), and amyotrophic lateral sclerosis (ALS) from published GWAS. These established variants, together with our in-house CSF pQTLs, were incorporated as genetic anchors in a Bayesian network framework to integrate CSF proteomic profiles and infer directed conditional dependencies among proteins, essentially removing deplicative correlations and leaving directed hierarchical relationships (Figure 1). Among 1,377 CSF proteins, we identified 10,715 independent lead pQTLs across 976 CSF proteins. Of these associations, 2,509 (23.4%) were classified as cis-pQTLs (variants located within ±1 Mb of the corresponding protein-coding gene), while the remaining 8,206 (76.6%) were trans-pQTLs. We further curated 397 established risk variants (19 is overlapped with pQTL in our cohort) spanning 240 genes from previous studies (Table 1). Among them,102 risk variants mapped to genes proximal to CSF pQTL loci (nearest gene), and 92 mapped within gene bodies harboring pQTL signals. PD variants accounted for most overlaps, with 16 direct CSF pQTL associations, compared with three for AD and none for ALS. These risk pQTLs and variants, were incorporated as genetic anchors in Bayesian network analysis (Figure 1). The resulting hierarchical network showed a hierarchical protein architecture characterized by a limited number of upstream key proteins (Figure 2). Our study demonstrates that integrating CSF pQTLs with Bayesian network modeling can disentangle complex protein correlations and reveal shared genetic architecture. This framework highlights CSF proteins as intermediate molecular mediators of genetic risk and prioritizes influential upstream proteins for functional validation.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Zhang H",
+        "Karlsson L",
+        "Janelidze S",
+        "Palmqvist S",
+        "Stomrud E",
+        "Vogel J",
+        "Gaiteri C",
+        "Hansson O",
+        "Mattsson-Carlgren N"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137174/"
+    },
+    {
+      "id": "pmid-43137087",
+      "pmid": "43137087",
+      "doi": "10.1002/alz71965_009950",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Microglia are increasingly recognized as dynamic signaling hubs that integrate neuronal stress signals and shape disease trajectories across neurological disorders. Dysregulated innate immune activation in microglia is a shared feature of epilepsy and neurodegenerative diseases, yet the upstream pathways that link neuronal dysfunction to maladaptive microglial states and transcriptomic remodeling remain incompletely defined. In particular, how microglial immune signaling reshapes neuron-glia communication and drives disease associated gene expression programs relevant to therapeutic intervention is a critical open question. We employed integrated humanized cellular and in vivo models, including human iPSC derived microglia-neuron co cultures and disease relevant mouse models, combined with bulk and single cell transcriptomic profiling and complementary proteomic analyses. These approaches were applied to drug refractory epilepsy models, including Dravet syndrome, and to amyotrophic lateral sclerosis models characterized by TDP-43 pathology. Genetic and pharmacological perturbation of cyclic GMP-AMP synthase cGAS signaling was used to define causal links between innate immune activation and disease associated transcriptional states. Transcriptomic analyses revealed a robust type I interferon signature and activation of cGAS STING signaling in microglia from human drug refractory epilepsy samples and corresponding mouse models. In Dravet syndrome mice, hyperexcitable neurons released DNA that activated microglial cGAS, driving inflammatory gene programs and widespread neuronal transcriptomic alterations. Genetic reduction or pharmacological inhibition of cGAS normalized microglial inflammatory signatures, reversed neuronal gene expression changes, and significantly reduced epileptic phenotypes. In amyotrophic lateral sclerosis, cGAS expression was elevated in activated microglia in patient brains. In human iPSC derived co cultures, neuronal TDP-43 pathology triggered microglial cGAS activation, leading to disrupted lysosomal, phagocytic, and RNA processing programs. cGAS inhibition restored microglial homeostatic transcriptional states, reduced phosphorylated TDP 43, and reversed TDP-43 associated cryptic exon inclusion. In vivo, cGAS inhibition corrected widespread RNA splicing defects across neuronal and oligodendrocyte lineage cells and preserved motor function. These findings position microglial cGAS as a central transcriptomic regulator linking neuronal stress to maladaptive innate immune responses across epilepsy and neurodegeneration. Targeting cGAS reprograms microglial signaling, restores neuron-glia communication, and offers a unifying therapeutic strategy to enhance brain resilience.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Gan LG",
+        "Luo W"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137087/"
+    },
+    {
+      "id": "pmid-43136908",
+      "pmid": "43136908",
+      "doi": "10.1002/alz71965_002005",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Microglia are thought to play a key role in several neurological diseases, including Alzheimer's disease (AD). A specialized interaction site between microglial processes and neuronal soma, termed somatic purinergic junction, has been proposed to be a major site for microglial monitoring of neuronal health [1]. However, it is still largely unknown how these interactions are affected in neurodegenerative diseases. Given the contribution of TDP-43 pathology to multiple neurodegenerative disorders, including AD [2], frontotemporal dementia (FTD), and amyotrophic lateral sclerosis (ALS), we sought to quantitatively assess interactions between microglia and neuronal soma in a TDP-43 mouse model of neurodegeneration. We have previously developed an automated method to analyze microglia morphology leveraging advanced computer vision and machine-learning models. Building on this tool, we have now developed a fully automated method to detect and characterize interactions between microglia and the neuronal soma in multiplex immunofluorescence tissue sections co-stained for Iba-1, NeuN, and DAPI (Figure 1). We have applied this methodology to tissue sections from wild-type C57BL/6 mice that have undergone unilateral stereotaxic inoculation of adeno-associated virus (AAV) vectors (AAV-hTDP43ΔNLS or AAV-null control) into the substantia nigra pars compacta (SNc). Intraparenchymal injection of the AAV-hTDP43ΔNLS vector induced mislocalization of TDP43 to the cytoplasm of neurons in the SNc and midbrain. We found that the number of interactions, as well as the fraction of neurons with interactions, increased in the disease group compared to the control group. Further, by characterizing the size of the interactions, the morphology of the microglia in the interactions, and the location of the interactions on the microglia (i.e. microglial process-soma or soma-soma), we found that the nature of the interactions was also affected in the disease model. Assessment of microglia-neuron interactions can provide additional information about the microglial phenotype. These features may provide sensitive, quantitative measures for the preclinical assessment of disease-modifying therapeutic agents in neurodegenerative disease rodent models. [1] Cserép, C. et al. Science, 367: 528-537, 2020. [2] Meneses, A., et al. Mol Neurodegeneration, 16: 84, 2021.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Potvin-Trottier L",
+        "Breuillaud L",
+        "Naz A",
+        "Flores J",
+        "Bedell B"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136908/"
+    },
+    {
+      "id": "pmid-43136896",
+      "pmid": "43136896",
+      "doi": "10.1002/alz71965_009329",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "The most common genetic cause of frontotemporal degeneration (FTD) and amyotrophic lateral sclerosis (ALS) is a hexanucleotide repeat expansion in C9orf72 (C9). Prior work suggests that epigenetic C9 promoter methylation (C9pm) over 10% is a neuroprotective modifier of pathological burden, age at death, disease duration, and neurodegeneration [1,2,3]. C9pm values tend to be concordant within families, suggesting that additional genetic variation may contribute to this disease modifier. In this work, we studied C9+ family members to identify rare genetic variants related to high C9pm. Whole genome sequencing and Illumina Methylation Screening Array data were obtained for C9+ individuals from 11 families in the Penn FTD Center (N = 2-5 individuals per family). We identified 5 families with C9pm <10%, and 1 family with concordantly high C9pm >10% in all individuals tested. We ran Exomiser software in the remaining 5 families with discordant C9pm to identify rare genetic variants segregating with high C9pm. We further filtered to keep genetic variants with a frequency ≤0.01% in population databases, and genotype quality ≥99. Across the 5 families with discordant C9pm, we identified a total of 187 genetic variants segregating with high C9pm. Candidate genetic variants were identified in genes involved in autophagy and the endolysosomal system. Considering that these cellular functions are maintained by multiple parallel and tightly regulated pathways, future work is required to determine how altered activity in one component of these networks may modify C9pm. We studied 5 C9+ families with discordant C9pm and prioritized candidate genetic variants which segregate with high C9pm. This analysis identified rare genetic variants in biologically plausible pathways and provides a template for understanding genetic modifiers of heterogeneity in C9+ disease that we will extend to a larger cohort. [1] Liu et al., 2014; Acta Neuropathologica. [2] Russ et al., 2015; Acta Neuropathologica. [3] McMillan et al., 2015; Neurology.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Dehghani N",
+        "Suh E",
+        "Wadhwani AR",
+        "Xu H",
+        "Dratch L",
+        "Snyder A",
+        "Irwin DJ",
+        "Zhou W",
+        "Deerlin VMV",
+        "Lee EB",
+        "McMillan CT"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136896/"
+    },
+    {
+      "id": "pmid-43136834",
+      "pmid": "43136834",
+      "doi": "10.1002/alz71965_005803",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Postmortem brain evaluations in older individuals frequently reveal multiple coexisting neuropathologies. When combined with clinical diagnostic inaccuracy, this substantially complicates the genetic disentanglement of neurodegenerative diseases (NDDs). To improve the characterisation of genetic risk and to capture both disease-specific and cross-disorder genetic signatures, we analysed a spectrum of NDDs using disease-specific and cross-disease polygenic risk scores (PRS) in the UK Biobank, restricting analyses to genes reported as being expressed in major brain cells microglia, astrocytes, oligodendrocytes, and neurons. We computed cell-type specific PRS for multiple NDDs and evaluated the ability of these PRS to predict several NDDs (dementia N = 8294, Alzheimer's Disease N = 3729, Parkinson's Disease with and without dementia N = 1132 and 2549, frontotemporal dementia N = 261, vascular dementia N = 1805 and amyotrophic lateral sclerosis N = 631) using Cox proportional hazards models in UK Biobank data. We also implemented Lasso regression to determine which combination of gene-sets best explain each NDD phenotype. Alzheimer's disease (AD) showed associations across all cell types, with oligodendrocyte- and astrocyte-based PRS demonstrating strong effects beyond APOE. Parkinson's disease (PD) without dementia also showed associations across all cell types. AD PRS and APOE status independently helped distinguish PD with and without dementia. PD without dementia and amyotrophic lateral sclerosis exhibited relatively distinct genetic profiles with minimal overlap with other NDDs. PRS for dementia-related diseases captured both shared and distinct genetic liability, with cell-type-specific gene sets (microglia, synapse, oligodendrocyte and astrocyte) explaining a substantial proportion of genetic risk.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Simmonds E",
+        "McKeever A",
+        "Fiorini F",
+        "Yaman U",
+        "Leonenko G",
+        "Taylor P",
+        "Chandran S",
+        "Ryten M",
+        "Khakh B",
+        "O'Brien JT",
+        "Spires-Jones T",
+        "Salih DA",
+        "Escott-Price V"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136834/"
+    },
+    {
+      "id": "pmid-43136816",
+      "pmid": "43136816",
+      "doi": "10.1002/alz71965_002532",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Early screening of underlying neuropathology is essential for the molecular-targeted therapies in Alzheimer's disease (AD). This study aimed to develop an artificial intelligence model to predict the neuropathology of AD and related neurodegenerative diseases from early clinical presentations. Clinical information was automatically extracted from medical records of 10,645 donors in the Mayo Clinic Brain Bank between 1997 and 2024 using a pipeline incorporating fine-tuned large language models. Patients who developed any form of cognitive dysfunction, including amnesia, frontal presentations, speech/language disorder, apraxia, and cortical sensory deficit within three years of disease onset were included. Six machine learning models were trained using 198 clinical symptoms and neurological signs to predict neuropathologic diagnoses, including co-pathologies. Feature importance scores were calculated to quantify the contribution of each variable to individual predictions. Among 3,197 patients with cognitive dysfunction within three years of disease onset, those with minor pathologic diagnoses, representing fewer than 50 patients (1.56%), were excluded. The final cohort (n = 2,785) included patients with AD (n = 870), progressive supranuclear palsy (PSP, n = 538), Lewy body disease (LBD) with concomitant AD (PSP-AD, n = 506), frontotemporal lobar degeneration (FTLD, n = 194), corticobasal degeneration (CBD, n = 178), LBD (n = 164), PSP with concomitant AD (PSP-AD, n = 121), multiple system atrophy (MSA, n = 118), and amyotrophic lateral sclerosis (ALS, n = 96). Among the six models, CatBoost algorithm achieved the highest performance, with an area under the receiver operating characteristic curve (AUROC) of 0.82 for predicting the nine diagnostic categories. The model demonstrated excellent discrimination for ALS (AUROC = 0.96), MSA (0.95), and PSP (0.88); good discrimination for AD (0.83), LBD (0.82), CBD (0.79), and FTLD (0.78); and fair discrimination for co-pathologies such as LBD-AD and PSP-AD (0.72). Grouping AD, LBD-AD, and PSP-AD into a single category increased the sensitivity for predicting AD pathology to 0.89, with a specificity of 0.72. Key contributors included age at onset, memory loss, repeated falls, and family history. This autopsy-confirmed diagnostic algorithm enables efficient early-stage screening for molecular-targeted therapies in AD.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Ono D",
+        "Sekiya H",
+        "Dickson DW"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136816/"
+    },
+    {
+      "id": "pmid-43136726",
+      "pmid": "43136726",
+      "doi": "10.1002/alz71965_002030",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "The PSEN1 c.1292C>A variant, is a well-recognized cause of autosomal dominant early-onset Alzheimer's disease in Mexico. Most patients present with cognitive impairment, however increasing evidence suggests that this variant might also cause symptoms beyond cognition such as seizures and motor manifestations. Characterizing these atypical presentations is essential to improve recognition and diagnostic accuracy, particularly in regions where this variant is frequent. We conducted a retrospective descriptive analysis of three Mexican patients carrying the PSEN1 c.1292C>A (Jalisco) variant who presented with atypical clinical features over the last five years. Clinical records were reviewed to extract clinical and para clinical data. All patients were evaluated at the National Institute of Neurology and Neurosurgery \"Manuel Velasco Suárez\" in Mexico City. Genetic confirmation of the PSEN1 c.1292C>A variant was obtained through targeted sequencing as part of routine clinical care. All identifiers were removed to ensure confidentiality. Case 1 was a 47-year-old man who developed cognitive impairment in his early thirties, followed by parkinsonism, behavioral changes, visual hallucinations, and rapid progression to severe disability. Case 2 was a 44-year-old man who presented with rapidly progressive asymmetric weakness evolving to a fulminant phenotype combining amyotrophic lateral sclerosis, frontotemporal dementia, and parkinsonism. Case 3 was a 48-year-old man who developed early cognitive decline with progressive gait impairment, rigidity, spasticity, and pyramidal signs leading to moderate-to-severe spastic paraparesis. In all cases, the final diagnosis was autosomal dominant Alzheimer's disease associated with the PSEN1 p.c.1292C>A variant, exhibiting prominent and atypical motor manifestations. The PSEN1 c.1292C>A variant can present with a wide variety of different phenotypes, including parkinsonism, spastic paraparesis, and motor neuron disease phenotypes. Awareness of this expanded phenotype is crucial to avoid diagnostic delays and misclassification in patients with early-onset neurodegenerative syndromes.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Ortega GAP",
+        "Esquivel-Zapata O",
+        "Ramírez-García MÁ",
+        "Ortíz ALS",
+        "Salazar SJH",
+        "de Montellano DJD",
+        "Martínez-Hernández HR",
+        "Yescas-Gómez P",
+        "Medina-Rioja R"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136726/"
+    },
+    {
+      "id": "pmid-43136620",
+      "pmid": "43136620",
+      "doi": "10.1002/alz71965_006059",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "LUBAC is an E3-ligase complex composed of three proteins (SHARPIN, HOIL-1L and HOIP) that catalyses the addition of linear (M1-linked) ubiquitin chains to promote cellular signalling. The deubiquitinases (DUBs) OTULIN and CYLD selectively remove M1-ubiquitin as a feedback mechanism and regulate LUBAC activity. M1-ubiquitin chains colocalise with tau neurofibrillary tangles (NFTs) and TDP-43 inclusions in post-mortem brain-samples from Alzheimer's disease (AD) and amyotrophic lateral sclerosis (ALS) patients. GWAS have identified single nucleotide polymorphisms in SHARPIN and HOIL-1L as genetic risk factors for late-onset AD, and a gain-of-function mutation in CYLD causes familial ALS and frontotemporal dementia (FTD). In the diseased brain, upregulation of NF-κB signalling can promote aggregate clearance and improve neuronal health, protecting against stress-induced necroptosis. Mechanisms to upregulate M1-linked ubiquitination and downstream neuronal NF-κB signalling may therefore be a beneficial therapeutic strategy in neurodegeneration. Cytokine stimulation of cell lines with target knockdown (siRNA) was used to activate NF-κB signalling responses, which were monitored using specific gene expression (qPCR), NF-κB phosphorylation (HTRF) and nuclear translocation (high-content imaging) assays. Cell lines included U2OS cells overexpressing NOD2 receptor and immortalised neurons and microglia (SH-SY5Y, BV2, HMC3). Target CRISPR-knockout was also used to engineer hiPSC-derived NGN2 neurons and macrophages. The upregulation of NF-κB inflammatory gene targets is shown in a model cell system following genetic depletion of either OTULIN or CYLD. Levels of CYLD target-gene expression were assessed using existing RNAseq datasets from human post-mortem AD brain, and both qPCR and Western blot analyses showed increased levels of CYLD, but not OTULIN, in neurons compared to iPSC-derived macrophages. Notably, OTULIN or CYLD knockdown in mouse glial cells does not lead to significant increases in inflammatory gene expression upon TNFα stimulation. On the other hand, significant increases in NF-κB phosphorylation are shown in hiPSC-derived NGN2 neurons with CYLD knockdown and TNFα stimulation or OTULIN knockout and NMDA stimulation. Our results indicate that reduction in cellular levels of the DUBs CYLD and OTULIN can enhance NF-κB signalling in cells, and that this effect is more pronounced in isolated neurons compared to microglia.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Mak N",
+        "Ellis M",
+        "Majernikova S",
+        "Maliar N",
+        "Pedley C",
+        "Murphy E",
+        "Kuan WL",
+        "Gospodinova K",
+        "Clarke J",
+        "Skidmore J",
+        "Mead E"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136620/"
+    },
+    {
+      "id": "pmid-43136572",
+      "pmid": "43136572",
+      "doi": "10.1002/alz71965_005430",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Frontotemporal dementia (FTD) is a heterogeneous group of progressive neurodegenerative disorders characterized by behavioral, language, executive, and/or motor dysfunction. The two main clinical variants are behavioral variant FTD (bvFTD) and the language variant-primary progressive aphasia (PPA). While more than half of cases are sporadic, 30-40% of patients have a positive family history. Up to one third of familial cases are associated with pathogenic mutations, most commonly in the GRN, MAPT, and C9ORF72 genes. This study included 195 consecutive patients diagnosed with probable or definite FTD spectrum disorders at the Center for Memory Disorders, Clinic of Neurology, University Clinical Centre of Serbia, between October 2009 and October 2024. Family history was assessed using the modified Goldman score (1-4). Molecular genetic testing included sequencing of the MAPT, GRN, and C9ORF72 genes. Patients negative for these mutations underwent clinical exome panel analysis comprising 4,813 genes associated with neurodegenerative diseases. A positive family history (Goldman score 1-3.5) was identified in 36.5% of patients, while 63.5% had no affected relatives. Pathogenic mutations were detected in 15 patients (7.7%): C9ORF72 in 11, GRN in 1, OPTN in 2, and VCP in 1. Mutations were most frequently observed in bvFTD (12 patients; 9.5% of bvFTD cases), including four patients with FTD-motor neuron disease overlap. GRN and OPTN mutations were identified in patients with PPA (4.9% of PPA cases). Mutations were more common in familial FTD (14.5%) than in sporadic cases (3.2%). Patients with genetic FTD were younger at disease onset (51.2 ± 7.7 vs. 62.5 ± 8.0 years; p < 0.001) and at evaluation (55.3 ± 8.4 vs. 59.3 ± 8.5 years; p < 0.001), and were more frequently female (73% vs. 44%; p < 0.05). Most FTD cases are sporadic, with genetic mutations accounting for a minority of patients. Earlier disease onset, prominent behavioral and psychiatric features, and signs of motor neuron disease may represent indicators for genetic testing.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Mandic G",
+        "Aleksic P",
+        "Stojkovic T",
+        "Marjanovic A",
+        "Okilj R",
+        "Novakovic I",
+        "Stefanova E"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136572/"
+    },
+    {
+      "id": "pmid-43136491",
+      "pmid": "43136491",
+      "doi": "10.1002/alz71965_009581",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Frontotemporal dementia (FTD) and amyotrophic lateral sclerosis (ALS) are clinically and pathologically overlapping disorders with shared genetic causes. We previously identified mutation of CYLD as a cause of disease in a European Australian family with FTD-ALS [Dobson-Stone et al Brain 2020;143:783-799]. CYLD is known to bind to FTD-ALS proteins TBK1, OPTN & SQSTM1/p62, and proteomic analyses show several other FTD-ALS proteins as putative CYLD interactors. We sought to investigate these interactions and identify whether known FTD- and/or ALS-causative mutations affect binding to CYLD. We curated a list of putative CYLD-interactor proteins through literature review. We identified additional neuronal CYLD interactors by overexpression of FLAG-tagged CYLD in SH-SY5Y cells, followed by anti-FLAG immunoprecipitation and label-free mass spectrometry quantitative proteomic analysis. Putative CYLD interaction partners were validated, and binding of wild-type versus mutant partners to CYLD was assessed, by co-immunoprecipitation. 114 proteins were >1.5-fold enriched in the SH-SY5Y CYLD immunoprecipitate relative to control, including two known CYLD binding partners. From these data and those from two other large-scale CYLD immunoprecipitation studies, we prioritised 11 putative CYLD interactors with high relevance to FTD and/or ALS for further analysis. We verified CYLD binding to six proteins encoded by genes that have been reported with FTD- and/or ALS-causative mutations: VCP, MATR3, TUBA4A, DCTN1, DNAJB6, ERLIN2. We also detected binding of CYLD to key TDP-43-regulated axonal maintenance protein STMN2. Of the nine missense mutations assessed in eight FTD-ALS disease genes, two led to a significant decrease in CYLD binding relative to wild-type: TBK1E696K and ERLIN2V168M. Our study has identified a physical interaction between CYLD and several other FTD-ALS proteins, indicating that CYLD-partner protein binding may play a central role in FTD/ALS pathogenesis. Altered CYLD binding in two ALS-causative mutations lends further support to the idea that CYLD's interactions with these proteins may act as a mechanism of disease. CYLD is a lysine 63 deubiquitinase and the FTD-ALS-causative CYLDM719V mutant shows a significant increase in deubiquitinase activity [Dobson-Stone et al 2020]. Future work should investigate whether the FTD/ALS-relevant partner proteins are targets for CYLD deubiquitination, which could suggest therapeutic possibilities.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Nesbitt E",
+        "Kim D",
+        "Xing O",
+        "Fitzpatrick L",
+        "Hallupp M",
+        "Lee A",
+        "Chung R",
+        "Fifita J",
+        "Kwok J",
+        "Dobson-Stone C"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136491/"
+    },
+    {
+      "id": "pmid-43136444",
+      "pmid": "43136444",
+      "doi": "10.1002/alz71965_007400",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Neuroinflammation has emerged as a central pathogenic mechanism across the frontotemporal dementia (FTD) spectrum, with recent evidence demonstrating that pro-inflammatory blood signatures correlate with microglial activation on PET imaging, predict clinical progression, and associate with survival outcomes. However large-scale and diverse cohorts focusing on inflammation research in this area are lacking to validate these markers for clinical implementation in sporadic FTD. Blood sampling offers a scalable, minimally invasive alternative to cerebrospinal fluid collection and PET imaging, enabling wider geographic deployment and inclusion of underrepresented populations. ON-FIRE is a UK-wide longitudinal observational study recruiting participants with FTD and related conditions (including behavioural variant, primary progressive aphasia, FTD-motor neurone disease, progressive supranuclear palsy, and corticobasal syndrome) and healthy controls from memory clinics, general practices, and neurology services. At baseline, participants complete cognitive testing (Montreal Cognitive Assessment, ACE-III, ACE-R, MMSE), provide blood samples for neurodegeneration and inflammatory biomarker analysis (cytokine profiling, immune cell phenotyping, proteomic studies), and complete clinical and lifestyle questionnaires. Informants complete separate assessments. Participants are followed up annually. When available, neuroimaging and CSF data are linked. In the first 12 months, ON-FIRE involved 22 research sites across the UK. We recruited 110 participants (mean age = 68.5 years, 46% female, from 9 different ethnic groups and 17% bilingual), comprising 103 patients (majority bvFTD, followed by nvfPPA and svPPA) and 7 healthy controls. Baseline blood samples underwent centralised processing, and aliquots of serum, plasma, DNA, RNA and PBMC were frozen. The study is still recruiting, expanded to 23 additional sites joining in the next 12 months, extending recruitment infrastructure across the UK and enhancing geographic diversity and representation. ON-FIRE has successfully established a geographically distributed network with robust participant engagement and rapid site expansion. Early biomarker analyses demonstrate distinct inflammatory signatures in FTD, supporting blood-based markers as feasible tools for inflammatory phenotyping. Ongoing follow-up data collection will validate these findings and establish inflammatory profiles predictive of disease progression, creating an international resource to accelerate therapeutic development in FTD.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Goddard J",
+        "Frohn R",
+        "Malpetti M"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136444/"
+    },
+    {
+      "id": "pmid-43136440",
+      "pmid": "43136440",
+      "doi": "10.1002/alz71965_009646",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "The heterogeneity of neurodegenerative diseases challenges accurate clinical diagnosis and pathological correlation. Traditional univariate methods often fail to capture the complex relationships between multi-domain clinical symptoms and the distinct neuropathological burden. This study utilizes longitudinal data from the National Alzheimer's Coordinating Center (NACC), a tertiary referral real-world database comprising clinical and post-mortem neuropathological data of both cognitively unimpaired and symptomatic participants. Participants' general characteristics and their clinical presentation (behavioral, cognitive, and functional) (n = 153 variables) documented at the last visit prior to death were jointly analyzed with their neuropathological data (n = 64 variables). A multi-block sparse Partial Least Squares (sPLS) approach was employed to identify latent clinico-pathological dimensions sharing variance between clinical and neuropathological blocks. Stability was assessed by internal cross-validation and bootstrapping procedures, and variable importance was determined by loading weights. The analysis identified three distinct clinico-pathological axes: Component 1 confirms a robust Alzheimer's disease (AD)-brain atrophy profile, linking cognitive decline not only to AD neuropathology but specifically to hippocampal and cortical atrophy. Component 2 revealed a behavioral-motor-frontotemporal lobar degeneration (FTLD) axis, linking behavioral and personality changes with FTLD with TAR DNA-binding protein 43 (TDP-43) pathology and motor neuron disease. Component 3 showed a neuropsychiatric-Lewy Body profile, linking sleep disturbances and visual hallucinations with Lewy Body pathology and substantia nigra neuron loss. Notably, demographic factors, such as living situation, age and sex also emerged as stable contributors to all profiles. Across all components, the clinical etiologic diagnosis was an accurate predictor for the underlying neuropathology. These findings demonstrate that sPLS effectively disentangles the complex, overlapping clinico-pathological features of neurodegenerative diseases. By mapping specific clinical clusters to their underlying pathological drivers, this approach reveals that demographic factors act as key determinants in the manifestation of clinical symptoms. Our results suggest that data-driven profiling, by integrating both biological and demographic heterogeneity, captures the disease reality more accurately than classical clinical classifications alone.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Rosen J",
+        "Kambeitz J",
+        "Jessen F"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136440/"
+    },
+    {
+      "id": "pmid-43136429",
+      "pmid": "43136429",
+      "doi": "10.1002/alz71965_009886",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Neuronal tau localizes to multiple cellular compartments including the axons, dendrites, and synapses, where it interacts with and regulates the functions of a diverse range of proteins. Tau misfolding and aberrant accumulation are central pathological features in Alzheimer's disease (AD) in which oligomeric tau (oTau) is considered one of the toxic species. However, the interactome network of oTau in AD remains poorly characterized. We used the proximity-dependent biotinylation by antibody recognition (BAR) approach coupled with mass spectrometry-based proteomics to identify oTau-associated proteins in postmortem AD brain tissue. BAR was applied in the inferior temporal gyrus (ITG) from Braak V-VI AD cases using the oTau-specific antibody TOC1. Primary antibody-omitted BAR was used as a control. Candidate oTau interactors were identified in at least two of the three replicates and were not identified in the control samples. Protein-protein interaction networks were generated using STRING. Gene Ontology (GO) analyses and KEGG pathway analyses were performed using the clusterProfiler package in RStudio. We identified 427 proteins as candidate oTau interactors in AD ITG tissue. GO cellular component analysis revealed significant enrichment of proteins associated with vesicles (260 proteins), synapses (135 proteins), the cytoskeleton (126 proteins), ribonucleoprotein granules (119 proteins), mitochondria (77 proteins), and lysosomes (52 proteins). GO molecular function analysis identified proteins involved in multiple pathways including ATP-dependent activity (39 proteins), kinase binding (37 proteins), ubiquitin ligase binding (18 proteins), and unfolded protein binding (13 proteins). KEGG analysis showed enrichment of proteins linked to neurodegenerative disease pathways, including AD (26 proteins), Parkinson's disease (28 proteins), amyotrophic lateral sclerosis (32 proteins), and Huntington's disease (26 proteins). Using BAR, we identified oTau interactions in human AD tissue. BAR is based on the conjugation of biotin to oTau proximal proteins which allows for in-tissue labeling overcoming limitations of traditional co-immunoprecipitation approaches that rely on cell lysis. Identification of oTau interacting proteins associated with multiple cellular compartments indicates various oTau-associated pathological pathways. This study identifies oTau interactors that can be validated for novel oTau-mediated neuron dysfunction and degeneration mechanisms in AD as well as potential therapeutic targets.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Atwa A",
+        "Grabinski T",
+        "Kanaan NM"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136429/"
+    },
+    {
+      "id": "pmid-43136403",
+      "pmid": "43136403",
+      "doi": "10.1002/alz71965_009645",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Nearly half of patients with frontotemporal lobar degeneration (FTLD) have underlying TDP-43 pathology (FTLD-TDP). FTLD-TDP is subclassified into types A to D according to the morphology and distribution of TDP-43 aggregates. Recently, FTLD-TDP pathological classification was updated to include a fifth subtype (TDP-43 type E) associated with motor neuron involvement and rapid clinical progression. However, these clinical features and similarities between FTLD-TDP type E pathological findings and those of FTLD-TDP type B have raised the question of whether FTLD-TDP type E might actually represent an early form of FTLD-TDP type B. To date, few cases of FTLD TDP-43 type E have been reported.​ METHODS: We describe the clinical and neuropathological findings in a patient with FTLD-TDP type E. The clinical examination comprised electromyography, 18-fluorodeoxyglucose positron emission tomography (FDG-PET), laboratory workup, cerebrospinal fluid (CSF) Alzheimer's disease (AD) biomarker analysis, testing for C9orf72, and an FTLD-targeted gene panel. A neuropsychological evaluation and brain magnetic resonance imaging (MRI) had previously been conducted at another center. A 68-year-old woman presented with a 4-year history of prominent personality change consistent with the full behavioral variant frontotemporal dementia (bvFTD) syndrome. The informant also reported progressive motor impairment. Family history of neurodegenerative or psychiatric disorders was negative. At first visit, her Mini-Mental State Examination score was 16/30. Neuropsychological evaluation showed predominant executive dysfunction. Neurological examination was notable for vertical gaze palsy, orofacial apraxia, left-dominant akinetic-rigid syndrome, freezing of gait, postural tremor, hyperreflexia of upper limbs, and atrophy of intrinsic hand muscles. Electromyographic findings demonstrated lower motor neuron involvement. Brain MRI and FDG-PET showed bilateral frontotemporal atrophy and hypometabolism. Laboratory workup, CSF AD biomarkers, and genetic testing were unremarkable. Based on the comprehensive clinical assessment, the diagnosis was bvFTD with motor neuron disease (MND). She died at age 69 from sudden cardiac arrest. Neuropathology revealed severe FTLD with type E TDP-43 inclusions exhibiting predominant diffuse neuronal deposits, scarce compact inclusions, synaptic background, abundant oligodendroglial inclusions, and early upper and lower MND. This case report adds to the characterization of clinicopathological correlates of FTLD-TDP type E. Our findings can help disentangle underlying pathological disease mechanisms.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Rubio-Guerra S",
+        "Castro JG",
+        "Selma-González J",
+        "Sala I",
+        "Sánchez-Saudinós MB",
+        "Zhu N",
+        "Barroeta I",
+        "Rojas-Garcia R",
+        "Turon-Sans J",
+        "Carbayo Á",
+        "Camacho V",
+        "Almenta D",
+        "Pérez-Blanco J",
+        "Bernal S",
+        "González-Quereda L",
+        "Molina-Porcel L",
+        "Dols-Icardo O",
+        "Alcolea D",
+        "Fortea J",
+        "Lleó A",
+        "Aldecoa I",
+        "Illán-Gala I"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136403/"
+    },
+    {
+      "id": "pmid-43136327",
+      "pmid": "43136327",
+      "doi": "10.1002/alz71965_003037",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "The most common cause of both frontotemporal dementia (FTD) and amyotrophic lateral sclerosis (ALS) is a repeat expansion in C9orf72. Poly-glycine-arginine (GR), a toxic peptide arising from the expansion, has recently been shown to cause neuroinflammation via the NLRP3 inflammasome. However, the mechanisms through which GR activates the inflammasome are unknown. We hypothesised that GR taken up by immune cells causes lysosomal stress, which is known to activate the NLRP3 inflammasome in other contexts, leading to release of the \"master\" pro-inflammatory cytokine, interleukin-1beta (IL-1beta) which triggers inflammation. Endolysosomal morphology, membrane integrity, and degradative function were assessed in HeLa cells, mouse primary macrophages and mixed glia exposed to GR peptide or vehicle using a combination of cell biological assays, immunofluorescence staining (IF), Western blotting and live-imaging. Lysosomal pH was also investigated using fluorescent probes. Inflammasome activation was quantified by IL-1beta ELISA of the culture media, and cell death was measured by LDH assay. Gene expression changes were analysed by RNAseq. We found that exposure to GR impaired lysosomal degradation of proteins in both immune cells and HeLa, indicating a lysosomal stress phenotype. Interestingly, GR caused lysosomal alkalinisation, with no evidence of lysosomal membrane permeabilisation. Pharmacological restoration of lysosomal acidity reduced GR-induced toxicity and IL-1beta release, indicating reduced inflammasome activation. Most previous literature implicates lysosomal membrane rupture and leakage of proteases into the cytosol as the mechanism through which lysosomal stress can lead to inflammasome activation in other diseases, therefore this link between lysosomal pH and NLRP3 is novel. RNAseq identified a mass downregulation of lysosomal genes, including v-ATPase subunits required for pH maintenance. Finally, LAMP1 IF revealed a significant reduction in the number of lysosomes per cell, suggesting downregulation of overall lysosomal biogenesis. Our findings demonstrate that C9orf72 GR causes downregulation of lysosomal gene expression, leading to reduced lysosomal number, impaired protein degradation and lysosomal alkalinisation in multiple cell types including immune cells. Furthermore, we show that restoring lysosomal acidity prevents NLRP3-dependent inflammation, triggered by GR, highlighting pharmacological modulation of lysosomal pH as a potential therapeutic strategy for FTD/ALS.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Sutherland C",
+        "Griffiths K",
+        "Lawrence C",
+        "Allan S",
+        "Brough D",
+        "Ryan S"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136327/"
+    },
+    {
+      "id": "pmid-43136291",
+      "pmid": "43136291",
+      "doi": "10.1002/alz71965_003214",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Alzheimer's disease (AD) and related dementias are an escalating public health challenge in India. In other populations, epigenetic associations with blood concentrations of neurodegenerative biomarkers have been detected. Understanding the epigenetic signatures of these biomarkers in India may provide insight for prevention and treatment in this understudied demographic. We conducted epigenome-wide association studies (EWAS) of five neurodegenerative biomarkers measured in blood - Aβ42/Aβ40, total tau (tTau), tau phosphorylated at threonine-181 (pTau), glial fibrillary acidic protein (GFAP), and neurofilament light chain (NfL) - using >900,000 CpGs in 1,139 participants from the Longitudinal Aging Study in India-Diagnostic Assessment of Dementia (LASI-DAD, mean age = 69.8). Associations between CpG methylation and biomarkers were assessed using a gamma generalized linear mixed-effects model, adjusting for age, sex, smoking, BMI, WBC proportions, epigenetic principal components, and technical variables. Significantly associated CpGs (FDR-q<0.05) were assessed for enrichment in genomic features, previously associated traits, and biological pathways. We applied clustering and factor analysis to identify common patterns of epigenetic associations. A total of 26 (pTau) to 1,346 (Aβ42/Aβ40) CpG sites were associated with each neurodegenerative biomarker. Identified CpGs for Aβ42/Aβ40, tTau, and GFAP were enriched in promoter regions, 1 st exon (Aβ42/Aβ40), and CpG islands (tTau and GFAP; all p < 0.0001). CpGs associated with Aβ42/Aβ40 were enriched for KEGG pathways including Prion disease, amyotrophic lateral sclerosis, Parkinson disease, and neurodegeneration, and Gene Ontology pathways related to inflammation and mitochondrial function (all p < 0.0001). Identified CpGs overlapped with those detected in EWAS of other traits including autoimmune diseases, lifestyle factors (BMI, fruit consumption, smoking), and mortality (all p < 0.002). Clustering and factor analysis showed that associated CpGs overlapped most strongly between Aβ42/Aβ40 and tTau (28 CpGs), two primary biomarkers of Alzheimer's disease, and between GFAP and NfL (24 CpGs), markers of neuroinflammation and neurodegeneration. Some overlapping CpGs have been associated with expression of genes in the brain previously linked to Alzheimer's disease pathology and/or neurodegeneration (MBNL1, NPM1, FADS2, ADGRA1, and NINL). Blood-based neurodegenerative biomarkers in older Indian adults have both individual and shared epigenetic signatures, which may be leveraged to inform biological mechanisms and improve clinical prevention and treatment of dementia.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": [
+        "Smith JA",
+        "Wang R",
+        "Ratliff S",
+        "Abu-Amara H",
+        "Zhao W",
+        "Crimmins E",
+        "Thyagarajan B",
+        "Anwar M",
+        "Hu P",
+        "Dey A",
+        "Dey S",
+        "Lee J",
+        "Kardia S",
+        "Morrison J"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136291/"
     },
     {
       "id": "pmid-43108579",
@@ -1209,148 +1740,6 @@
       ],
       "publishedAt": "2026-11-26",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43100034/"
-    },
-    {
-      "id": "pmid-43085525",
-      "pmid": "43085525",
-      "doi": "10.1016/j.brainres.2026.150669",
-      "title": "Blood transcriptome analysis nominated altered gene expression in spliceosome machinery and innate immunity in amyotrophic lateral sclerosis.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a devastating neurodegenerative disease characterized pathologically by nuclear depletion and cytoplasmic mislocalization of TAR DNA-binding protein 43 (TDP-43), which are associated with RNA mis-splicing events in neuronal genes. Transcriptomic studies have identified ALS-related molecular signatures in both peripheral blood and central nervous system tissues. However, transcriptomic alterations in Chinese ALS cohorts remain incompletely characterized, and the contribution of small nuclear RNAs (snRNAs), essential components of the spliceosome, remains largely unexplored. Here, we profiled the expression of protein-coding genes and snRNAs in peripheral blood mononuclear cells from 159 Chinese patients with ALS and 30 controls. We identified 207 upregulated and 980 downregulated genes in ALS, with the enrichment of multiple biological pathways. Notably, ALS-associated differentially expressed genes showed the activation of innate immunity and dysregulation of spliceosome machinery, including reduced expression of several U1 snRNA family members, such as RNU1-4, RNVU1-28, RNVU1-2A, RNVU1-31, RNU1-1, RNVU1-18, RNVU1-15 and RNVU1-7, accompanied by altered 5' splice-site recognition. Increased expression of candidate immune genes, including RNASE4, PGLYRP1, MMP9, FCGR3B and OLR1 were validated in an external ALS blood transcriptomic dataset. Together, these findings provide further evidence that innate immune-related transcriptional changes may represent a recurrent feature of ALS across populations, and may implicate snRNA dysregulation as a potential contributor to RNA-processing abnormalities in ALS.",
-      "journal": "Brain research",
-      "authors": [
-        "Lei H",
-        "Shen Y",
-        "Li Z",
-        "Yang H",
-        "Dong Y",
-        "Chen Y",
-        "Zhang M"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085525/"
-    },
-    {
-      "id": "pmid-43081733",
-      "pmid": "43081733",
-      "doi": "10.1080/21678421.2026.2752343",
-      "title": "Current rehabilitation approaches in ALS/MND and use of digital health technology; an international survey of occupational therapists and physiotherapists.",
-      "abstract": "Occupational Therapists (OTs) and Physiotherapists (PTs) provide rehabilitation at all stages of amyotrophic lateral sclerosis (ALS)/motor neurone disease (MND), but research is limited on current rehabilitation practice. In particular, little is known about digital health technology use, which is increasingly available in healthcare. This international online survey investigated current rehabilitation practices and digital health technology use among OTs and PTs. A 46-question survey consisting of open- and closed-ended questions targeted OTs and PTs through professional bodies, special interest groups, and social media. Questions explored symptom management, treatment strategies, and digital health technology use in ALS/MND. Quantitative data were analyzed primarily using descriptive statistics, while open-ended questions were qualitatively analyzed using thematic analysis. There were 240 responses from 16 countries (OTs = 85; PTs = 155). Respondents worked in ALS/MND for a median of 8 years (IQR 11). Fatigue (61.3%) and spasticity (45%) were the top symptoms often/always managed by respondents. OTs more frequently managed cognition, with PTs more frequently managing cough and secretions, pain, and prescribed exercise (stretches, strengthening, and aerobic). The majority (89%, n = 213) screened for falls. Only a minority (27%, n = 65) used digital health technology in ALS/MND. This survey investigated the current rehabilitation approaches and digital health technology use among OTs and PTs in ALS/MND. The survey confirmed the diverse and varied roles of OTs and PTs, with overlap in fatigue and spasticity management. Digital health technology use was low among OTs and PTs. These findings can inform future research into rehabilitation practices among OTs and PTs and digital health technologies development in ALS/MND.",
-      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
-      "authors": [
-        "Mc Tague A",
-        "Doyle L",
-        "Walls M",
-        "Murray D",
-        "Galvin M",
-        "Hardiman O",
-        "Meldrum D"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43081733/"
-    },
-    {
-      "id": "pmid-43008331",
-      "pmid": "43008331",
-      "doi": "10.1088/1741-2552/aec049",
-      "title": "Lower frequency ECoG features improve longitudinal stability of speech and hand-grasp detection in a patient with progressive ALS.",
-      "abstract": "Objective. Achieving long-term decoding stability is a critical challenge for chronic intracranial brain-computer interfaces (BCIs). High-gamma (HG) activity from intracranial recordings is the standard signal for BCI control, and lower-frequency features can enhance HG decoding performance. This study evaluated the longitudinal stability of speech and hand-grasp detection models using individual and joint spectral features, and the local motor potential (LMP). Approach. Longitudinal data from a single participant implanted with two 64-channel electrocorticographic arrays were used to evaluate the long-term stability of logistic regression models for speech and hand-grasp detection. Models were trained on individual frequency bands and on the LMP, a time-domain low-frequency feature, and evaluated over 21 months for speech and 13 months for grasp. The best-performing band features were then combined into multi-band models and analyzed for their spatial contributions. Main Results. The LMP yielded the most accurate single feature models in both tasks (speech 93.8%, grasp 99.4%) and showed little or no decline. Multi-band models combining HG with lower frequency bands were substantially more stable than HG-only models and outperformed the LMP models for speech but not grasp. HG accuracy degraded strongly for both tasks (speech:-4.3 percentage points per 100 days, or pp/100 d, grasp:-3.4 pp/100 d). HG+beta for speech showed a negligible decline (0.5 pp/100 d, 95.60.06% overall), and for grasp, delta alone showed remarkable stability (+0.5 pp/100 d), while HG+beta+delta maintained 98.20.09% overall accuracy with flat performance (+0.0 pp/100 d). The advantage of the multi-band models increased over time, reaching +20.6 pp for speech and +10.2 pp for grasp in the last 100 days. Significance. Incorporating lower-frequency neural activity yields more stable long-term speech and grasp detection than HG alone. These findings indicate that lower-frequency and multi-band features may reduce recalibration requirements for simple BCI tasks, and may complement the precision control provided by HG activity. Clinical Trial Information. ClinicalTrials.gov, registration number NCT03567213.",
-      "journal": "Journal of neural engineering",
-      "authors": [
-        "Wallner JJ",
-        "Angrick M",
-        "Luo S",
-        "Candrea D",
-        "Crone NE",
-        "Krusienski DJ"
-      ],
-      "publicationTypes": [
-        "Clinical Trial",
-        "Journal Article"
-      ],
-      "publishedAt": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43008331/"
-    },
-    {
-      "id": "pmid-43081698",
-      "pmid": "43081698",
-      "doi": "10.1080/21678421.2026.2758563",
-      "title": "Prevalence of C9orf72 hexanucleotide repeat expansions in a Mexican cohort of sporadic and familial amyotrophic lateral sclerosis.",
-      "abstract": "Objective: Pathological hexanucleotide repeat expansions (HRE) in the C9orf72 gene (≥30 repeats) are one of the most common genetic causes of amyotrophic lateral sclerosis (ALS) in European and North American populations. However, there is limited data on the size and distribution of C9orf72 HRE in admixed populations such as those found in Latin America. In this study, we sought to characterize the role of C9orf72 HRE in a Mexican cohort with ALS. Methods: Peripheral blood samples were obtained from participants of Mexican ancestry attending a multidisciplinary ALS clinic in Northern Mexico ( n = 102) and healthy neurological controls ( n = 75). We performed high-resolution repeat-primed PCR to determine the size and distribution of HRE per allele across both groups. In addition, we used two-sample Kolmogorov-Smirnov tests to compare allele-level HRE repeat size distributions between ALS cases, healthy controls and a comparative external dataset. Results: We identified three patients (2.9%) carrying pathological C9orf72 repeat expansions, of which two had a family history of ALS and asymptomatic family members with pathological C9orf72 expansions. Notably, all three patients originated from the same region in Northern Mexico. Kolmogorov-Smirnov testing did not identify statistically significant differences between ALS cases, healthy controls, and a comparative dataset. Conclusions: Our findings suggest that pathological C9orf72 expansions may not be a common genetic variant in this population. Additional studies are needed to confirm this observation, as well as determine whether regional genetic variation may play an important role in genetic risk stratification, particularly in admixed ALS populations.",
-      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
-      "authors": [
-        "Villalobos-Loredo M",
-        "Pons-Monnier GK",
-        "Martin Del Campo N",
-        "Mendiola-Garza G",
-        "Zarza-Gonzalez EA",
-        "Sanchez-Varela C",
-        "Frey-Leon E",
-        "Del Real Villa PA",
-        "Ortiz-Lopez R",
-        "Rojas-Martinez A",
-        "Martinez-Vazquez M",
-        "Moreno-Hoyos JF",
-        "Martinez HR",
-        "Cuevas-Diaz Duran R"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43081698/"
-    },
-    {
-      "id": "pmid-43086515",
-      "pmid": "43086515",
-      "doi": "10.1007/s12011-026-05373-2",
-      "title": "Recent Advances in the Role of Selenoproteins in Neurodegenerative Diseases.",
-      "abstract": "The central nervous system (CNS) is particularly susceptible to oxidative stress owing to its elevated oxygen (O 2 ) consumption, limited antioxidant defense, abundant lipid content, and relatively low regenerative capacity. Oxidative stress is a common denominator between various neurodegenerative diseases (NDs), including Alzheimer's disease (AD), Parkinson's disease (PD), Amyotrophic lateral sclerosis (ALS), and Huntington's disease (HD), where the antioxidant system becomes ineffective. In this context, selenoproteins play a pivotal role in mitigating oxidative damage in neurons and maintaining redox homeostasis. Moreover, mounting evidence has indicated that decreased levels of several selenoproteins are linked to age-related NDs. The human genome contains 25 selenoproteins that act as key antioxidant enzymes, including glutathione peroxidases (GPXs) and thioredoxin reductases (TXNRDs), which neutralize hydrogen peroxide (H 2 O 2 ) and lipid peroxide and regulate thiol-dependent redox signaling. In addition to this classical antioxidant defense, other categories of selenoproteins provide direct neuroprotective actions through various mechanisms related to NDs. Endoplasmic reticulum (ER)-resident selenoproteins such as selenoprotein T (SELENOT), selenoprotein M (SELENOM), and selenoprotein S (SELENOS) that contribute to protein quality control, Ca 2+ homeostasis and ER stress prevention are emerging as valuable targets in NDs. Nevertheless, the mechanisms underlying the beneficial effects of selenoproteins in the nervous system are not fully elucidated and require extensive research to pave the way to the application of these antioxidant proteins in NDs therapies.",
-      "journal": "Biological trace element research",
-      "authors": [
-        "Ghazzali O",
-        "Oukhrib M",
-        "Hjiej N",
-        "Cherkaoui M",
-        "Anouar Y",
-        "Boukhzar L"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43086515/"
-    },
-    {
-      "id": "pmid-43080154",
-      "pmid": "43080154",
-      "doi": "10.1242/jcs.265127",
-      "title": "TIP60-mediated acetylation remodels pathological FUS condensates and promotes lysosome-dependent clearance.",
-      "abstract": "Phase separation and pathological cytoplasmic accumulation of FUS mutants are central features of FUS-associated amyotrophic lateral sclerosis (ALS); yet, the mechanisms that regulate FUS mutant condensate dynamics and efficient clearance remain largely unclear. Here, we identify the lysine acetyltransferase TIP60 as a selective modifier of FUS mutant condensates. TIP60 preferentially associated with FUS R495X mutant condensates and reduced the condensate formation, while having minimal effects on wild-type FUS. TIP60 activation promoted FUS R495X degradation predominantly through the lysosome-dependent pathway. Acetylation proteomics identified FUS K312 as the major site acetylated by TIP60. Acetylation mimicry at K312 suppressed aberrant FUS R495X phase separation, accelerated lysosome-dependent clearance of aggregated FUS R495X, and attenuated FUS R495X-induced cytotoxicity. These findings suggest that TIP60 activation as a potential therapeutic strategy for FUS-associated ALS.",
-      "journal": "Journal of cell science",
-      "authors": [
-        "Wei P",
-        "Liu M",
-        "Shang Z",
-        "Zhou C",
-        "Wang Q",
-        "Niu S",
-        "Zheng Y",
-        "Jia D",
-        "Zhao L"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080154/"
     }
   ]
 }
