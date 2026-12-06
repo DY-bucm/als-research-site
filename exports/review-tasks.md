@@ -6,52 +6,48 @@
   - https://pubmed.ncbi.nlm.nih.gov/43131498/
 - [ ] 激素替代治疗对肌萎缩侧索硬化风险和预后的影响 (pmid-43138533)
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
-- [ ] 神经影像教学：肌萎缩侧索硬化症脑MRI上的酒杯征 (pmid-43131458)
+- [ ] 神经影像教学：肌萎缩侧索硬化症脑MRI上的高脚杯征 (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
-- [ ] [高优先级] 通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化的遗传谱 (pmid-43038492)
+- [ ] [高优先级] 通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化遗传谱 (pmid-43038492)
   - https://pubmed.ncbi.nlm.nih.gov/43038492/
-- [ ] 血浆P-Tau217诊断阿尔茨海默病的阈值在不同临床人群和实验室环境中的稳健性 (pmid-43038487)
+- [ ] 血浆P-Tau217诊断阈值在不同临床人群和实验室环境中的稳健性 (pmid-43038487)
   - https://pubmed.ncbi.nlm.nih.gov/43038487/
-- [ ] Brait-Fahn-Schwarz病：文献综述及潜在的新诊断标准 (pmid-43136203)
+- [ ] 肌萎缩侧索硬化-额颞叶痴呆谱系中的行为表现 (pmid-43140270)
+  - https://pubmed.ncbi.nlm.nih.gov/43140270/
+- [ ] [高优先级] TDP-43与翻译机器之间的相互作用被破坏会导致类似ALS和FTD的进行性TDP-43蛋白病 (pmid-43139831)
+  - https://pubmed.ncbi.nlm.nih.gov/43139831/
+- [ ] 以躯干前屈症为首发运动表现的肌萎缩侧索硬化-额颞叶痴呆重叠综合征 (pmid-43139656)
+  - https://pubmed.ncbi.nlm.nih.gov/43139656/
+- [ ] 神经退行性疾病中的N6-甲基腺苷RNA修饰：从分子机制到治疗机会 (pmid-43138918)
+  - https://pubmed.ncbi.nlm.nih.gov/43138918/
+- [ ] Brait-Fahn-Schwarz病：文献综述及潜在新诊断标准 (pmid-43136203)
   - https://pubmed.ncbi.nlm.nih.gov/43136203/
-- [ ] [疑似误收] 嗅觉系统、类淋巴系统与炎症反应如何单独或通过相互作用介导认知丧失与恢复的叙述性综述 (epmc-PMC-PMC13832281)
-  - https://europepmc.org/article/PMC/PMC13832281
-- [ ] [疑似误收] 用于解析跨脑部疾病共享及疾病特异性神经免疫景观的计算单细胞与空间多组学方法 (epmc-PMC-PMC13832292)
-  - https://europepmc.org/article/PMC/PMC13832292
-- [ ] 肌萎缩侧索硬化中的骨关节炎样表型：患者临床观察及SOD1G93A小鼠病理特征分析 (epmc-PPR-PPR1385807)
+- [ ] 激素替代治疗对肌萎缩侧索硬化风险及预后的影响 (epmc-MED-43138533)
+  - https://doi.org/10.1212/wnl.0000000000218785
+- [ ] 用于生物标志物支持的肌萎缩侧索硬化诊断的两步法血液神经丝蛋白算法 (epmc-MED-43138521)
+  - https://doi.org/10.1212/cpj.0000000000200689
+- [ ] 肌萎缩侧索硬化中的骨关节炎样表型：患者临床观察及SOD1G93A小鼠病理特征 (epmc-PPR-PPR1385807)
   - https://doi.org/10.21203/rs.3.rs-11424328/v1
 - [ ] 基于蛋白质比值的散发性肌萎缩侧索硬化脑脊液生物标志物研究 (epmc-PPR-PPR1385327)
   - https://doi.org/10.21203/rs.3.rs-11874900/v1
 - [ ] [疑似误收] 铜(I)光敏剂用于抗菌光动力疗法：从溶液研究到二氧化硅固定化复合材料 (epmc-MED-42619655)
   - https://doi.org/10.1039/d6dt00707d
-- [ ] [高优先级] 与ALS和FTD相关的C9orf72 G4C2重复序列与扩展片段ES9S相互作用促进核糖体聚集 (pmid-43132976)
+- [ ] [高优先级] 与ALS和FTD相关的C9orf72 G4C2重复序列与扩展片段ES9S相互作用以促进核糖体聚集 (pmid-43132976)
   - https://pubmed.ncbi.nlm.nih.gov/43132976/
-- [ ] VCP调控的蛋白质稳态：神经退行性疾病中的机制与治疗前景 (pmid-43132231)
+- [ ] [高优先级] VCP调控的蛋白质稳态：神经退行性疾病中的机制与治疗前景 (pmid-43132231)
   - https://pubmed.ncbi.nlm.nih.gov/43132231/
-- [ ] 衰老中的TDP-43蛋白病：失调的修饰网络作为临床异质性和治疗机会的潜在贡献因素 (pmid-43132196)
+- [ ] [高优先级] 衰老中的TDP-43蛋白病：失调的修饰网络作为临床异质性和治疗机会的潜在贡献因素 (pmid-43132196)
   - https://pubmed.ncbi.nlm.nih.gov/43132196/
 - [ ] [疑似误收] GRN突变型额颞叶痴呆中血管周围间隙弥散性受损：一种独特的病理生理特征 (pmid-43130650)
   - https://pubmed.ncbi.nlm.nih.gov/43130650/
-- [ ] [疑似误收] 来自巴拉圭蝎（Tityus paraguayensis）的新型富含二硫键毒液肽可增强胆碱能激动剂卡巴胆碱诱发的神经母细胞瘤钙信号 (pmid-43098209)
-  - https://pubmed.ncbi.nlm.nih.gov/43098209/
-- [ ] [疑似误收] 儿童神经炎症性疾病中免疫与胶质细胞多样性的单核测序图谱：原发性中枢神经系统血管炎与Rasmussen脑炎 (epmc-PMC-PMC13823679)
+- [ ] [疑似误收] 待复核翻译：Single-nuclei mapping of immune and glial diversity in pediatric neuroinflammatory diseases: primary central nervous system vasculitis and Rasmussen encephalitis (epmc-PMC-PMC13823679)
   - https://europepmc.org/article/PMC/PMC13823679
-- [ ] [疑似误收] 社论：衰老神经科学领域的女性：神经退行性疾病 (epmc-PMC-PMC13823454)
+- [ ] [疑似误收] 待复核翻译：Editorial: Women in aging neuroscience: neurodegenerative disorders (epmc-PMC-PMC13823454)
   - https://europepmc.org/article/PMC/PMC13823454
-- [ ] [疑似误收] 临床试验中等待植入式脑机接口资格评估的患者心理体验与信息需求：一项定性研究 (epmc-PMC-PMC13825181)
+- [ ] [疑似误收] Psychological experiences and information needs of patients awaiting eligibility assessment for an implantable brain–computer interface in a 临床试验: a qualitative study (epmc-PMC-PMC13825181)
   - https://europepmc.org/article/PMC/PMC13825181
-- [ ] [疑似误收] 待复核翻译：Open-weight language models for patient-level identification of neurological diseases from clinical notes across a multi-hospital data warehouse: a development, validation and population-scale study (epmc-PPR-PPR1385040)
-  - https://doi.org/10.64898/2026.12.03.26369365
-- [ ] [疑似误收] 待复核翻译：Synonymous variants alter splicing, RNA structure and miRNA binding in ALS genes (epmc-PPR-PPR1384954)
-  - https://doi.org/10.64898/2026.11.30.26368931
-- [ ] Expanding Access to Genetic Diagnosis in 肌萎缩侧索硬化症 in the Age of Gene-Targeted Therapy. (epmc-MED-43131498)
-  - https://doi.org/10.1212/cpj.0000000000200692
-- [ ] Utility of Simple Speech Measures in 肌萎缩侧索硬化症 Assessment: Focus on Alternating Motion Rate as a Screening Tool. (pmid-43138139)
-  - https://pubmed.ncbi.nlm.nih.gov/43138139/
-- [ ] 待复核翻译：Needs and Expectations of ALS Patients and Caregivers: An Integrated Perspective. (pmid-43138119)
-  - https://pubmed.ncbi.nlm.nih.gov/43138119/
-- [ ] Lipid metabolic dysregulation in 肌萎缩侧索硬化症: mechanisms, 生物标志物s, and therapeutic opportunities. (pmid-43126216)
-  - https://pubmed.ncbi.nlm.nih.gov/43126216/
+- [ ] [疑似误收] 待复核翻译：Physician and Hospital Outpatient Medicare Reimbursement for Non-Mandibular Facial Fracture Repair. (epmc-MED-43135522)
+  - https://doi.org/10.1002/lio2.70640
 - [ ] [高优先级] IC14 for Treatment of 肌萎缩侧索硬化症 (trial-NCT03508453)
   - https://clinicaltrials.gov/study/NCT03508453
 - [ ] [高优先级] 待复核翻译：Home-based Remote Digital Monitoring to Assess ALS Progression (Track ALS) (trial-NCT05276349)
