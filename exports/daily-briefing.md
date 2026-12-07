@@ -1,35 +1,35 @@
 # ALS 每日简报
 
-更新时间：2026-12-06
+更新时间：2026-12-07
 
-1. **用于肌萎缩侧索硬化生物标志物支持诊断的两步法血液神经丝蛋白算法**
-   - 临床试验 / 观察性临床研究（单中心回顾性，II级证据） / high
-   - 先NfL风险分层、后反射性pNfH检测的两步血液算法在不同阈值下达到88.9%-93.2%的准确性，并减少59.1%-96.4%的腰椎穿刺。
+1. **用于肌萎缩侧索硬化生物标志物支持诊断的两步血液神经丝蛋白算法**
+   - 临床试验 / 观察性临床研究（II级证据） / high
+   - 两步血液神经丝蛋白算法（NfL联合反射性pNfH）在疑似肌萎缩侧索硬化患者中实现88.9%-93.2%的准确性，并减少59.1%-96.4%的腰椎穿刺。
    - https://pubmed.ncbi.nlm.nih.gov/43138521/
-2. **基因靶向治疗时代扩大肌萎缩侧索硬化遗传诊断的可及性**
-   - 治疗 / 全国性登记处横断面在线调查（自报数据） / high
-   - 80.9%受访者完成基因检测，但仅32.0%接受遗传咨询；接受遗传咨询和新近诊断与检测完成率较高相关，家族史和城乡居住地无显著差异。
-   - https://pubmed.ncbi.nlm.nih.gov/43131498/
-3. **通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化遗传谱**
+2. **通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化遗传谱**
    - 生物标志物 / 观察性临床研究 / high
-   - 19.6%的ALS/PLS患者携带成人起病神经系统疾病相关基因的致病或可能致病性变异，其中4.8%涉及非ALS/FTD基因。
+   - 19.6%的ALS/PLS患者携带成人起病神经系统疾病相关基因的致病或可能致病变异，其中4.8%位于非ALS/FTD基因；变异携带者家族史更丰富且发病更早
    - https://pubmed.ncbi.nlm.nih.gov/43038492/
-4. **TDP-43与翻译机器之间的相互作用被破坏会导致类似ALS和FTD的进行性TDP-43蛋白病**
+3. **肌萎缩侧索硬化功能评定量表修订版（ALSFRS-R）的最小重要变化（MIC）：其是否随时间及临床表型呈现不变性？**
+   - 临床试验 / 观察性临床研究 / high
+   - ALSFRS-R的校正后MIC为-3.3且随时间降至-2.4，并因表型而异（肢体起病-3.8，延髓起病-4.8）；延髓起病者MDC持续较高，检测重要变化能力较差。
+   - https://pubmed.ncbi.nlm.nih.gov/43143615/
+4. **ASO介导的FUS敲低减轻成年斑马鱼ALS敲入模型的退行性运动表型**
+   - 临床试验 / 动物模型临床前研究 / high
+   - 成年期脑脊液注射ASO可强效持久敲低fus表达，并减轻FUS R521H斑马鱼的运动功能障碍和脊髓运动神经元丢失。
+   - https://pubmed.ncbi.nlm.nih.gov/43143564/
+5. **ZNF598调控的FAT10化修饰驱动多聚(GR)诱导的ALS/FTD发病机制中应激颗粒样collidosome的形成**
    - 治疗 / 动物/细胞实验 / high
-   - TDP-43与翻译机器相互作用的破坏足以驱动进行性TDP-43蛋白病，并在小鼠和iPSC模型中再现人类疾病特征。
+   - ZNF598介导的FAT10化修饰增强GR80稳定性并促进SG样collidosome形成，抑制该轴可减轻多聚(GR)神经毒性。
+   - https://pubmed.ncbi.nlm.nih.gov/43143226/
+6. **TDP-43与翻译机器之间的相互作用被破坏会导致类似ALS和FTD的进行性TDP-43蛋白病**
+   - 治疗 / 动物/细胞实验 / high
+   - TDP-43与翻译相关蛋白的相互作用在ALS/FTD中减少；缺失该结合基序足以在小鼠中引发进行性TDP-43病理、神经退行性变和认知运动缺陷。
    - https://pubmed.ncbi.nlm.nih.gov/43139831/
-5. **与ALS和FTD相关的C9orf72 G4C2重复序列与扩展片段ES9S相互作用以促进核糖体聚集**
-   - 治疗 / 体外结构生物学研究（冷冻电镜/冷冻电子断层扫描），待人工判定 / high
-   - 含G4C2重复的RNA通过与非翻译区扩展片段ES9S碱基配对直接结合40S核糖体亚基，促进核糖体-RNA高阶聚集体形成，且该过程与重复相关非AUG翻译相互独立。
+7. **待复核翻译：ALS- and FTD-associated C9orf72 G 4 C 2 repeats interact with expansion segment ES9S to promote ribosome aggregation.**
+   - 治疗 / 待人工判定 / high
+   - A hexanucleotide GGGGCC (G 4 C 2 ) repeat expansion in C9orf72 is the most common genetic cause of amyotrophic lateral sclerosis and frontotemporal dementia, yet the molecular mechanisms by which these repeats drive neurodegeneration are not fully understood.
    - https://pubmed.ncbi.nlm.nih.gov/43132976/
-6. **VCP调控的蛋白质稳态：神经退行性疾病中的机制与治疗前景**
-   - 临床试验 / 综述（非原始临床研究） / high
-   - VCP通过衔接蛋白/辅因子维持蛋白质稳态并清除错误折叠蛋白聚集体，在AD、PD、HD和ALS中可能因疾病与细胞背景发挥有益或有害作用；新近鉴定的VCP激活剂具有治疗潜力，但非选择性激活存在风险。
-   - https://pubmed.ncbi.nlm.nih.gov/43132231/
-7. **衰老中的TDP-43蛋白病：失调的修饰网络作为临床异质性和治疗机会的潜在贡献因素**
-   - 治疗 / 综述/荟萃分析 / high
-   - TDP-43的磷酸化、泛素化、乙酰化等PTM形成整合调控网络，其差异扰动模式可能贡献于TDP-43蛋白病的临床异质性；治疗应转向网络层面组合调节。
-   - https://pubmed.ncbi.nlm.nih.gov/43132196/
 8. **IC14 for Treatment of 肌萎缩侧索硬化症**
    - 临床试验 / 临床试验注册 / high
    - Status: WITHDRAWN.

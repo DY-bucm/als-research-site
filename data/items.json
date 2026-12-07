@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "generatedBy": "scripts/update-feed.mjs",
   "query": "\"amyotrophic lateral sclerosis\" OR \"motor neuron disease\" OR \"motor neurone disease\" OR \"SOD1 ALS\" OR \"C9orf72 ALS\" OR \"TDP-43 ALS\"",
   "meta": {
     "daysBack": 30,
-    "needsReview": 39,
+    "needsReview": 37,
     "sources": [
       {
         "source": "PubMed",
@@ -26,7 +26,7 @@
   "items": [
     {
       "id": "pmid-43138521",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-07",
       "source": "Neurology. Clinical practice",
       "title": "A 2-Step Blood Neurofilament Algorithm for Biomarker-Supported Diagnosis of Amyotrophic Lateral Sclerosis.",
       "summary": "Timely diagnosis of amyotrophic lateral sclerosis (ALS) remains challenging because criteria rely on evolving clinical signs. Although CSF neurofilament (NF) analysis supports diagnosis, it requires a lumbar puncture (LP). We evaluated whether a risk-stratified blood NF-based algorithm could decrease the number of LPs in the event of biomarker-supported clinical diagnosis of ALS. We analyzed blood samples from 178 individuals with suspected motor neuron disease (110 confirmed ALS and 68 ALS mimics) and 47 neurologically relevant controls. Samples originated from a prospectively collected biobank collection at our tertiary care center. Blood neurofilament light chain (NfL, Lumipulse) and phosphorylated neurofilament heavy chain ([pNfH], Euroimmun) were retrospectively measured. We compared binary cutoff and 2-cutoff models based on preset sensitivity and specificity and developed a 2-step blood-based algorithm involving initial risk stratification based on NfL, followed by reflex pNfH testing for indeterminate cases. Primary endpoints included accuracy, positive/negative predictive value (PPV/NPV), and proportion of individuals for whom CSF testing could be avoided. NfL discriminated ALS from controls with an AUC of 0.914 (95% CI 0.875-0.952), outperforming pNfH (AUC of 0.835 (95% CI 0.780-0.889); P DeLong = 0.004). At a high-sensitivity (90%) threshold, NfL excluded ALS in 81.7% of controls (NPV 89.5%) and saved 46.7% of LPs, whereas pNfH ruled-out 42.6% (NPV 81.7%) and saved 26.7% of LPs. At a high-specificity (90%) threshold, NfL ruled-in 81.8% of ALS cases (PPV 88.2%) and reduced 45.3% of LPs, while pNfH ruled in 63.6% (PPV 85.4%) and reduced LPs in 36.4%. A 2-cutoff model increased LP avoidance (NfL: up to 92.0%; pNfH: up to 63.1%) while maintaining a high blood-based accuracy (NfL: 88.9%; pNfH: 83.8%). A 2-step algorithm using NfL with reflex pNfH achieved blood-based accuracies of 88.9%-93.2% and reduced LPs by 59.1%-96.4% across different thresholds. A 2-step, blood neurofilament-based algorithm provides high diagnostic accuracy and substantially reduces the number of LPs in the event of biomarker-supported clinical diagnosis of ALS. External validation could establish this scalable, minimally invasive workflow as a frontline biomarker strategy in routine ALS diagnosis. This study provides Class II evidence that a 2-step blood neurofilament level measurement accurately distinguishes patients with ALS from those with other neurologic disorders.",
@@ -37,17 +37,17 @@
       "origin": "PubMed",
       "category": "临床试验",
       "priority": "high",
-      "evidenceLevel": "观察性临床研究（单中心回顾性，II级证据）",
+      "evidenceLevel": "观察性临床研究（II级证据）",
       "relevanceScore": 13,
       "relevanceFlag": "high",
-      "titleZh": "用于肌萎缩侧索硬化生物标志物支持诊断的两步法血液神经丝蛋白算法",
-      "summaryZh": "该研究在178例疑似运动神经元病患者和47例对照中，回顾性评估了血液NfL和pNfH检测。结果显示，先测NfL、对不确定者再测pNfH的两步算法，可在保持较高诊断准确性的同时显著减少腰椎穿刺需求。研究为单中心回顾性分析，尚需外部验证。",
-      "insight": "该研究提出了一种可扩展、微创的血液生物标志物分层流程，若经外部验证，有望减少ALS诊断中对脑脊液检测的依赖，对临床诊断路径优化具有直接参考价值。",
+      "titleZh": "用于肌萎缩侧索硬化生物标志物支持诊断的两步血液神经丝蛋白算法",
+      "summaryZh": "该研究开发了一种两步血液神经丝蛋白算法：先检测NfL进行风险分层，对不确定病例再反射性检测pNfH。在178例疑似运动神经元病患者中，该算法诊断准确性达88.9%-93.2%，并可减少59.1%-96.4%的腰椎穿刺，有望成为肌萎缩侧索硬化微创诊断的一线策略。",
+      "insight": "这项研究为肌萎缩侧索硬化的诊断提供了一种可扩展、微创的血液生物标志物路径，能显著减少腰椎穿刺需求，若经外部验证，可能改变临床诊断流程，尤其适合资源有限或不愿接受有创检查的患者。",
       "aiRead": {
-        "studyType": "单中心回顾性观察性诊断准确性研究",
-        "keyFinding": "先NfL风险分层、后反射性pNfH检测的两步血液算法在不同阈值下达到88.9%-93.2%的准确性，并减少59.1%-96.4%的腰椎穿刺。",
-        "limitation": "单中心回顾性设计，样本来自单一生物样本库，尚未进行外部验证。",
-        "watchNext": "关注该算法在多中心独立队列中的外部验证结果及其对实际诊断路径和诊断延迟的影响。"
+        "studyType": "回顾性观察性诊断准确性研究",
+        "keyFinding": "两步血液神经丝蛋白算法（NfL联合反射性pNfH）在疑似肌萎缩侧索硬化患者中实现88.9%-93.2%的准确性，并减少59.1%-96.4%的腰椎穿刺。",
+        "limitation": "回顾性设计、单中心来源，且未进行外部验证，结果需在前瞻性多中心队列中确认。",
+        "watchNext": "等待外部验证研究结果，以及该算法在常规临床路径中的前瞻性实施效果和成本效益分析。"
       },
       "tags": [
         "ALS",
@@ -58,13 +58,13 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "肌萎缩侧索硬化（ALS）的及时诊断仍然具有挑战性，因为诊断标准依赖于不断演变的临床体征。尽管脑脊液神经丝蛋白（NF）分析可支持诊断，但需要腰椎穿刺（LP）。我们评估了基于风险分层的血液NF算法是否能在生物标志物支持的ALS临床诊断中减少腰椎穿刺次数。我们分析了178例疑似运动神经元病个体（110例确诊ALS和68例ALS模拟者）以及47例神经学相关对照的血液样本。样本来源于我们三级医疗中心前瞻性收集的生物样本库。回顾性测量了血液神经丝轻链（NfL，Lumipulse）和磷酸化神经丝重链（pNfH，Euroimmun）。我们基于预设的敏感性和特异性比较了二分类截断值和双截断值模型，并开发了一种两步血液算法：先基于NfL进行初始风险分层，对不确定病例再进行pNfH反射检测。主要终点包括准确性、阳性/阴性预测值（PPV/NPV）以及可避免脑脊液检测的个体比例。NfL区分ALS与对照的AUC为0.914（95% CI 0.875-0.952），优于pNfH（AUC 0.835（95% CI 0.780-0.889）；P DeLong = 0.004）。在高敏感性（90%）阈值下，NfL在81.7%的对照中排除了ALS（NPV 89.5%），并节省了46.7%的腰椎穿刺，而pNfH排除了42.6%（NPV 81.7%），节省了26.7%的腰椎穿刺。在高特异性（90%）阈值下，NfL在81.8%的ALS病例中确认了诊断（PPV 88.2%），并减少了45.3%的腰椎穿刺，而pNfH确认了63.6%（PPV 85.4%），减少了36.4%的腰椎穿刺。双截断值模型提高了腰椎穿刺避免率（NfL：最高达92.0%；pNfH：最高达63.1%），同时维持了较高的血液检测准确性（NfL：88.9%；pNfH：83.8%）。使用NfL联合反射性pNfH的两步算法在不同阈值下实现了88.9%-93.2%的血液检测准确性，并将腰椎穿刺减少了59.1%-96.4%。基于血液神经丝蛋白的两步算法在生物标志物支持的ALS临床诊断中提供了高诊断准确性，并大幅减少了腰椎穿刺次数。外部验证可将这一可扩展、微创的工作流程确立为常规ALS诊断中的一线生物标志物策略。本研究提供了II级证据，表明两步法血液神经丝蛋白水平测量能准确区分ALS患者与其他神经系统疾病患者。",
-      "frontierRationale": "新近提出的两步血液神经丝蛋白算法在保持高诊断准确性的同时大幅减少腰椎穿刺，具有直接的ALS诊断转化价值。",
-      "aiReviewedAt": "2026-12-06T03:11:36.007Z"
+      "abstractZh": "肌萎缩侧索硬化的及时诊断仍具挑战性，因为诊断标准依赖于不断演变的临床体征。尽管脑脊液神经丝蛋白分析支持诊断，但需要腰椎穿刺。我们评估了基于风险分层的血液神经丝蛋白算法是否能在生物标志物支持的肌萎缩侧索硬化临床诊断中减少腰椎穿刺次数。我们分析了178例疑似运动神经元病个体（110例确诊肌萎缩侧索硬化，68例肌萎缩侧索硬化模拟者）和47例神经学相关对照的血液样本。样本来源于我们三级医疗中心前瞻性收集的生物样本库。回顾性测量了血液神经丝轻链（NfL，Lumipulse）和磷酸化神经丝重链（pNfH，Euroimmun）。我们基于预设的敏感性和特异性比较了二元截断值和双截断值模型，并开发了一种两步血液算法，包括基于NfL的初始风险分层，随后对不确定病例进行反射性pNfH检测。主要终点包括准确性、阳性/阴性预测值以及可避免脑脊液检测的个体比例。NfL区分肌萎缩侧索硬化与对照的AUC为0.914（95% CI 0.875-0.952），优于pNfH（AUC 0.835（95% CI 0.780-0.889）；P DeLong = 0.004）。在高敏感性（90%）阈值下，NfL在81.7%的对照中排除了肌萎缩侧索硬化（NPV 89.5%），并节省了46.7%的腰椎穿刺，而pNfH排除了42.6%（NPV 81.7%），节省了26.7%的腰椎穿刺。在高特异性（90%）阈值下，NfL在81.8%的肌萎缩侧索硬化病例中确认了诊断（PPV 88.2%），并减少了45.3%的腰椎穿刺，而pNfH确认了63.6%（PPV 85.4%），减少了36.4%的腰椎穿刺。双截断值模型提高了腰椎穿刺避免率（NfL：高达92.0%；pNfH：高达63.1%），同时保持了高血液准确性（NfL：88.9%；pNfH：83.8%）。使用NfL联合反射性pNfH的两步算法在不同阈值下实现了88.9%-93.2%的血液准确性，并将腰椎穿刺减少了59.1%-96.4%。基于血液神经丝蛋白的两步算法在生物标志物支持的肌萎缩侧索硬化临床诊断中提供了高诊断准确性，并大幅减少了腰椎穿刺次数。外部验证可将这种可扩展的微创工作流程确立为常规肌萎缩侧索硬化诊断中的一线生物标志物策略。本研究提供了II级证据，表明两步血液神经丝蛋白水平测量能准确区分肌萎缩侧索硬化患者与其他神经系统疾病患者。",
+      "frontierRationale": "该研究近期提出基于血液神经丝蛋白的两步算法，直接针对肌萎缩侧索硬化诊断中减少腰椎穿刺的转化需求，具有较高的临床转化价值。",
+      "aiReviewedAt": "2026-12-07T03:24:19.808Z"
     },
     {
       "id": "pmid-43131498",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-07",
       "source": "Neurology. Clinical practice",
       "title": "Expanding Access to Genetic Diagnosis in Amyotrophic Lateral Sclerosis in the Age of Gene-Targeted Therapy.",
       "summary": "We aimed to determine the proportion of people with amyotrophic lateral sclerosis (ALS) who had genetic testing and counseling in a nationwide sample and identify factors associated with testing completion. Adults with ALS were recruited from the US Centers for Disease Control and Prevention National ALS Registry for an online survey. Most respondents (250/309, 80.9%) reported completing genetic testing; 32.0% reported meeting with a genetic counselor. Those who met with a genetic counselor were significantly more likely to have testing, as were those with a more recent diagnosis. Genetic testing and counseling completion did not differ significantly by family history or by rural, suburban, or urban location. Our finding that most people with ALS in a nationwide survey have completed genetic testing represents a major shift in clinical practice in a relatively short time frame. Several important milestones, culminating in the approval of a gene targeted therapy and publication of genetic testing guidelines, likely contributed to this rapid shift. We explore these developments and implications for the successful application of genetic testing in other genetically heterogenous neurologic diseases.",
@@ -74,18 +74,18 @@
       "trialId": "",
       "origin": "PubMed",
       "category": "治疗",
-      "priority": "high",
-      "evidenceLevel": "全国性登记处横断面在线调查（自报数据）",
+      "priority": "medium",
+      "evidenceLevel": "全国性在线调查（横断面描述性研究）",
       "relevanceScore": 7,
       "relevanceFlag": "high",
       "titleZh": "基因靶向治疗时代扩大肌萎缩侧索硬化遗传诊断的可及性",
-      "summaryZh": "该研究基于美国国家ALS登记处的在线调查，发现309名受访ALS患者中80.9%已完成基因检测，但仅32.0%接受过遗传咨询；接受遗传咨询者及新近确诊者更可能完成检测，而家族史和城乡居住地不影响检测完成率。作者认为，基因靶向疗法获批和检测指南发布等里程碑推动了ALS基因检测实践的快速转变。",
-      "insight": "随着基因靶向治疗进入ALS临床，基因检测已从研究工具转变为治疗决策前提；该研究提示检测覆盖率虽快速提升，但遗传咨询仍明显不足，且咨询与检测完成相关，这对国内ALS中心建设基因检测路径、遗传咨询能力和可及性公平性具有直接参考价值。",
+      "summaryZh": "这项基于美国国家ALS登记处的在线调查显示，309名受访ALS患者中80.9%已完成基因检测，但仅32.0%接受过遗传咨询；接受遗传咨询者及新近确诊者更可能完成检测，而家族史和城乡居住地不影响检测完成率。作者认为，基因靶向疗法获批和检测指南发布等里程碑推动了ALS临床遗传检测实践的快速转变。",
+      "insight": "该研究提供了基因靶向治疗时代ALS遗传检测实际覆盖情况的全国性数据，提示检测可及性已明显提升但遗传咨询仍明显不足；对正在推进ALS基因分型、遗传咨询流程建设和靶向治疗准入的研究者与临床团队具有直接参考价值。",
       "aiRead": {
-        "studyType": "基于美国国家ALS登记处的横断面在线调查",
-        "keyFinding": "80.9%受访者完成基因检测，但仅32.0%接受遗传咨询；接受遗传咨询和新近诊断与检测完成率较高相关，家族史和城乡居住地无显著差异。",
-        "limitation": "依赖自报数据，样本为自愿参与在线调查者，可能存在选择偏倚；未报告检测基因范围、结果及检测与咨询的因果方向。",
-        "watchNext": "关注基因靶向治疗可及性扩大后检测覆盖率与遗传咨询比例的变化，以及检测结果如何影响治疗决策和遗传异质性神经系统疾病的检测推广。"
+        "studyType": "基于美国CDC国家ALS登记处的全国性在线横断面调查",
+        "keyFinding": "80.9%的受访ALS患者已完成基因检测，但仅32.0%接受过遗传咨询；接受遗传咨询和新近确诊与检测完成率较高相关，家族史和居住地类型无显著差异。",
+        "limitation": "为自愿参与的在线调查，样本量有限（309人），可能存在选择偏倚；数据为自我报告，未涉及检测结果、基因变异类型或检测质量。",
+        "watchNext": "关注基因靶向治疗适应人群扩大后遗传咨询覆盖率能否同步提升，以及该检测模式在其他遗传异质性神经系统疾病中的推广效果。"
       },
       "tags": [
         "ALS",
@@ -93,13 +93,13 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "我们旨在通过全国性样本确定肌萎缩侧索硬化（ALS）患者中接受基因检测和遗传咨询的比例，并识别与检测完成相关的因素。从美国疾病控制与预防中心国家ALS登记处招募成年ALS患者参与在线调查。大多数受访者（250/309，80.9%）报告完成了基因检测；32.0%报告曾与遗传咨询师会面。曾与遗传咨询师会面者完成检测的可能性显著更高，诊断时间较近者亦然。基因检测和遗传咨询的完成情况在家族史或农村、郊区、城市居住地方面无显著差异。我们在全国性调查中发现大多数ALS患者已完成基因检测，这代表临床实践在相对较短时间内的重大转变。若干重要里程碑——最终促成一种基因靶向疗法的获批和基因检测指南的发表——可能推动了这一快速转变。我们探讨了这些进展及其对其他遗传异质性神经系统疾病成功应用基因检测的启示。",
-      "frontierRationale": "在基因靶向治疗获批的新近背景下，该研究量化了ALS基因检测与咨询的真实世界可及性缺口，对推动检测落地和转化应用具有直接价值。",
-      "aiReviewedAt": "2026-12-06T03:11:39.654Z"
+      "abstractZh": "本研究旨在通过全国性样本确定肌萎缩侧索硬化（ALS）患者中接受基因检测和遗传咨询的比例，并识别与检测完成相关的因素。研究从美国疾病控制与预防中心国家ALS登记处招募成年ALS患者参与在线调查。大多数受访者（250/309，80.9%）报告完成了基因检测；32.0%报告曾与遗传咨询师会面。曾与遗传咨询师会面者完成检测的可能性显著更高，诊断时间较近者亦然。基因检测和遗传咨询的完成情况在家族史或农村、郊区、城市居住地方面无显著差异。我们在全国性调查中发现大多数ALS患者已完成基因检测，这代表临床实践在相对较短时间内的重大转变。若干重要里程碑——最终促成一种基因靶向疗法的获批和基因检测指南的发表——可能推动了这一快速转变。我们探讨了这些进展及其对其他遗传异质性神经系统疾病成功应用基因检测的启示。",
+      "frontierRationale": "在ALS基因靶向疗法获批的新近背景下，该研究量化了全国范围内遗传检测与咨询的实际完成情况，对推动基因诊断向临床转化具有直接参考价值。",
+      "aiReviewedAt": "2026-12-07T03:24:23.717Z"
     },
     {
       "id": "pmid-43138533",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-07",
       "source": "Neurology",
       "title": "Effects of Hormone Replacement Therapy on the Risk and Prognosis of Amyotrophic Lateral Sclerosis.",
       "summary": "Hormone replacement therapy (HT) has been suggested to protect against the development of amyotrophic lateral sclerosis (ALS) and improve survival after diagnosis of ALS, but evidence from large-scale studies is limited. To determine whether HT lowers or increases the risk of developing ALS, we investigated the magnitude and timing of associated ALS risk. In addition, we assessed whether previous HT improves survival among female patients with ALS. In the nationwide population-based matched case-control study, we used individual-level data linkage across health registers from 1995 to 2021 to identify female patients with first-time ALS. Each patient was matched 1:10 with individuals from the general population by age, sex, and diagnostic index date. We used conditional logistic regression to examine the relative risk of ALS associated with previous HT use. In the cohort analysis of patients with ALS, we used Cox regression to calculate short-term (1 year) and long-term (>1 year) mortality hazard ratios (HRs) after ALS diagnosis, comparing patients with ALS exposed to prediagnostic HT with those with ALS not receiving prediagnostic or postdiagnostic HT. Of the 2,170 female ALS cases and 21,710 controls, an increasing number of ALS cases were diagnosed during the study period, and the median age was 68 years (interquartile range: 60-75 years). A total of 510 cases (23.5%) and 4,830 controls (22.3%) received HT before ALS, yielding a matched odds ratio of 1.1 (95% CI 1.0-1.2) for ALS. No temporal association between HT and reduced ALS risk was found. Compared with patients with ALS who received prediagnostic HT (N = 510), patients with ALS without prediagnostic or postdiagnostic HT (N = 1,630) were followed for similar durations, with a median follow-up of 490 and 450 days, respectively. Short-term survival was 61.9% (95% CI 57.4-62.2) and 60.0% (95% CI 57.4-62.2) for patients with ALS with and without HT, respectively, resulting in a mortality HR of 0.9 (95% CI 0.8-1.1). Long-term survival was similar in patients with ALS with and without HT (mortality HR of 0.9; 95% CI 0.8-1.1). Previous HT did not protect against ALS development or improve survival among women diagnosed with ALS. The study was unable to determine whether HT initiated after diagnosis improves survival; thus, this warrants further investigation.",
@@ -110,17 +110,17 @@
       "origin": "PubMed",
       "category": "治疗",
       "priority": "medium",
-      "evidenceLevel": "观察性临床研究（全国性人群匹配病例对照研究及队列分析）",
+      "evidenceLevel": "观察性临床研究",
       "relevanceScore": 7,
       "relevanceFlag": "high",
       "titleZh": "激素替代治疗对肌萎缩侧索硬化风险和预后的影响",
-      "summaryZh": "这项基于全国健康登记数据的匹配病例对照及队列分析纳入2,170例女性ALS患者和21,710例对照，发现既往使用激素替代治疗与ALS发病风险无显著关联（匹配OR 1.1，95% CI 1.0-1.2），也未观察到降低风险的时间趋势；在ALS患者中，诊断前使用激素替代治疗与短期或长期生存改善均无显著关联（死亡HR均为0.9，95% CI 0.8-1.1）。研究未评估诊断后启动激素替代治疗对生存的影响。",
-      "insight": "该研究利用大规模全国登记数据，对“激素替代治疗降低ALS风险或改善生存”这一长期假设给出了较为明确的阴性答案，有助于研究者避免在此方向上重复投入，并将注意力转向诊断后启动激素替代治疗等尚未回答的问题；同时其匹配设计和随访框架可为ALS性别相关流行病学研究提供方法学参考。",
+      "summaryZh": "这项基于全国登记数据的匹配病例对照研究显示，既往使用激素替代治疗（HT）与女性ALS发病风险无显著关联（匹配OR 1.1，95% CI 1.0-1.2），也未发现HT与降低ALS风险的时间关联。在ALS患者队列中，诊断前HT暴露与未暴露者的短期和长期死亡风险均无显著差异（HR均为0.9，95% CI 0.8-1.1）。研究提示既往HT既不预防ALS发生，也不改善ALS诊断后的生存；诊断后开始HT的效应尚不明确，需进一步研究。",
+      "insight": "该研究利用大规模全国性登记数据，对HT与ALS风险及生存的关联提供了较有力的阴性证据，有助于纠正此前基于小规模研究或间接证据的乐观假设。对于ALS研究者而言，这提示不应将HT视为ALS的预防或治疗策略，同时应关注诊断后HT暴露这一尚未解答的问题，并推动针对性别相关激素通路的机制研究。",
       "aiRead": {
         "studyType": "全国性人群匹配病例对照研究及ALS患者队列分析",
-        "keyFinding": "既往激素替代治疗与ALS发病风险无显著关联（匹配OR 1.1，95% CI 1.0-1.2），也未显著改善ALS诊断后短期或长期生存（死亡HR均为0.9，95% CI 0.8-1.1）。",
-        "limitation": "观察性设计无法完全排除混杂；未评估诊断后启动激素替代治疗对生存的影响；激素替代治疗的具体类型、剂量和疗程信息未在摘要中详述。",
-        "watchNext": "后续研究可关注诊断后启动激素替代治疗是否影响ALS生存，以及按激素替代治疗类型、用药时长和ALS亚型分层的分析。"
+        "keyFinding": "既往HT使用与女性ALS发病风险无显著关联（匹配OR 1.1，95% CI 1.0-1.2），且与ALS诊断后短期和长期死亡风险无显著关联（HR均为0.9，95% CI 0.8-1.1）。",
+        "limitation": "研究无法确定诊断后开始HT是否改善生存；观察性设计可能受残余混杂影响；HT暴露信息依赖登记数据，可能存在错分。",
+        "watchNext": "未来需专门设计研究评估ALS诊断后启动HT对生存的影响，并探索激素相关通路在ALS性别差异中的机制。"
       },
       "tags": [
         "ALS",
@@ -129,13 +129,13 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "既往研究提示激素替代治疗（HT）可能预防肌萎缩侧索硬化（ALS）的发生并改善ALS诊断后的生存，但大规模研究证据有限。为确定HT是否降低或增加ALS发病风险，我们研究了相关ALS风险的大小和时间特征。此外，我们评估了既往HT是否改善女性ALS患者的生存。在这项全国性人群匹配病例对照研究中，我们利用1995年至2021年健康登记数据的个体水平链接，识别首次诊断ALS的女性患者。每例患者按年龄、性别和诊断索引日期与一般人群个体按1:10匹配。我们使用条件logistic回归检验既往HT使用与ALS的相对风险。在ALS患者队列分析中，我们使用Cox回归计算ALS诊断后短期（1年）和长期（>1年）死亡风险比（HR），比较诊断前暴露于HT的ALS患者与未接受诊断前或诊断后HT的ALS患者。在2,170例女性ALS病例和21,710例对照中，研究期间诊断的ALS病例数增加，中位年龄为68岁（四分位距：60-75岁）。共有510例病例（23.5%）和4,830例对照（22.3%）在ALS前接受过HT，得出ALS的匹配比值比为1.1（95% CI 1.0-1.2）。未发现HT与降低ALS风险之间存在时间关联。与接受诊断前HT的ALS患者（N=510）相比，未接受诊断前或诊断后HT的ALS患者（N=1,630）随访时间相似，中位随访分别为490天和450天。接受和未接受HT的ALS患者短期生存率分别为61.9%（95% CI 57.4-62.2）和60.0%（95% CI 57.4-62.2），死亡HR为0.9（95% CI 0.8-1.1）。接受和未接受HT的ALS患者长期生存相似（死亡HR为0.9；95% CI 0.8-1.1）。既往HT未预防ALS发生，也未改善诊断为ALS的女性的生存。该研究无法确定诊断后启动的HT是否改善生存；因此，这值得进一步研究。",
-      "frontierRationale": "基于1995-2021年全国登记数据的大规模观察性研究，新近且直接检验激素替代治疗与ALS风险及生存的关联，对ALS性别差异与转化研究具有澄清价值。",
-      "aiReviewedAt": "2026-12-06T03:11:43.747Z"
+      "abstractZh": "激素替代治疗（HT）曾被提示可预防肌萎缩侧索硬化（ALS）的发生并改善ALS诊断后的生存，但大规模研究的证据有限。为确定HT是降低还是增加ALS发病风险，我们研究了相关ALS风险的大小和时间特征。此外，我们评估了既往HT是否改善女性ALS患者的生存。在这项全国性人群匹配病例对照研究中，我们利用1995年至2021年健康登记数据的个体水平链接来识别首次诊断为ALS的女性患者。每例患者按年龄、性别和诊断索引日期与一般人群中的个体进行1:10匹配。我们使用条件logistic回归检查既往HT使用与ALS的相对风险。在ALS患者队列分析中，我们使用Cox回归计算ALS诊断后短期（1年）和长期（>1年）死亡风险比（HR），比较暴露于诊断前HT的ALS患者与未接受诊断前或诊断后HT的ALS患者。在2,170例女性ALS病例和21,710名对照中，研究期间诊断的ALS病例数增加，中位年龄为68岁（四分位距：60-75岁）。共有510例病例（23.5%）和4,830名对照（22.3%）在ALS前接受过HT，得出ALS的匹配比值比为1.1（95% CI 1.0-1.2）。未发现HT与降低ALS风险之间的时间关联。与接受诊断前HT的ALS患者（N=510）相比，未接受诊断前或诊断后HT的ALS患者（N=1,630）随访时间相似，中位随访分别为490天和450天。接受和未接受HT的ALS患者短期生存率分别为61.9%（95% CI 57.4-62.2）和60.0%（95% CI 57.4-62.2），导致死亡HR为0.9（95% CI 0.8-1.1）。接受和未接受HT的ALS患者长期生存相似（死亡HR为0.9；95% CI 0.8-1.1）。既往HT并未预防ALS发生或改善诊断为ALS的女性的生存。该研究无法确定诊断后开始HT是否改善生存；因此，这需要进一步研究。",
+      "frontierRationale": "该研究基于1995-2021年全国登记数据，以较大样本量新近提供了HT与ALS风险和生存无显著关联的阴性证据，对ALS治疗假说具有直接修正价值。",
+      "aiReviewedAt": "2026-12-07T03:24:29.444Z"
     },
     {
       "id": "pmid-43131458",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-07",
       "source": "Neurology",
       "title": "Teaching NeuroImage: Wine Glass Sign on Brain MRI in Amyotrophic Lateral Sclerosis.",
       "summary": "PubMed record found, but no abstract was available in the fetched metadata.",
@@ -146,17 +146,17 @@
       "origin": "PubMed",
       "category": "机制",
       "priority": "low",
-      "evidenceLevel": "教学类影像病例报告（无摘要，仅题名）",
+      "evidenceLevel": "机制研究（影像学教学条目，无摘要）",
       "relevanceScore": 5,
       "relevanceFlag": "medium",
-      "titleZh": "神经影像教学：肌萎缩侧索硬化症脑MRI上的高脚杯征",
-      "summaryZh": "该条目为《Neurology》杂志“神经影像教学”栏目文章，介绍ALS患者脑MRI上出现的“高脚杯征”这一影像学征象。原始来源仅提供题名，未提供摘要，因此无法获知具体病例细节或影像特征描述。",
-      "insight": "ALS缺乏特异性生物标志物，脑MRI影像征象的识别有助于临床辅助诊断与鉴别。该文属教学类短文，适合作为影像学读片参考，但需注意其证据层级较低，不能据此推断诊断效能或机制。",
+      "titleZh": "神经影像教学：肌萎缩侧索硬化症脑MRI上的酒杯征",
+      "summaryZh": "该条目为《Neurology》杂志的神经影像教学栏目，介绍ALS患者脑MRI上出现的“酒杯征”影像学表现。原始来源仅提供题名，未提供摘要或详细研究内容。",
+      "insight": "酒杯征是ALS上运动神经元受累的影像学标志之一，与皮质脊髓束退变相关。对于ALS研究者，识别此类影像学征象有助于在临床和研究中辅助评估上运动神经元损伤，但该条目为教学性影像展示，不提供新的机制或疗效证据。",
       "aiRead": {
-        "studyType": "神经影像教学/病例展示（Neurology Teaching NeuroImage栏目）",
-        "keyFinding": "题名提示ALS患者脑MRI可见“高脚杯征”这一影像学表现，但原始元数据未提供摘要，具体影像特征与病例信息无法确认。",
-        "limitation": "仅有题名，无摘要与全文数据；教学栏目个案展示，无对照设计，不能用于评估诊断准确性或机制推断。",
-        "watchNext": "关注该征象的原始定义、出现频率及其与ALS临床表型、进展速度的关联，并等待后续影像学标志物验证研究。"
+        "studyType": "神经影像教学条目（病例影像展示）",
+        "keyFinding": "原始来源仅提供题名，提示ALS脑MRI可见“酒杯征”影像学表现，未提供摘要及具体数据。",
+        "limitation": "无摘要及详细研究数据，无法评估样本量、影像学方法及诊断准确性。",
+        "watchNext": "关注该影像征象与ALS上运动神经元损伤评估及诊断标准的相关研究进展。"
       },
       "tags": [
         "ALS",
@@ -165,12 +165,12 @@
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
       "abstractZh": "已检索到PubMed记录，但所获取的元数据中未提供摘要。",
-      "frontierRationale": "新近发表的ALS脑MRI影像征象教学报道，对影像标志物的临床识别与转化应用具有参考价值。",
-      "aiReviewedAt": "2026-12-06T03:11:46.021Z"
+      "frontierRationale": "该条目为近期发表的神经影像教学病例，聚焦ALS上运动神经元损伤的MRI标志物，具有一定的临床识别与转化参考价值。",
+      "aiReviewedAt": "2026-12-07T03:24:32.223Z"
     },
     {
       "id": "pmid-43038492",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-07",
       "source": "Neurology",
       "title": "Expanding Amyotrophic Lateral Sclerosis Genetic Spectrum via Systematic Screening of Adult-Onset Neurologic Disease Genes.",
       "summary": "Emerging evidence indicates that amyotrophic lateral sclerosis (ALS) shares genetic architecture with other neurologic disorders, whose causal variants may be overlooked by targeted sequencing. Here, we evaluated the occurrence of pathogenic variants in genes linked to adult-onset neurologic disorders among individuals with ALS. Short-read WGS was performed in retrospectively collected ALS (Gold Coast criteria) and primary lateral sclerosis (PLS) (consensus diagnostic criteria) patients consecutively recruited at an Italian tertiary referral center (2013-2023), extensively phenotyped to exclude mimics. Pathogenic or likely pathogenic single-nucleotide variants/indels (American College of Medical Genetics and Genomics guidelines) and short tandem repeat expansions across 453 genes, including established ALS genes and other neurodegenerative disease genes, were systematically screened and validated. C9orf72 expansions (>30 repeats) were routinely screened by fragment analysis and repeat-primed PCR. A total of 856 patients with ALS and PLS (median age at onset 61.8 years, 38.5% women) were enrolled. Among them, 168 (19.6%) carried pathogenic or likely pathogenic variants or short tandem repeat expansions in genes associated with adult-onset neurologic disorders, mostly autosomal dominant. Of these, 41 (4.8% of the cohort) harbored variants in non-ALS/frontotemporal dementia (FTD) genes (ataxias, neuropathies, myopathies, movement disorders, mitochondrial diseases, and hereditary spastic paraplegia [HSP]). Repeat expansions accounted for 11.9% of cases, while 0.6% carried both sequence variants and repeat expansions. Family history of ALS/FTD ( p = 2.132e-06), other neurodegenerative disorders ( p = 0.0006934), and earlier age at onset ( p = 0.024) were enriched among variant carriers. Variants in genes associated with upper motor neuron (UMN) involvement (ataxias/HSP) did not predict an UMN-predominant phenotype (odds ratio 1.54, 95% CI 0.39-6.07, p = 0.54), while the association between neuropathy/myopathy genes and a lower motor neuron-predominant phenotype was not statistically estimable. Beyond established ALS pathways, enrichment was observed in mitochondrial, metabolic, and proteostasis pathways (false discovery rate ≤0.05). Although the absence of a control cohort limits assessment of variant enrichment, the identification of pathogenic or likely pathogenic variants in genes associated with adult-onset neurologic disorders other than ALS/FTD in patients with ALS supports the inclusion of broader gene panels to advance precision medicine in ALS.",
@@ -185,13 +185,13 @@
       "relevanceScore": 9,
       "relevanceFlag": "high",
       "titleZh": "通过系统筛查成人起病神经系统疾病基因扩展肌萎缩侧索硬化遗传谱",
-      "summaryZh": "这项在856例ALS和PLS患者中进行的全基因组测序研究系统筛查了453个基因，发现19.6%的患者携带与成人起病神经系统疾病相关的致病或可能致病性变异，其中4.8%涉及非ALS/FTD基因（如共济失调、神经病、肌病、线粒体疾病等）。重复扩增占11.9%。携带者更常有ALS/FTD或其他神经退行性疾病家族史，且发病年龄更早。研究提示更广泛的基因检测可能有助于ALS精准医疗，但缺乏对照队列限制了对变异富集的解读。",
-      "insight": "该研究提示，ALS的遗传背景可能比当前靶向检测所覆盖的更广，部分患者携带其他成人起病神经系统疾病的致病变异。这为扩展ALS基因检测面板、避免漏诊可干预的共病或遗传咨询提供了依据，并提示线粒体、代谢和蛋白质稳态通路可能参与ALS病理。尽管无对照队列，其大规模系统筛查策略和基因型-表型关联分析值得ALS遗传研究者关注。",
+      "summaryZh": "这项意大利单中心回顾性研究对856例ALS和PLS患者进行全基因组测序，系统筛查453个成人起病神经系统疾病相关基因。结果显示19.6%的患者携带致病或可能致病变异，其中4.8%的变异位于非ALS/FTD基因（如共济失调、神经病、肌病、线粒体疾病和HSP相关基因）。变异携带者更常有ALS/FTD或其他神经退行性疾病家族史，且发病年龄更早。研究还发现线粒体、代谢和蛋白稳态通路存在富集。作者认为，ALS患者应接受更广泛的基因面板检测，以推动精准医学。需注意该研究缺乏对照队列，无法评估变异富集程度。",
+      "insight": "该研究提示，ALS的遗传背景可能比当前临床检测覆盖的范围更广，部分患者携带其他成人起病神经系统疾病的致病基因。这对ALS基因检测策略、遗传咨询和精准分型具有直接参考价值，尤其支持在科研和临床中扩大基因面板。但研究为单中心观察性设计且无对照，变异富集和表型关联需独立队列验证。",
       "aiRead": {
-        "studyType": "回顾性观察性队列研究（全基因组测序）",
-        "keyFinding": "19.6%的ALS/PLS患者携带成人起病神经系统疾病相关基因的致病或可能致病性变异，其中4.8%涉及非ALS/FTD基因。",
-        "limitation": "缺乏对照队列，无法评估变异富集程度；部分关联因样本量不足无法统计估计。",
-        "watchNext": "未来需在对照队列中验证这些非ALS/FTD基因变异的富集，并探索其临床可操作性及对精准医疗的影响。"
+        "studyType": "单中心回顾性观察性队列研究，对856例ALS/PLS患者进行全基因组测序和453个基因的致病性变异系统筛查",
+        "keyFinding": "19.6%的ALS/PLS患者携带成人起病神经系统疾病相关基因的致病或可能致病变异，其中4.8%位于非ALS/FTD基因；变异携带者家族史更丰富且发病更早",
+        "limitation": "缺乏对照队列，无法评估变异在ALS人群中的富集程度；部分表型关联因样本量不足无法进行统计学估计；单中心回顾性设计可能限制外推性",
+        "watchNext": "需要在独立多中心队列中验证非ALS/FTD基因变异的频率和临床意义，并评估扩大基因面板对ALS精准分型、遗传咨询和临床试验入组的影响"
       },
       "tags": [
         "ALS",
@@ -202,13 +202,13 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "新出现的证据表明，肌萎缩侧索硬化（ALS）与其他神经系统疾病共享遗传架构，其致病性变异可能被靶向测序所遗漏。在此，我们评估了ALS个体中与成人起病神经系统疾病相关基因的致病性变异的发生情况。对2013-2023年间在意大利三级转诊中心连续招募的ALS（Gold Coast标准）和原发性侧索硬化（PLS）（共识诊断标准）患者进行回顾性收集，并进行了短读长全基因组测序，这些患者经过广泛表型分析以排除模拟疾病。系统筛查并验证了453个基因中的致病性或可能致病性单核苷酸变异/插入缺失（美国医学遗传学与基因组学学会指南）和短串联重复扩增，包括已确立的ALS基因和其他神经退行性疾病基因。C9orf72扩增（>30次重复）通过片段分析和重复引物PCR常规筛查。共纳入856例ALS和PLS患者（中位发病年龄61.8岁，38.5%为女性）。其中，168例（19.6%）携带与成人起病神经系统疾病相关基因的致病性或可能致病性变异或短串联重复扩增，主要为常染色体显性遗传。其中，41例（占队列的4.8%）携带非ALS/额颞叶痴呆（FTD）基因（共济失调、神经病、肌病、运动障碍、线粒体疾病和遗传性痉挛性截瘫[HSP]）的变异。重复扩增占病例的11.9%，而0.6%同时携带序列变异和重复扩增。ALS/FTD家族史（p = 2.132e-06）、其他神经退行性疾病家族史（p = 0.0006934）和较早发病年龄（p = 0.024）在变异携带者中富集。与上运动神经元（UMN）受累相关的基因（共济失调/HSP）变异不能预测UMN为主表型（比值比1.54，95% CI 0.39-6.07，p = 0.54），而神经病/肌病基因与下运动神经元为主表型之间的关联无法进行统计学估计。除已确立的ALS通路外，还观察到线粒体、代谢和蛋白质稳态通路的富集（错误发现率≤0.05）。尽管缺乏对照队列限制了对变异富集的评估，但在ALS患者中鉴定出与ALS/FTD以外的成人起病神经系统疾病相关基因的致病性或可能致病性变异，支持纳入更广泛的基因面板以推进ALS的精准医学。",
-      "frontierRationale": "该研究基于2026年发表的大规模全基因组筛查，新近扩展了ALS的遗传谱，并直接支持更广泛基因面板的转化应用。",
-      "aiReviewedAt": "2026-12-06T03:11:50.686Z"
+      "abstractZh": "新出现的证据表明，肌萎缩侧索硬化（ALS）与其他神经系统疾病共享遗传架构，其致病性变异可能被靶向测序所遗漏。本研究评估了ALS个体中与成人起病神经系统疾病相关基因的致病性变异发生情况。对2013至2023年间在意大利一家三级转诊中心连续招募的ALS（Gold Coast标准）和原发性侧索硬化（PLS）（共识诊断标准）患者进行回顾性收集并开展短读长全基因组测序，患者经过广泛表型分析以排除模拟疾病。系统筛查并验证了453个基因中的致病性或可能致病性单核苷酸变异/插入缺失（美国医学遗传学与基因组学学会指南）及短串联重复扩增，包括已确立的ALS基因和其他神经退行性疾病基因。C9orf72扩增（>30次重复）通过片段分析和重复引物PCR常规筛查。共纳入856例ALS和PLS患者（发病中位年龄61.8岁，女性占38.5%）。其中168例（19.6%）携带与成人起病神经系统疾病相关基因的致病性或可能致病性变异或短串联重复扩增，多为常染色体显性。其中41例（占队列4.8%）携带非ALS/额颞叶痴呆（FTD）基因的变异（共济失调、神经病、肌病、运动障碍、线粒体疾病和遗传性痉挛性截瘫[HSP]）。重复扩增占病例的11.9%，而0.6%同时携带序列变异和重复扩增。变异携带者中ALS/FTD家族史（p = 2.132e-06）、其他神经退行性疾病家族史（p = 0.0006934）和较早发病年龄（p = 0.024）富集。与上运动神经元（UMN）受累相关的基因（共济失调/HSP）变异不能预测UMN为主表型（比值比1.54，95% CI 0.39-6.07，p = 0.54），而神经病/肌病基因与下运动神经元为主表型之间的关联无法进行统计学估计。除已确立的ALS通路外，还观察到线粒体、代谢和蛋白稳态通路的富集（错误发现率≤0.05）。尽管缺乏对照队列限制了对变异富集的评估，但在ALS患者中鉴定出与ALS/FTD以外的成人起病神经系统疾病相关基因的致病性或可能致病性变异，支持纳入更广泛的基因面板以推进ALS的精准医学。",
+      "frontierRationale": "该研究基于2026年发表的大样本全基因组筛查，系统扩展了ALS的遗传谱，并直接提示更广泛基因面板对ALS精准医学的转化价值。",
+      "aiReviewedAt": "2026-12-07T03:24:38.343Z"
     },
     {
       "id": "pmid-43038487",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-07",
       "source": "Neurology",
       "title": "Robustness of Plasma P-Tau217 Diagnostic Thresholds for Alzheimer Disease Across Various Clinical Populations and Laboratory Environments.",
       "summary": "Blood-based biomarkers (BBMs), especially plasma tau phosphorylated at threonine 217 (p-tau217), could scale Alzheimer disease (AD) clinical-biological diagnosis, but clinical use requires thresholds transferable across laboratories and populations. We compared Lumipulse p-tau217 with other BBMs; evaluated amyloid-anchored thresholds across centers, analyzers, reagent lots, and clinical populations; and assessed second-line CSF adjudication of gray zone results. This multicenter, cross-sectional diagnostic-classification study included an exploratory Brussels cohort and 3 external validation cohorts. Brussels participants were cognitively unimpaired or impaired and had Aβ status determined by amyloid-PET or CSF Aβ42 and tau status by tau-PET or CSF p-tau181. Validation cohorts comprised consecutive Paris memory-clinic patients, patients with early-onset neurodegenerative dementia in Bordeaux, and individuals with monogenic frontotemporal lobar degeneration (FTLD). Plasma p-tau217 was measured locally on Lumipulse analyzers. BBMs and ratios were compared using receiver operating characteristic (ROC) analyses. In Brussels, a Youden cutoff and dual 95% or 97.5% sensitivity/specificity cutoffs were derived; intermediate values defined gray zones. Among 411 participants (mean age 70.5 years; 51.6% female), p-tau217 showed the best diagnostic performance; p-tau217/Aβ42 did not improve performance or reduce gray zones. In Brussels, p-tau217 discriminated Aβ+ from Aβ- status (AUC 0.96, 95% CI 0.93-0.98; p < 0.0001). The 0.193 pg/mL Youden cutoff (95% CI 0.178-0.213) yielded 91.5% sensitivity (95% CI 84.7-95.5) and 91.6% specificity (95% CI 84.8-95.5) and detected neocortical tau-PET positivity with 98.5% sensitivity and 81.8% specificity. In Paris, sensitivity/specificity for clinical-biological AD were 93.2% (95% CI 85.1-97.1)/93.0% (95% CI 81.4-97.6); in Bordeaux, sensitivity/specificity for clinical-biological AD were 95.7% (95% CI 79.0-99.2)/92.3% (95% CI 66.7-98.6). Specificity in monogenic FTLD was 88.4% (95% CI 75.5-94.9). False-positive classifications were enriched in FTLD with amyotrophic lateral sclerosis (ALS). Dual thresholds yielded gray zones in 15.4%-24.8% of Paris patients; second-line CSF testing resolved 86.2%-88.9% of gray zone cases. Lumipulse plasma p-tau217 thresholds were transferable across centers, analyzers, reagent lots, and heterogeneous clinical populations, supporting evaluation of plasma-first pathways with confirmatory testing for gray zone values. Values below 0.193 pg/mL made neocortical tauopathy unlikely. Limitations include cross-sectional design, specialized Western European recruitment, unavailable race/ethnicity data, heterogeneous reference standards, incomplete AD copathology adjudication in monogenic FTLD, and no cross-platform comparison.",
@@ -223,13 +223,13 @@
       "relevanceScore": 7,
       "relevanceFlag": "high",
       "titleZh": "血浆P-Tau217诊断阈值在不同临床人群和实验室环境中的稳健性",
-      "summaryZh": "这项多中心横断面研究评估了Lumipulse血浆p-tau217在布鲁塞尔探索队列及巴黎、波尔多和单基因FTLD验证队列中的诊断阈值可转移性。p-tau217对Aβ状态区分能力最佳（AUC 0.96），0.193 pg/mL截断值在多个队列中保持较高敏感度和特异度；双阈值产生的灰区可通过二线CSF检测大部分解决。值得注意的是，合并ALS的FTLD患者中假阳性分类富集，提示ALS研究者需关注p-tau217在ALS-FTLD谱系中的判读陷阱。",
-      "insight": "对ALS研究者而言，关键信息是血浆p-tau217在合并ALS的FTLD患者中假阳性富集，这直接关系到ALS-FTLD重叠综合征的生物标志物判读和临床试验入组排除标准；同时该研究提供了跨中心阈值可转移性的实证框架，对ALS血液生物标志物标准化有方法学借鉴价值。",
+      "summaryZh": "这项多中心横断面研究评估了Lumipulse血浆p-tau217在多个队列中的诊断阈值可迁移性。结果显示该标志物对Aβ状态和新皮质tau病变具有较高判别能力，阈值在不同中心、分析仪和试剂批号间基本可迁移；但合并ALS的FTLD患者中假阳性增多，提示ALS相关神经退行性病变可能干扰AD血浆标志物判读。灰区结果可通过二线CSF检测进一步裁定。",
+      "insight": "对ALS研究者而言，关键信息是血浆p-tau217在合并ALS的FTLD人群中假阳性富集，这直接关系到ALS与AD病理共存的鉴别诊断，以及未来将血浆p-tau217用于ALS临床试验入组筛查或分层时可能出现的误分类风险。该研究还提示，灰区值需要CSF确认，这一流程设计对ALS生物标志物转化研究具有方法学参考价值。",
       "aiRead": {
-        "studyType": "多中心横断面诊断分类研究（1个探索队列+3个外部验证队列）",
-        "keyFinding": "Lumipulse血浆p-tau217的0.193 pg/mL阈值在多个中心、分析仪、试剂批号和临床人群中保持可转移的诊断性能，但合并ALS的FTLD患者中假阳性分类富集。",
-        "limitation": "横断面设计、仅限西欧招募、缺乏种族/民族数据、参考标准异质、单基因FTLD中AD共病理裁定不完整、未进行跨平台比较。",
-        "watchNext": "需在ALS-FTLD谱系中进一步验证p-tau217特异性，并评估血浆优先路径联合二线CSF确认在真实临床流程中的实施效果。"
+        "studyType": "多中心横断面诊断分类研究（探索性队列+3个外部验证队列）",
+        "keyFinding": "Lumipulse血浆p-tau217阈值在不同中心、分析仪、试剂批号和临床人群间基本可迁移，对Aβ状态和新皮质tau-PET阳性判别良好；但合并ALS的FTLD患者假阳性分类富集，灰区结果可通过二线CSF检测裁定。",
+        "limitation": "横断面设计无法评估纵向预测价值；招募限于西欧专门中心；缺乏种族/民族数据；参考标准异质；单基因FTLD中AD共病理裁定不完整；未进行跨平台比较。",
+        "watchNext": "需在包含ALS谱系患者的独立队列中纵向验证p-tau217阈值，并评估其与ALS病理标志物联合使用时的判读规则及跨平台标准化方案。"
       },
       "tags": [
         "ALS",
@@ -238,9 +238,155 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "血液生物标志物（BBMs），尤其是血浆苏氨酸217磷酸化tau（p-tau217），有望推广阿尔茨海默病（AD）的临床-生物学诊断，但临床使用需要可在不同实验室和人群间转移的阈值。我们比较了Lumipulse p-tau217与其他BBMs；评估了以淀粉样蛋白为锚定的阈值在不同中心、分析仪、试剂批号和临床人群间的表现；并评估了灰区结果的二线脑脊液（CSF）裁定。这项多中心、横断面诊断分类研究包括一个探索性布鲁塞尔队列和3个外部验证队列。布鲁塞尔参与者认知正常或受损，Aβ状态由淀粉样蛋白PET或CSF Aβ42确定，tau状态由tau-PET或CSF p-tau181确定。验证队列包括巴黎记忆门诊连续患者、波尔多早发性神经退行性痴呆患者以及单基因额颞叶变性（FTLD）个体。血浆p-tau217在本地Lumipulse分析仪上检测。使用受试者工作特征（ROC）分析比较BBMs及其比值。在布鲁塞尔，推导了Youden截断值以及95%或97.5%敏感度/特异度双截断值；中间值定义为灰区。在411名参与者（平均年龄70.5岁；51.6%女性）中，p-tau217诊断性能最佳；p-tau217/Aβ42未改善性能或减少灰区。在布鲁塞尔，p-tau217可区分Aβ+与Aβ-状态（AUC 0.96，95% CI 0.93-0.98；p < 0.0001）。0.193 pg/mL的Youden截断值（95% CI 0.178-0.213）产生91.5%敏感度（95% CI 84.7-95.5）和91.6%特异度（95% CI 84.8-95.5），并以98.5%敏感度和81.8%特异度检出新皮质tau-PET阳性。在巴黎，临床-生物学AD的敏感度/特异度为93.2%（95% CI 85.1-97.1）/93.0%（95% CI 81.4-97.6）；在波尔多，临床-生物学AD的敏感度/特异度为95.7%（95% CI 79.0-99.2）/92.3%（95% CI 66.7-98.6）。单基因FTLD中的特异度为88.4%（95% CI 75.5-94.9）。假阳性分类富集于合并肌萎缩侧索硬化（ALS）的FTLD。双阈值使巴黎患者中15.4%-24.8%进入灰区；二线CSF检测解决了86.2%-88.9%的灰区病例。Lumipulse血浆p-tau217阈值可在中心、分析仪、试剂批号和异质性临床人群间转移，支持评估血浆优先路径并对灰区值进行确认检测。低于0.193 pg/mL的值使新皮质tau病变不太可能。局限性包括横断面设计、西欧专门招募、种族/民族数据不可用、参考标准异质性、单基因FTLD中AD共病理裁定不完整以及无跨平台比较。",
-      "frontierRationale": "该研究新近提供了血浆p-tau217阈值跨实验室和跨人群可转移性的多中心验证，并明确提示合并ALS的FTLD患者存在假阳性富集，对ALS-FTLD重叠诊断和生物标志物标准化具有直接转化意义。",
-      "aiReviewedAt": "2026-12-06T03:11:56.044Z"
+      "abstractZh": "血液生物标志物（BBMs），尤其是血浆苏氨酸217磷酸化tau（p-tau217），有望扩大阿尔茨海默病（AD）临床-生物学诊断的应用规模，但临床使用要求阈值能够在不同实验室和人群之间迁移。我们比较了Lumipulse p-tau217与其他BBMs；评估了以淀粉样蛋白为锚定的阈值在不同中心、分析仪、试剂批号和临床人群中的表现；并评估了灰区结果的二线脑脊液（CSF）裁定。这项多中心、横断面诊断分类研究包括一个探索性布鲁塞尔队列和3个外部验证队列。布鲁塞尔参与者认知正常或受损，Aβ状态由淀粉样蛋白PET或CSF Aβ42确定，tau状态由tau-PET或CSF p-tau181确定。验证队列包括巴黎记忆门诊连续患者、波尔多早发性神经退行性痴呆患者以及单基因额颞叶变性（FTLD）个体。血浆p-tau217在本地Lumipulse分析仪上测量。使用受试者工作特征（ROC）分析比较BBMs及其比值。在布鲁塞尔，推导了Youden截断值以及95%或97.5%灵敏度/特异度双截断值；中间值定义为灰区。在411名参与者（平均年龄70.5岁；51.6%女性）中，p-tau217显示出最佳诊断性能；p-tau217/Aβ42未改善性能或减少灰区。在布鲁塞尔，p-tau217可区分Aβ+与Aβ-状态（AUC 0.96，95% CI 0.93-0.98；p < 0.0001）。0.193 pg/mL的Youden截断值（95% CI 0.178-0.213）产生91.5%灵敏度（95% CI 84.7-95.5）和91.6%特异度（95% CI 84.8-95.5），并以98.5%灵敏度和81.8%特异度检测新皮质tau-PET阳性。在巴黎，临床-生物学AD的灵敏度/特异度为93.2%（95% CI 85.1-97.1）/93.0%（95% CI 81.4-97.6）；在波尔多，临床-生物学AD的灵敏度/特异度为95.7%（95% CI 79.0-99.2）/92.3%（95% CI 66.7-98.6）。单基因FTLD中的特异度为88.4%（95% CI 75.5-94.9）。假阳性分类在合并肌萎缩侧索硬化（ALS）的FTLD中富集。双阈值在15.4%-24.8%的巴黎患者中产生灰区；二线CSF检测解决了86.2%-88.9%的灰区病例。Lumipulse血浆p-tau217阈值可在不同中心、分析仪、试剂批号和异质性临床人群之间迁移，支持评估血浆优先路径并对灰区值进行确认检测。低于0.193 pg/mL的值使新皮质tau病变不太可能。局限性包括横断面设计、西欧专门招募、种族/民族数据不可用、参考标准异质性、单基因FTLD中AD共病理裁定不完整以及无跨平台比较。",
+      "frontierRationale": "该研究新近系统验证了血浆p-tau217阈值在异质性人群中的可迁移性，并特别揭示合并ALS的FTLD患者存在假阳性富集，对ALS相关AD共病理鉴别和生物标志物转化应用具有直接价值。",
+      "aiReviewedAt": "2026-12-07T03:24:44.890Z"
+    },
+    {
+      "id": "pmid-43143615",
+      "publishedAt": "2026-12-05",
+      "source": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "title": "The Minimal Important Change (MIC) of the Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R): does it display invariance over time and by clinical phenotype?",
+      "summary": "Objective: The Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) measures function. Changes in such patient reported outcome measures may be statistically significant, measured by Minimal Detectable Change (MDC), or clinically significant, measured by Minimal Important Change (MIC). Change meaningful to participants can be detected above measurement error if MIC exceeds MDC, but for the ALSFRS-R, these values are unknown. We therefore applied recent PROMIS recommendations on best practice for calculating MIC to the ALSFRS-R. Methods: Serial ALSFRS-R, demographic and clinical data contributed by 1282 participants in the Trajectories of Outcomes in Neurological Conditions-ALS study were analyzed using a predictive model to estimate adjusted MIC. MDC and adjusted MIC were calculated over time and by limb and bulbar onset. Results: The adjusted MIC was -3.3 which reduced over time to -2.4, indicating that as disease progressed smaller disability changes were considered significant by patients. Adjusted MIC also varied by phenotype, with limb at -3.8 and bulbar at -4.8 for baseline to first follow-up. While the MDC decreased over time for those with limb onset, it remained persistently high for those with bulbar onset, resulting in poorer performance in detecting changes judged important by patients. Conclusions: A single MIC for ALSFRS-R is difficult to support because MIC varies by time and clinical phenotype; larger clinical samples are needed to confirm MIC estimates, particularly for bulbar onset disease. In the interim, a pragmatic conservative value for the adjusted MIC of -3.3 is suggested, acknowledging its limitations in the context of lack of invariance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143615/",
+      "doi": "10.1080/21678421.2026.2752342",
+      "pmid": "43143615",
+      "trialId": "",
+      "origin": "PubMed",
+      "category": "临床试验",
+      "priority": "high",
+      "evidenceLevel": "观察性临床研究",
+      "relevanceScore": 7,
+      "relevanceFlag": "high",
+      "titleZh": "肌萎缩侧索硬化功能评定量表修订版（ALSFRS-R）的最小重要变化（MIC）：其是否随时间及临床表型呈现不变性？",
+      "summaryZh": "该研究基于1282例ALS患者数据，计算ALSFRS-R的最小重要变化（MIC）和最小可检测变化（MDC）。结果显示校正后MIC为-3.3，且随疾病进展降至-2.4；不同起病表型MIC不同（肢体起病-3.8，延髓起病-4.8）。延髓起病者MDC持续较高，检测重要变化的能力较差。研究提示ALSFRS-R不宜采用单一MIC值，暂建议保守使用-3.3。",
+      "insight": "ALSFRS-R是ALS临床试验最常用的主要终点之一，但其“临床有意义变化”的阈值长期缺乏稳健证据。该研究首次系统评估MIC的时间不变性和表型不变性，直接影响试验样本量估算、终点定义和分层分析策略，尤其提示延髓起病患者的功能评估噪声更大，可能稀释治疗效应。",
+      "aiRead": {
+        "studyType": "观察性队列研究（基于Trajectories of Outcomes in Neurological Conditions-ALS研究，n=1282）",
+        "keyFinding": "ALSFRS-R的校正后MIC为-3.3且随时间降至-2.4，并因表型而异（肢体起病-3.8，延髓起病-4.8）；延髓起病者MDC持续较高，检测重要变化能力较差。",
+        "limitation": "MIC估计值仍需更大样本确认，尤其延髓起病亚组；研究为观察性设计，MIC缺乏不变性限制了单一阈值的适用性。",
+        "watchNext": "后续更大规模队列对延髓起病亚组MIC的验证，以及MIC不恒定对ALS试验样本量和终点选择的具体影响。"
+      },
+      "tags": [
+        "ALS",
+        "临床试验"
+      ],
+      "needsReview": true,
+      "translationStatus": "ai-translated-draft",
+      "abstractZh": "目的：肌萎缩侧索硬化功能评定量表修订版（ALSFRS-R）用于测量功能。此类患者报告结局指标的变化可能具有统计学显著性（通过最小可检测变化MDC衡量），也可能具有临床显著性（通过最小重要变化MIC衡量）。若MIC超过MDC，则可在测量误差之上检测到对参与者有意义的变化，但ALSFRS-R的这些数值尚属未知。因此，我们应用近期PROMIS关于MIC计算最佳实践的建议于ALSFRS-R。方法：分析来自神经疾病结局轨迹-ALS研究中1282名参与者的系列ALSFRS-R、人口学和临床数据，使用预测模型估计校正后MIC。计算随时间以及按肢体起病和延髓起病分层的MDC和校正后MIC。结果：校正后MIC为-3.3，随时间降至-2.4，表明随着疾病进展，患者认为较小的残疾变化即具有显著性。校正后MIC也因表型而异，从基线到第一次随访，肢体起病为-3.8，延髓起病为-4.8。肢体起病者的MDC随时间下降，而延髓起病者的MDC持续较高，导致在检测患者认为重要的变化方面表现较差。结论：难以支持ALSFRS-R采用单一MIC，因为MIC随时间和临床表型而变化；需要更大的临床样本以确认MIC估计值，尤其是延髓起病疾病。在此期间，建议采用校正后MIC的务实保守值-3.3，同时承认其在缺乏不变性背景下的局限性。",
+      "frontierRationale": "该研究基于大规模ALS队列揭示ALSFRS-R最小重要变化随时间和表型不恒定，为优化ALS临床试验终点和样本量估算提供新近且具转化价值的证据。",
+      "aiReviewedAt": "2026-12-07T03:24:49.736Z"
+    },
+    {
+      "id": "pmid-43143564",
+      "publishedAt": "2026-12-05",
+      "source": "Translational neurodegeneration",
+      "title": "ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS.",
+      "summary": "Antisense oligonucleotide (ASO)-mediated knockdown of gene expression holds considerable promise for treating some monogenic causes of amyotrophic lateral sclerosis (ALS), including those caused by mutations in the gene encoding the DNA/RNA binding protein Fused in Sarcoma (FUS). Recently, it was shown that perinatal knockdown (KD) of mouse Fus pre-mRNA reduced Fus protein levels and attenuated motor neuron loss in a mutant model of ALS-FUS. It remains unknown if ASO-mediated KD of FUS expression at symptom-onset can attenuate motor neuron degeneration. We developed a zebrafish knock-in (KI) model possessing the orthologous FUS R521H mutation (zebrafish: fus R536H ) as well as a FUS knockout (fus -/- ) model. Using these models, we investigated survival and motor function (free-swim and swim tunnel) in age-matched cohorts of fus +/+ , fus R536H/+ , fus R536H/R536H and fus -/- zebrafish. Brain and spinal cord were harvested for RNA (RT-qPCR and RNA sequencing) and protein extraction (immunoblot). Histology (muscle fibre size, motor neuron size and count) was performed using fixed muscle trunk and spinal cord tissue. Changes in motor neuron distribution of Fus was investigated using endogenously tagged Fus (myc-fus + and flag-fus R536H ) zebrafish. A single microinjection of an ASO, targeting intron 6 of zebrafish fus pre-mRNA, into the cerebrospinal fluid of the adult zebrafish brain was used to KD fus expression. Mutant fus R536H/R536H zebrafish displayed reduced survival and developed a late-onset motor phenotype that was accompanied by fast-twitch muscle cell atrophy and spinal cord motor neuron loss at 3 years of age. Using zebrafish with endogenously tagged KI alleles (i.e., myc-fus + and flag-fus R536H ), we observed a modest reduction in the nuclear/cytoplasmic intensity ratio of Flag labelling in motor neurons that occurred without Fus aggregation. Bulk whole spinal cord RNA sequencing from 1-year-old fus R536H/R536H fish identified 4065 differentially expressed genes contrasted by only 792 in age-matched fus -/- spinal cords. Microinjection of the ASO produced robust KD of fus (lasting for 270 days). ASO treatment in 2-year-old fus R536H zebrafish reduced both motor dysfunction and motor neuron loss at 3 years in comparison to the non-injected controls. Adult zebrafish carrying the orthologous FUS R521H variant develop a late-onset degenerative motor phenotype characterized by locomotor function impairment, loss of spinal cord motor neurons, and fast-twitch muscle cell atrophy. KD of fus expression in the central nervous system using an ASO can mitigate the degenerative motor phenotype and reduce spinal cord motor neuron loss in adult FUS R521H zebrafish.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143564/",
+      "doi": "10.1186/s40035-026-00602-z",
+      "pmid": "43143564",
+      "trialId": "",
+      "origin": "PubMed",
+      "category": "临床试验",
+      "priority": "high",
+      "evidenceLevel": "动物模型临床前研究",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
+      "titleZh": "ASO介导的FUS敲低减轻成年斑马鱼ALS敲入模型的退行性运动表型",
+      "summaryZh": "该研究在斑马鱼中构建了模拟ALS相关FUS R521H突变的敲入模型，发现纯合突变鱼在3岁时出现晚发性运动障碍、快肌萎缩和脊髓运动神经元丢失。在成年症状期通过脑脊液注射靶向fus前体mRNA的ASO可实现长达270天的强效敲低，并减轻运动功能损害和运动神经元丢失。",
+      "insight": "该研究首次在成年期症状出现后验证ASO敲低FUS的治疗潜力，且斑马鱼模型可快速评估ASO持久性和神经保护效果，为FUS-ALS的临床转化时机选择提供了直接临床前证据。",
+      "aiRead": {
+        "studyType": "动物模型临床前研究（斑马鱼FUS R521H敲入模型）",
+        "keyFinding": "成年期脑脊液注射ASO可强效持久敲低fus表达，并减轻FUS R521H斑马鱼的运动功能障碍和脊髓运动神经元丢失。",
+        "limitation": "研究仅在斑马鱼模型中进行，尚未在哺乳动物或人类中验证；ASO的长期安全性和最佳给药方案未评估。",
+        "watchNext": "关注该ASO策略在哺乳动物FUS-ALS模型中的验证，以及向临床试验推进的剂量和安全性研究。"
+      },
+      "tags": [
+        "ALS",
+        "FUS",
+        "ASO",
+        "RNA代谢",
+        "临床试验"
+      ],
+      "needsReview": true,
+      "translationStatus": "ai-translated-draft",
+      "abstractZh": "反义寡核苷酸（ASO）介导的基因表达敲低在治疗部分单基因型肌萎缩侧索硬化（ALS）方面具有相当大的前景，包括由编码DNA/RNA结合蛋白肉瘤融合蛋白（FUS）基因突变所致者。近期研究显示，围产期敲低小鼠Fus前体mRNA可降低Fus蛋白水平并减轻ALS-FUS突变模型的运动神经元丢失。目前尚不清楚在症状出现时通过ASO介导敲低FUS表达能否减轻运动神经元变性。我们构建了携带同源FUS R521H突变（斑马鱼：fus R536H）的斑马鱼敲入（KI）模型以及FUS敲除（fus -/-）模型。利用这些模型，我们在年龄匹配的fus +/+、fus R536H/+、fus R536H/R536H和fus -/-斑马鱼队列中研究了生存和运动功能（自由游泳和游泳隧道）。取脑和脊髓进行RNA提取（RT-qPCR和RNA测序）和蛋白提取（免疫印迹）。使用固定肌肉躯干和脊髓组织进行组织学检查（肌纤维大小、运动神经元大小和计数）。使用内源性标记Fus（myc-fus +和flag-fus R536H）斑马鱼研究Fus在运动神经元分布的变化。将靶向斑马鱼fus前体mRNA第6内含子的ASO单次显微注射入成年斑马鱼脑脊液以敲低fus表达。突变型fus R536H/R536H斑马鱼生存率降低，并出现晚发性运动表型，伴随3月龄时快肌肌细胞萎缩和脊髓运动神经元丢失。使用内源性标记KI等位基因（即myc-fus +和flag-fus R536H）的斑马鱼，我们观察到运动神经元中Flag标记的核/质强度比轻度降低，且未发生Fus聚集。1岁龄fus R536H/R536H鱼全脊髓批量RNA测序鉴定出4065个差异表达基因，而年龄匹配的fus -/-脊髓仅792个。显微注射ASO产生强效fus敲低（持续270天）。与未注射对照相比，对2岁龄fus R536H斑马鱼进行ASO治疗可减轻3岁龄时的运动功能障碍和运动神经元丢失。携带同源FUS R521H变异的成年斑马鱼出现晚发性退行性运动表型，特征为运动功能损害、脊髓运动神经元丢失和快肌肌细胞萎缩。使用ASO在中枢神经系统敲低fus表达可减轻成年FUS R521H斑马鱼的退行性运动表型并减少脊髓运动神经元丢失。",
+      "frontierRationale": "该研究在成年FUS敲入斑马鱼中证明症状期ASO敲低可减轻运动神经元退变，具有明确的ALS相关性和转化价值。",
+      "aiReviewedAt": "2026-12-07T03:24:55.477Z"
+    },
+    {
+      "id": "pmid-43143226",
+      "publishedAt": "2026-12-05",
+      "source": "Neurobiology of disease",
+      "title": "ZNF598-regulated FAT10ylation drives stress granules-like collidosome formation in poly(GR) induced ALS/FTD pathogenesis.",
+      "summary": "Poly(Glycine-Arginine) dipeptide repeat proteins (poly(GR) generated from C9ORF72 repeat expansions drive neurotoxicity in amyotrophic lateral sclerosis and frontotemporal dementia (ALS/FTD), yet how cells respond to poly(GR)-induced translational stress remains unclear. Here, we show that a poly(GR) (GR80) induces translational stalling of nascent peptide chains and ribosome collisions, thereby activating the ribosome-associated quality control (RQC) pathway. GR80 drives ZNF598-dependent formation of an integrated stress response (ISR)-independent stress granule-like structure that we term stress granule (SG)-like collidosome. GR80 induced SG-like collidosomes are enriched in stalled nascent polypeptides, small ribosomal subunits, large ribosomal subunits, core stress granule markers, and RQC proteins. Interestingly, we identify FAT10 modification (FAT10ylation) as a previously unrecognized modulator of poly(GR) proteostasis. Mechanistically, ZNF598 mediates FAT10 conjugation to GR80, enhancing its stability and SG-like collidosome assembly. Silencing the ZNF598-FAT10 axis suppresses GR80 expression level and SG-like collidosome formation during poly(GR) toxicity. Depletion of FAT10 or G3BP1 inhibits poly(GR)-induced SG-like collidosome formation and abrogates neuronal toxicity. Together, these findings highlight a novel ZNF598-FAT10 axis as a promising therapeutic target for improving neuroprotection in C9ORF72-associated ALS/FTD.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143226/",
+      "doi": "10.1016/j.nbd.2026.107706",
+      "pmid": "43143226",
+      "trialId": "",
+      "origin": "PubMed",
+      "category": "治疗",
+      "priority": "high",
+      "evidenceLevel": "动物/细胞实验",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
+      "titleZh": "ZNF598调控的FAT10化修饰驱动多聚(GR)诱导的ALS/FTD发病机制中应激颗粒样collidosome的形成",
+      "summaryZh": "该研究在细胞和动物模型中揭示，C9ORF72相关ALS/FTD的毒性多聚(GR)蛋白会引发核糖体碰撞并激活RQC通路；ZNF598通过介导FAT10与GR80偶联，增强GR80稳定性并促进一种新型应激颗粒样结构（SG样collidosome）组装，进而导致神经毒性。抑制ZNF598-FAT10轴或敲低FAT10/G3BP1可减少该结构形成并减轻毒性，提示该轴是潜在治疗靶点。",
+      "insight": "该研究把C9ORF72多聚(GR)毒性、核糖体质量控制与FAT10这一非经典泛素样修饰联系起来，提出ZNF598-FAT10轴作为可干预节点；对关注C9ORF72 ALS/FTD蛋白稳态治疗策略的研究者而言，值得跟踪其后续在患者细胞和动物模型中的验证。",
+      "aiRead": {
+        "studyType": "基础机制研究（细胞与动物实验）",
+        "keyFinding": "ZNF598介导的FAT10化修饰增强GR80稳定性并促进SG样collidosome形成，抑制该轴可减轻多聚(GR)神经毒性。",
+        "limitation": "证据来自细胞和动物模型，尚未在患者来源样本或临床中验证；SG样collidosome的体内相关性及FAT10修饰的具体位点与调控细节仍需进一步研究。",
+        "watchNext": "关注ZNF598-FAT10轴在C9ORF72患者iPSC来源神经元和ALS/FTD动物模型中的验证，以及靶向该轴的小分子或基因干预是否进入临床前开发。"
+      },
+      "tags": [
+        "ALS",
+        "C9orf72",
+        "蛋白稳态",
+        "治疗"
+      ],
+      "needsReview": true,
+      "translationStatus": "ai-translated-draft",
+      "abstractZh": "由C9ORF72重复扩增产生的多聚(甘氨酸-精氨酸)二肽重复蛋白（多聚(GR)）驱动肌萎缩侧索硬化（ALS）和额颞叶痴呆（FTD）中的神经毒性，但细胞如何应对多聚(GR)诱导的翻译应激仍不清楚。在此，我们证明多聚(GR)（GR80）诱导新生肽链的翻译停滞和核糖体碰撞，从而激活核糖体相关质量控制（RQC）通路。GR80驱动ZNF598依赖性地形成一种不依赖整合应激反应（ISR）的应激颗粒样结构，我们将其称为应激颗粒（SG）样collidosome。GR80诱导的SG样collidosome富集停滞的新生多肽、小核糖体亚基、大核糖体亚基、核心应激颗粒标志物和RQC蛋白。有趣的是，我们发现FAT10修饰（FAT10化）是多聚(GR)蛋白稳态的一个此前未被认识的调节因子。机制上，ZNF598介导FAT10与GR80的偶联，增强其稳定性并促进SG样collidosome组装。沉默ZNF598-FAT10轴可抑制多聚(GR)毒性中的GR80表达水平和SG样collidosome形成。敲低FAT10或G3BP1可抑制多聚(GR)诱导的SG样collidosome形成并消除神经毒性。总之，这些发现突显了一个新的ZNF598-FAT10轴作为改善C9ORF72相关ALS/FTD神经保护的有前景的治疗靶点。",
+      "frontierRationale": "新近研究首次将ZNF598-FAT10轴与多聚(GR)诱导的ALS/FTD蛋白稳态和神经毒性联系起来，具有转化潜力。",
+      "aiReviewedAt": "2026-12-07T03:24:59.759Z"
+    },
+    {
+      "id": "epmc-PPR-PPR1386116",
+      "publishedAt": "2026-12-05",
+      "source": "Europe PMC / PPR",
+      "title": "A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
+      "summary": "Europe PMC record found, but no abstract was available in the fetched metadata.",
+      "url": "https://doi.org/10.64898/2026.12.04.771248",
+      "doi": "10.64898/2026.12.04.771248",
+      "pmid": "",
+      "trialId": "",
+      "origin": "Europe PMC",
+      "category": "机制",
+      "priority": "medium",
+      "evidenceLevel": "机制研究（原始来源未提供摘要，仅基于题名与登记信息）",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "titleZh": "人诱导多能干细胞来源运动神经元与胚胎及胎儿神经发生的纵向比较揭示转录组保真度不均衡",
+      "summaryZh": "该研究将人诱导多能干细胞（iPSC）来源的运动神经元与胚胎及胎儿阶段的神经发生过程进行纵向比较，发现其转录组保真度并不均衡。由于原始来源未提供摘要，具体方法、样本与结果细节无法从现有元数据确认。",
+      "insight": "iPSC来源运动神经元是ALS体外建模的核心工具，但其在转录组层面究竟多大程度忠实再现胚胎/胎儿运动神经元发育，仍缺乏系统评估。该研究提示不同发育阶段或不同基因模块的保真度可能存在差异，这对解释基于iPSC模型的ALS机制结论、选择合适的分化阶段与对照体系具有直接参考价值。",
+      "aiRead": {
+        "studyType": "体外细胞模型比较研究（iPSC来源运动神经元与胚胎/胎儿神经发生的纵向转录组比较）",
+        "keyFinding": "题名提示iPSC来源运动神经元的转录组保真度相对胚胎及胎儿神经发生并不均衡；原始元数据无摘要，具体结果无法确认。",
+        "limitation": "所获取元数据未包含摘要，无法评估样本量、比较方法、统计策略及结论强度；该研究为体外转录组比较，不能直接推断临床意义。",
+        "watchNext": "待全文或预印本发布后，关注其比较的具体发育阶段、差异表达的基因模块，以及是否提出改进iPSC运动神经元分化保真度的方案。"
+      },
+      "tags": [
+        "ALS",
+        "RNA代谢",
+        "机制"
+      ],
+      "needsReview": true,
+      "translationStatus": "ai-translated-draft",
+      "abstractZh": "Europe PMC 记录显示已检索到该条目，但所获取的元数据中没有可用的摘要。",
+      "frontierRationale": "该研究以纵向转录组比较直接评估iPSC运动神经元模型对胚胎/胎儿神经发生的保真度，对提升ALS体外模型的转化可信度具有新近的方法学价值。",
+      "aiReviewedAt": "2026-12-07T03:25:03.314Z"
     },
     {
       "id": "pmid-43140270",
@@ -259,13 +405,13 @@
       "relevanceScore": 7,
       "relevanceFlag": "high",
       "titleZh": "肌萎缩侧索硬化-额颞叶痴呆谱系中的行为表现",
-      "summaryZh": "该综述系统梳理了ALS-FTD谱系中常见的行为症状（以淡漠最常见，还包括脱抑制、共情丧失、刻板、食欲改变、精神病性症状和自知力丧失等），并比较了现有行为评估量表在测量内容、方式和报告者上的差异。作者强调，行为评估不能仅从生物学和病理化角度出发，还应纳入心理、社会和文化因素，以实现以人为中心的情境化解读。",
-      "insight": "行为症状是ALS-FTD谱系诊断和分型的关键维度，但当前量表异质性大、报告者不同、文化心理因素常被忽略，直接影响临床试验入组分层和终点选择。该综述为统一行为表型评估、减少诊断偏倚提供了概念框架，对ALS-FTD试验设计和生物标志物-行为关联研究有直接参考价值。",
+      "summaryZh": "该综述系统梳理了ALS-FTD谱系中常见的行为症状（以淡漠最常见，还包括脱抑制、共情丧失、刻板、饮食行为改变、精神病性症状和自知力丧失），比较了现有行为评估量表在测量内容、方式和报告者上的差异，并强调除生物学和病理化视角外，还应结合心理、社会和文化因素来理解患者行为，提出以人为中心的情境化评估建议。",
+      "insight": "行为症状是ALS-FTD谱系诊断和照护中的核心维度，但现有评估工具异质性大、报告者不同，容易造成识别和分级不一致。该综述为研究者选择行为量表、设计行为终点以及区分生物学与情境因素提供了框架，对临床试验中行为学结局的标准化具有参考价值。",
       "aiRead": {
         "studyType": "叙述性综述",
-        "keyFinding": "ALS-FTD谱系行为症状常见且异质，现有量表在测量内容、方式和报告者上差异显著；心理、社会和文化因素对行为评估与解读有重要影响，应纳入以人为中心的情境化框架。",
-        "limitation": "为叙述性综述，未提供系统检索策略或定量合并分析；未给出具体量表推荐等级或验证数据。",
-        "watchNext": "后续是否形成统一的行为评估共识标准，以及这些非生物学因素框架如何嵌入ALS-FTD临床试验分层和终点设计。"
+        "keyFinding": "ALS-FTD谱系行为症状常见且表现多样，现有评估工具在测量内容、方式和报告者上差异显著，需结合心理、社会和文化因素进行情境化解读。",
+        "limitation": "为综述性文章，未提供原始数据或系统检索方法，未涉及行为症状的生物学机制或疗效证据。",
+        "watchNext": "关注后续是否形成统一的行为评估标准或推荐量表组合，以及行为表型与生物标志物、遗传亚型的关联研究。"
       },
       "tags": [
         "ALS",
@@ -274,9 +420,9 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "肌萎缩侧索硬化（ALS）是一种进行性神经退行性疾病，可与额颞叶痴呆（FTD）共存，称为ALS-FTD谱系。在ALS中，行为症状和特征常见，范围从轻度到重度（ALS-FTD），并通过多种量表和诊断标准进行捕捉。淡漠是最广泛报告的行为症状，但其他症状（脱抑制、同情或共情丧失、刻板、食欲亢进或食物偏好改变，以及精神病性症状和自知力丧失）也有不同患病率的报告。现有多种量表可捕捉行为症状，但这些量表在测量内容（如哪些行为、存在与缺失、频率与严重程度、覆盖时间段）、测量方式（如访谈与问卷、定量与定性）以及报告者（如密切接触者、自我、临床医生）方面存在差异。有多个因素可能影响行为特征的评估和解读。对行为的生物学理解和诊断标签已很普遍，且强调将行为病理化。然而，贯穿生命周期的心理、社会和文化驱动因素对行为很重要，需加以考虑，因为它们可能影响某人为何以某种方式行为，以及他人如何感知这些行为。考虑这些非生物学因素可为ALS-FTD谱系中的行为提供以人为中心和情境化的解读。本综述描述了ALS中常报告的行为症状及其测量方式，并提供了帮助在心理、文化和社会因素背景下概念化行为表现的建议。",
-      "frontierRationale": "新近综述聚焦ALS-FTD谱系行为表型的评估异质性与非生物学影响因素，为临床试验行为终点标准化和以人为中心的诊断分型提供转化参考。",
-      "aiReviewedAt": "2026-12-06T03:11:59.970Z"
+      "abstractZh": "肌萎缩侧索硬化（ALS）是一种进行性神经退行性疾病，可与额颞叶痴呆（FTD）共存，称为ALS-FTD谱系。在ALS中，行为症状和特征常见，范围从轻度到重度（ALS-FTD），并通过多种量表和诊断标准加以评估。淡漠是最常被报告的行为症状，但其他表现（脱抑制、同情或共情丧失、刻板、过度口欲或食物偏好改变，以及精神病性症状和自知力丧失）也有不同患病率的报告。现有多种量表可用于评估行为症状，但这些量表在测量内容（如哪些行为、存在与否、频率与严重程度、覆盖时间段）、测量方式（如访谈与问卷、定量与定性）以及报告者（如密切接触者、患者本人、临床医生）方面存在差异。有多种因素可能影响行为特征的评估和解读。对行为的生物学理解和诊断标签已很普遍，且强调将行为病理化。然而，贯穿生命周期的心理、社会和文化驱动因素也值得考虑，因为它们既可能影响某人为何以某种方式行事，也可能影响他人如何感知这些行为。考虑这些非生物学因素可为ALS-FTD谱系中的行为提供以人为中心且结合情境的解读。本综述描述了ALS中常被报告的行为症状及其测量方式，并就如何在心理、文化和社会因素背景下概念化行为表现提供了建议。",
+      "frontierRationale": "该综述聚焦ALS-FTD谱系行为表型的评估异质性与情境化解读，为行为学终点的标准化和以人为中心的照护提供新近框架，具有转化价值。",
+      "aiReviewedAt": "2026-12-07T03:25:07.999Z"
     },
     {
       "id": "pmid-43139831",
@@ -295,13 +441,13 @@
       "relevanceScore": 11,
       "relevanceFlag": "high",
       "titleZh": "TDP-43与翻译机器之间的相互作用被破坏会导致类似ALS和FTD的进行性TDP-43蛋白病",
-      "summaryZh": "该研究发现ALS和FTD患者脊髓组织及表达突变TDP-43的细胞中，TDP-43与翻译相关蛋白的相互作用减少。通过构建缺乏翻译相关蛋白结合基序的TDP-43突变小鼠，作者观察到小鼠出现进行性认知和运动缺陷、神经元丢失和神经炎症，且这些变化先于TDP-43病理（如细胞质错误定位、过度磷酸化和聚集）。小鼠和iPSC衍生神经元的转录组和蛋白质组特征与人类TDP-43蛋白病相似。研究提示TDP-43与翻译机器相互作用的破坏足以驱动进行性TDP-43蛋白病。",
-      "insight": "这项研究首次提供了TDP-43与翻译机器相互作用破坏足以驱动进行性TDP-43蛋白病的直接证据，揭示了TDP-43蛋白病的一个新机制。该机制在ALS和FTD患者组织及细胞模型中均得到验证，且小鼠模型再现了人类疾病的转录组和蛋白质组特征，为开发针对TDP-43蛋白病的治疗策略提供了新的潜在靶点。",
+      "summaryZh": "研究者在ALS和FTD患者脊髓及表达疾病突变TDP-43的细胞中观察到TDP-43与翻译相关蛋白的结合减少。随后构建了缺失该结合基序的Tardbp ΔTBM/+小鼠，这些小鼠先出现TDP-43细胞质错误定位、过度磷酸化和聚集，继而出现认知与运动障碍、神经元丢失和神经炎症，其转录组和蛋白质组特征与人类TDP-43蛋白病相似。该研究提示，TDP-43与翻译机器的相互作用受损可能是驱动TDP-43蛋白病的一个充分条件。",
+      "insight": "该研究把TDP-43的RNA/翻译相关相互作用从“伴随现象”提升为可独立驱动病理的机制节点，并提供了可复制的Tardbp ΔTBM/+小鼠模型和iPSC神经元验证体系。对ALS研究者而言，这为TDP-43蛋白病的机制分层、早期病理标志物和靶向翻译机器相互作用的干预策略提供了新的实验起点。",
       "aiRead": {
-        "studyType": "动物与细胞实验研究",
-        "keyFinding": "TDP-43与翻译机器相互作用的破坏足以驱动进行性TDP-43蛋白病，并在小鼠和iPSC模型中再现人类疾病特征。",
-        "limitation": "研究主要基于小鼠模型和细胞模型，尚未在人类临床试验中验证；TDP-43与翻译机器相互作用破坏作为治疗靶点的可行性仍需进一步研究。",
-        "watchNext": "后续可关注针对TDP-43与翻译机器相互作用的干预策略在ALS/FTD模型中的治疗效果，以及该机制在患者来源样本中的进一步验证。"
+        "studyType": "动物模型与细胞实验（Tardbp ΔTBM/+小鼠、人iPSC来源神经元及患者脊髓组织分析）",
+        "keyFinding": "TDP-43与翻译相关蛋白的相互作用在ALS/FTD中减少；缺失该结合基序足以在小鼠中引发进行性TDP-43病理、神经退行性变和认知运动缺陷。",
+        "limitation": "证据来自动物和细胞模型，尚不能确定该机制在人类ALS中的因果权重，也不能直接推导临床疗效。",
+        "watchNext": "后续需关注该相互作用在散发性ALS中的可检测性、TBM相关通路能否被药物或基因手段靶向，以及Tardbp ΔTBM/+模型用于治疗筛选的验证结果。"
       },
       "tags": [
         "ALS",
@@ -313,9 +459,9 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "TAR-DNA结合蛋白43（TDP-43）蛋白病是神经退行性疾病，包括肌萎缩侧索硬化（ALS）和额颞叶痴呆（FTD），其特征是过度磷酸化的TDP-43聚集体在细胞质中积累。TDP-43与参与翻译的蛋白质相互作用，但其致病相关性尚不清楚。在本研究中，我们发现ALS和FTD患者的脊髓组织以及表达疾病相关TDP-43突变的细胞中，TDP-43与翻译蛋白的相互作用减少。在内源性TDP-43中缺乏翻译相关蛋白结合基序（TBM）的小鼠（Tardbp ΔTBM/+小鼠）出现了进行性认知和运动缺陷，以及大脑和脊髓中的神经元丢失和神经炎症。这些变化之前出现了TDP-43病理，包括神经元和胶质细胞中的细胞质错误定位、过度磷酸化和聚集。Tardbp ΔTBM/+小鼠和人诱导多能干细胞（iPSC）衍生的神经元显示出人类TDP-43蛋白病特征的转录组程序，同样，Tardbp ΔTBM/+小鼠表现出保守的疾病相关蛋白质组特征。我们的发现表明，TDP-43与翻译机器之间相互作用的破坏足以驱动进行性TDP-43蛋白病。",
-      "frontierRationale": "该研究于2026年发表，揭示了TDP-43与翻译机器相互作用破坏驱动TDP-43蛋白病的新机制，对ALS和FTD的发病机制理解和治疗靶点开发具有重要转化价值。",
-      "aiReviewedAt": "2026-12-06T03:12:03.333Z"
+      "abstractZh": "TAR-DNA结合蛋白43（TDP-43）蛋白病是一类神经退行性疾病，包括肌萎缩侧索硬化（ALS）和额颞叶痴呆（FTD），其特征是过度磷酸化TDP-43聚集体在细胞质中积聚。TDP-43与参与翻译的蛋白相互作用，但其致病相关性尚不清楚。在本研究中，我们发现ALS和FTD患者脊髓组织以及表达疾病相关TDP-43突变的细胞中，TDP-43与翻译蛋白的相互作用减少。在内源性TDP-43中缺失翻译相关蛋白结合基序（TBM）的小鼠（Tardbp ΔTBM/+小鼠）出现了进行性认知和运动缺陷、脑和脊髓中的神经元丢失及神经炎症。这些变化之前先出现TDP-43病理，包括神经元和胶质细胞中的细胞质错误定位、过度磷酸化和聚集。Tardbp ΔTBM/+小鼠和人诱导多能干细胞（iPSC）来源的神经元显示出人类TDP-43蛋白病特征的转录组程序，同样，Tardbp ΔTBM/+小鼠表现出保守的疾病相关蛋白质组特征。我们的发现确立，TDP-43与翻译机器之间相互作用的破坏足以驱动进行性TDP-43蛋白病。",
+      "frontierRationale": "该研究于2026年报道，首次证明破坏TDP-43与翻译机器的相互作用足以在小鼠中驱动类似ALS/FTD的进行性TDP-43蛋白病，具有明确的ALS机制与转化价值。",
+      "aiReviewedAt": "2026-12-07T03:25:12.835Z"
     },
     {
       "id": "pmid-43139656",
@@ -330,17 +476,17 @@
       "origin": "PubMed",
       "category": "机制",
       "priority": "low",
-      "evidenceLevel": "病例报告（机制/临床表型描述）",
+      "evidenceLevel": "病例报告/机制研究（PubMed元数据无摘要）",
       "relevanceScore": 5,
       "relevanceFlag": "medium",
       "titleZh": "以躯干前屈症为首发运动表现的肌萎缩侧索硬化-额颞叶痴呆重叠综合征",
-      "summaryZh": "该条目为病例报告类文献，报告一例以躯干前屈症（camptocormia）作为首发运动表现的ALS-额颞叶痴呆重叠综合征。原文摘要未在检索元数据中提供，因此具体临床细节、检查结果与随访信息无法从现有记录中确认。",
-      "insight": "ALS的起病表型异质性很大，躯干前屈症作为首发运动表现较为少见，容易被误诊为轴性肌病、帕金森综合征或孤立性姿势异常。该病例提示在遇到不明原因躯干前屈时，应将ALS-额颞叶痴呆谱系纳入鉴别诊断，并关注延髓、认知与行为症状的随访，对提高早期识别和减少误诊有参考价值。",
+      "summaryZh": "该条目为病例报告类文献，报告一例以躯干前屈症（camptocormia）作为首发运动表现的ALS-额颞叶痴呆重叠综合征。原始来源仅提供题名与登记字段，未提供摘要，因此具体临床细节、检查结果与随访信息无法从现有元数据中获知。",
+      "insight": "ALS的起病表型日益被视为异质性标志。若躯干前屈症可作为ALS-FTD重叠综合征的首发运动表现，提示临床对孤立性躯干姿势异常患者应警惕运动神经元病与额颞叶功能障碍的共存，值得在早期诊断路径和表型分类中跟踪。",
       "aiRead": {
-        "studyType": "病例报告（临床表型描述）",
-        "keyFinding": "躯干前屈症可作为ALS-额颞叶痴呆重叠综合征的首发运动表现。",
-        "limitation": "仅有题名与登记信息，摘要未获取，无法评估病例数量、诊断依据、随访时长与结局，也不能据此推断因果关系或疗效。",
-        "watchNext": "关注该病例的完整临床资料、电生理与影像学特征，以及后续是否有更大样本的表型谱系研究。"
+        "studyType": "病例报告（基于题名的文献类型推断，原始元数据无摘要）",
+        "keyFinding": "题名提示躯干前屈症可作为ALS-FTD重叠综合征的首发运动表现。",
+        "limitation": "所获取元数据无摘要，无法评估病例数量、诊断依据、随访与结局，结论外推能力有限。",
+        "watchNext": "关注该病例的完整临床描述、电生理与影像学证据，以及后续是否出现类似表型的系列报道。"
       },
       "tags": [
         "ALS",
@@ -349,8 +495,8 @@
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
       "abstractZh": "已检索到PubMed记录，但所获取的元数据中未提供摘要。",
-      "frontierRationale": "该报告聚焦ALS-额颞叶痴呆重叠综合征中罕见的躯干前屈症起病表型，属于新近发表的临床表型观察，有助于拓展对ALS非典型起病形式的认识。",
-      "aiReviewedAt": "2026-12-06T03:12:05.917Z"
+      "frontierRationale": "该报告提示躯干前屈症可能是ALS-FTD重叠综合征的新近被识别的首发运动表型，对早期识别与表型分类具有潜在转化价值。",
+      "aiReviewedAt": "2026-12-07T03:25:16.699Z"
     },
     {
       "id": "pmid-43138918",
@@ -365,17 +511,17 @@
       "origin": "PubMed",
       "category": "临床试验",
       "priority": "medium",
-      "evidenceLevel": "综述（非原始临床或实验研究）",
+      "evidenceLevel": "综述（叙述性综述，非原始临床或实验研究）",
       "relevanceScore": 11,
       "relevanceFlag": "high",
       "titleZh": "神经退行性疾病中的N6-甲基腺苷RNA修饰：从分子机制到治疗机会",
-      "summaryZh": "这是一篇综述，系统梳理m6A RNA修饰在阿尔茨海默病、帕金森病、亨廷顿病和ALS中的作用。文章指出，m6A通过共享和疾病特异性机制参与神经退行性病理；在ALS中与运动神经元稳态以及TDP-43、FUS病理调控相关。目前尚无m6A靶向疗法进入临床试验，主要障碍包括多效性、检测方法限制、血脑屏障递送和外周毒性。潜在方向包括m6A相关SNP、反义寡核苷酸、CRISPR编辑和脑渗透性FTO抑制剂。",
-      "insight": "ALS领域近年关注RNA代谢异常，m6A作为转录后调控核心修饰，与TDP-43、FUS病理直接相关，可能为ALS提供新的生物标志物和干预靶点。该综述同时指出尚无m6A药物进入临床或得到模型验证，有助于研究者理性评估转化距离，避免过早夸大。",
+      "summaryZh": "该综述系统梳理m6A RNA修饰在阿尔茨海默病、帕金森病、亨廷顿病和ALS中的共享与特异性机制。在ALS方面，m6A参与维持运动神经元稳态，并调控TDP-43与FUS相关病理。文章指出目前尚无m6A靶向疗法进入临床试验，主要障碍包括多效性、检测手段有限、血脑屏障递送及外周毒性；潜在方向包括m6A相关SNP、反义寡核苷酸、CRISPR编辑和脑渗透性FTO抑制剂。",
+      "insight": "ALS领域正关注RNA代谢与TDP-43/FUS病理的交汇，该综述把m6A修饰置于这一框架中，并明确列出可转化的工具方向（ASO、CRISPR、FTO抑制剂）与尚未解决的递送和毒性问题，有助于研究者判断m6A靶点距离临床还有多远。",
       "aiRead": {
         "studyType": "叙述性综述",
-        "keyFinding": "m6A修饰通过共享和疾病特异性机制参与AD、PD、HD和ALS；在ALS中调控运动神经元稳态及TDP-43、FUS病理，但目前尚无m6A靶向疗法进入临床试验或在神经退行性疾病模型中得到验证。",
-        "limitation": "为综述性总结，未提供新的原始实验或临床数据；m6A检测方法、多效性功能及血脑屏障递送等问题限制其转化。",
-        "watchNext": "关注m6A相关SNP、反义寡核苷酸、CRISPR编辑及脑渗透性FTO抑制剂在ALS模型中的后续验证，以及m6A修饰作为ALS生物标志物的研究进展。"
+        "keyFinding": "m6A修饰通过共享和疾病特异性机制参与AD、PD、HD和ALS；在ALS中调控运动神经元稳态及TDP-43/FUS病理，但目前尚无m6A靶向疗法进入临床试验或在神经退行性疾病模型中得到验证。",
+        "limitation": "为综述而非原始研究，未提供新的实验或临床数据；m6A检测存在技术局限，且多数疾病关联证据仍为相关性而非因果性。",
+        "watchNext": "关注m6A相关SNP的功能验证、脑渗透性FTO抑制剂的临床前开发，以及ASO和CRISPR手段在ALS模型中靶向m6A通路的递送与安全性数据。"
       },
       "tags": [
         "ALS",
@@ -387,9 +533,9 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "N6-甲基腺苷（m6A）是真核mRNA上最丰富的内部修饰，在转录后调控中发挥关键作用。越来越多的证据将异常m6A与阿尔茨海默病、帕金森病、亨廷顿病和肌萎缩侧索硬化联系起来。本综述总结了m6A如何通过共同机制和疾病特异性机制参与这些疾病。在AD中，m6A与淀粉样蛋白β和tau病理、神经炎症及突触功能障碍相关，其中METTL3-STUB1依赖的tau清除具有最强的功能证据。在PD中，m6A与铁死亡和小胶质细胞激活有关，并与α-突触核蛋白病理相关。在HD中，m6A调节突触可塑性，促进突变型亨廷顿蛋白生成，并与涉及TDP-43的剪接失调相关。在ALS中，m6A维持运动神经元稳态并调控TDP-43和FUS病理。尽管取得进展，尚无基于m6A的治疗进入临床试验。挑战包括多效性功能、检测局限性、血脑屏障递送和外周毒性。机会包括m6A相关SNP、反义寡核苷酸、CRISPR编辑和脑渗透性FTO抑制剂。m6A失调在多种疾病中的汇聚凸显了广泛治疗潜力，但尚无m6A靶向药物在神经退行性疾病模型中得到验证，障碍依然存在。",
-      "frontierRationale": "该综述新近整合了m6A修饰与ALS中TDP-43/FUS病理的机制关联，并指出脑渗透性FTO抑制剂等转化方向，具有ALS机制研究和治疗开发参考价值。",
-      "aiReviewedAt": "2026-12-06T03:12:09.683Z"
+      "abstractZh": "N6-甲基腺苷（m6A）是真核mRNA上最丰富的内部修饰，在转录后调控中发挥关键作用。越来越多的证据将异常m6A与阿尔茨海默病、帕金森病、亨廷顿病和肌萎缩侧索硬化联系起来。本综述总结了m6A如何通过共享机制和疾病特异性机制参与这些疾病。在AD中，m6A与淀粉样蛋白-β和tau病理、神经炎症及突触功能障碍相关，其中METTL3-STUB1依赖的tau清除具有最强的功能证据。在PD中，m6A参与铁死亡和小胶质细胞激活，并与α-突触核蛋白病理相关。在HD中，m6A调节突触可塑性，促进突变型亨廷顿蛋白生成，并与涉及TDP-43的剪接失调相关。在ALS中，m6A维持运动神经元稳态并调控TDP-43和FUS病理。尽管取得进展，尚无基于m6A的治疗进入临床试验。挑战包括多效性功能、检测局限性、血脑屏障递送和外周毒性。机会包括m6A相关SNP、反义寡核苷酸、CRISPR编辑和脑渗透性FTO抑制剂。m6A失调在多种疾病中的汇聚凸显了广泛治疗潜力，但尚无m6A靶向药物在神经退行性疾病模型中得到验证，障碍依然存在。",
+      "frontierRationale": "新近综述将m6A RNA修饰与ALS的TDP-43/FUS病理及运动神经元稳态直接关联，并系统评估其转化障碍与候选干预手段，具有明确的ALS相关性和转化参考价值。",
+      "aiReviewedAt": "2026-12-07T03:25:20.974Z"
     },
     {
       "id": "pmid-43136203",
@@ -404,17 +550,17 @@
       "origin": "PubMed",
       "category": "治疗",
       "priority": "medium",
-      "evidenceLevel": "观察性临床研究（文献综述）",
+      "evidenceLevel": "叙述性综述（文献综述与病例汇总，含暂定诊断标准建议）",
       "relevanceScore": 7,
       "relevanceFlag": "high",
-      "titleZh": "Brait-Fahn-Schwarz病：文献综述及潜在新诊断标准",
-      "summaryZh": "BFS是一种罕见的ALS与帕金森病重叠综合征，典型表现为帕金森病先于ALS出现，对左旋多巴反应良好，且无明显痴呆。本综述汇总文献病例并提出暂定诊断标准，以提升临床识别与诊断一致性。需注意，该标准尚待更大样本和更长随访验证。",
-      "insight": "BFS作为ALS与帕金森病的重叠表型，其诊断标准长期缺位，易被漏诊或误分类。该综述系统梳理病例并提出暂定标准，为ALS临床分型和鉴别诊断提供了可操作的框架，也为后续生物标志物和遗传学研究划定表型边界。",
+      "titleZh": "Brait-Fahn-Schwarz病：文献综述及潜在的新诊断标准",
+      "summaryZh": "本文综述了Brait-Fahn-Schwarz病（BFS）——一种帕金森病先于肌萎缩侧索硬化出现的罕见重叠综合征。作者汇总文献病例，提出暂定诊断标准，以提升临床识别与诊断一致性。文中还对比了流行区（关岛、纪伊半岛）的ALS-帕金森综合征-痴呆复合体，强调BFS见于非流行人群、无典型痴呆成分。作者指出病例稀少、纵向数据有限是主要局限，所提标准尚待验证。",
+      "insight": "BFS把ALS与帕金森病放在同一疾病连续谱上，提示ALS研究者关注重叠综合征的识别与分层。暂定诊断标准若被后续验证，可减少误诊、规范入组，并推动对ALS-帕金森重叠背后共同机制的研究。",
       "aiRead": {
-        "studyType": "文献综述（病例汇总分析）",
-        "keyFinding": "BFS表现为帕金森病先于ALS、左旋多巴反应良好且无明显痴呆，与ALS-PDC不同；作者提出暂定诊断标准以改善识别和诊断一致性。",
-        "limitation": "已报道病例罕见且纵向数据有限，暂定诊断标准尚未经大样本验证。",
-        "watchNext": "关注后续更大规模、更长随访研究对BFS临床与生物学特征的验证，以及诊断标准的修订。"
+        "studyType": "文献综述与病例汇总分析",
+        "keyFinding": "汇总BFS文献病例并提出暂定诊断标准；BFS以PD先于ALS、左旋多巴反应良好、无显著痴呆为特征，不同于流行区ALS-PDC。",
+        "limitation": "病例罕见、纵向数据有限，所提诊断标准尚未经独立验证。",
+        "watchNext": "关注后续更大样本、更长随访研究对BFS诊断标准的验证及其临床与生物学特征的确认。"
       },
       "tags": [
         "ALS",
@@ -424,9 +570,9 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "Brait-Fahn-Schwarz病（BFS）是一种罕见的重叠综合征，表现为帕金森病（PD）后发生肌萎缩侧索硬化（ALS）。关键特征包括对左旋多巴反应良好，且已报道病例中无临床显著痴呆。本综述总结了BFS的现有认识，并分析文献中报道的所有病例，旨在提出暂定诊断标准，以提高临床识别率和诊断一致性。在关岛和纪伊半岛等流行区，也已描述ALS与帕金森综合征的重叠，其中ALS-帕金森综合征-痴呆复合体（ALS-PDC）以肌肉萎缩、延髓麻痹、构音障碍、吞咽困难、进行性痴呆和帕金森综合征为特征。ALS-PDC被认为受环境因素影响。相比之下，BFS见于非流行人群，其中PD先于ALS发生，且无ALS-PDC典型的痴呆成分。尽管高达17%的ALS患者可观察到帕金森综合征特征，但仅一小部分符合ALS和PD的完整诊断标准。建立BFS的标准化诊断标准对于提高识别、增强临床意识、提升诊断准确性及促进适当治疗具有重要意义。然而，已报道病例的罕见性和有限的纵向数据仍是界定其完整临床谱的重要局限。需要进一步研究验证所提出的BFS诊断框架。需要更大规模、更长随访的研究来确认BFS所描述的特征性临床和生物学特征，评估其发生频率，并增进对疾病进展的理解。",
-      "frontierRationale": "该综述针对罕见ALS重叠综合征BFS提出暂定诊断标准，具有近期临床识别与诊断规范化的转化价值。",
-      "aiReviewedAt": "2026-12-06T03:12:12.957Z"
+      "abstractZh": "Brait-Fahn-Schwarz病（BFS）是一种罕见的重叠综合征，表现为帕金森病（PD）后发生肌萎缩侧索硬化（ALS）。关键特征包括对左旋多巴反应良好，且已报道病例中无临床显著的痴呆。在本综述中，我们总结了目前对BFS的认识，并分析了文献中报道的所有病例，旨在提出暂定诊断标准，以提高临床识别率和诊断一致性。在关岛和纪伊半岛等流行地区，也描述了ALS与帕金森综合征的重叠，其中ALS-帕金森综合征-痴呆复合体（ALS-PDC）以肌肉萎缩、延髓麻痹、构音障碍、吞咽困难、进行性痴呆和帕金森综合征为特征。ALS-PDC被认为受环境因素影响。相比之下，BFS见于非流行人群，其中PD先于ALS发生，且不具有ALS-PDC典型的痴呆成分。尽管高达17%的ALS患者可观察到帕金森综合征特征，但仅一小部分符合ALS和PD的完整诊断标准。建立BFS的标准化诊断标准对于提高识别率、增强临床意识、提高诊断准确性及促进适当治疗具有重要意义。然而，已报道病例的罕见性和有限的纵向数据仍是界定其完整临床谱的重要局限。需要进一步研究以验证所提出的BFS诊断框架。需要更大规模、更长随访的研究来确认BFS所描述的特征性临床和生物学特征，评估其发生频率，并增进对疾病进展的理解。",
+      "frontierRationale": "该综述新近提出BFS暂定诊断标准，直接针对ALS与帕金森病重叠这一临床识别难点，具有规范诊断和促进转化研究的价值。",
+      "aiReviewedAt": "2026-12-07T03:25:25.247Z"
     },
     {
       "id": "epmc-MED-43138533",
@@ -445,13 +591,13 @@
       "relevanceScore": 5,
       "relevanceFlag": "medium",
       "titleZh": "激素替代治疗对肌萎缩侧索硬化风险及预后的影响",
-      "summaryZh": "该条目来自 Neurology，题名提示研究关注激素替代治疗与 ALS 发病风险及预后之间的关系。由于当前来源未提供摘要，无法获知研究设计、样本量、主要终点或具体结果，需查阅原文后再判断其证据强度。",
-      "insight": "激素因素与 ALS 发病及病程的关联长期存在争议，若该研究基于较大人群或前瞻性队列，可能为性别差异、绝经后激素暴露与 ALS 风险提供新的流行病学线索；但在缺乏摘要和全文细节前，不宜将其解读为治疗获益证据。",
+      "summaryZh": "该条目来自 Neurology，题名为激素替代治疗对 ALS 风险及预后的影响。当前来源仅提供题名与登记字段，未提供摘要，因此无法获知其研究设计、样本量、主要终点或结果。",
+      "insight": "激素暴露与 ALS 风险的关系长期缺乏高质量人群证据；若该研究基于大队列或登记数据，可能为性别差异、绝经相关因素及神经类固醇通路提供新的流行病学线索，值得在获得全文后评估其混杂控制与暴露定义。",
       "aiRead": {
-        "studyType": "无法从现有元数据确定（题名提示为激素替代治疗与ALS风险及预后的研究，可能为观察性研究，需查原文确认）",
-        "keyFinding": "当前来源未提供摘要，无法提取具体结果",
-        "limitation": "缺少摘要及研究设计、样本量、终点和效应量等信息，无法评估偏倚风险与证据强度",
-        "watchNext": "查阅 Neurology 原文，确认研究类型、人群来源、激素替代治疗暴露定义、ALS风险及预后指标，并关注是否区分性别与绝经状态"
+        "studyType": "无法确定（来源仅提供题名与登记字段，未提供摘要）",
+        "keyFinding": "无法确定（未获取到摘要，不能推断任何结果）",
+        "limitation": "缺少摘要与全文信息，无法评估研究设计、样本来源、混杂控制及结果方向；不能据此判断激素替代治疗对 ALS 的疗效或风险效应。",
+        "watchNext": "待获取全文后关注：研究设计（队列或病例对照）、暴露与结局定义、激素替代治疗类型与时长、性别与绝经状态分层，以及风险与预后两类终点是否分别报告。"
       },
       "tags": [
         "ALS",
@@ -460,8 +606,8 @@
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
       "abstractZh": "Europe PMC 记录显示，所获取的元数据中未提供摘要。",
-      "frontierRationale": "该研究于2026年发表，聚焦激素替代治疗与ALS风险及预后，属于近期发表的ALS流行病学与治疗相关议题，值得跟踪其研究设计与结果细节。",
-      "aiReviewedAt": "2026-12-06T03:12:15.535Z"
+      "frontierRationale": "该研究新近发表于 Neurology，直接考察激素替代治疗与 ALS 风险及预后的关联，具有人群病因学与转化参考价值。",
+      "aiReviewedAt": "2026-12-07T03:25:28.231Z"
     },
     {
       "id": "epmc-MED-43138521",
@@ -476,17 +622,17 @@
       "origin": "Europe PMC",
       "category": "生物标志物",
       "priority": "medium",
-      "evidenceLevel": "待人工判定（仅题名与登记信息，无摘要，无法评估研究设计与证据强度）",
+      "evidenceLevel": "待人工判定（原始元数据未提供摘要，无法判断研究设计与证据等级）",
       "relevanceScore": 7,
       "relevanceFlag": "high",
       "titleZh": "用于生物标志物支持的肌萎缩侧索硬化诊断的两步法血液神经丝蛋白算法",
-      "summaryZh": "该条目来自 Europe PMC，仅提供题名与期刊、DOI 等登记信息，未提供摘要。题名提示研究提出一种“两步法”血液神经丝蛋白（NfL）算法，用于辅助肌萎缩侧索硬化的诊断；具体研究设计、样本量、阈值与诊断效能等信息在现有元数据中缺失，需查阅原文核实。",
-      "insight": "血 NfL 已成为 ALS 诊断支持中最接近临床落地的候选生物标志物，但单次检测的特异性有限。若“两步法”算法能通过分层检测减少假阳性、明确在何种临床情境下启动检测，将直接影响诊断路径设计与资源分配，因此值得跟踪其方法学细节与外部验证情况。",
+      "summaryZh": "该条目来自 Europe PMC，仅提供题名与期刊来源，未提供摘要。题名提示研究提出一种“两步法”血液神经丝蛋白（NfL）算法，用于辅助肌萎缩侧索硬化的诊断，属于生物标志物诊断路径研究。具体研究设计、样本量、阈值与验证结果均无法从现有元数据获知。",
+      "insight": "血 NfL 已成为 ALS 诊断支持中最接近临床落地的候选生物标志物，但单次检测的特异性有限。若“两步法”算法能通过分层检测提升诊断特异性并降低假阳性，将直接影响临床诊断路径与临床试验入组筛选，因此值得跟踪其后续验证数据与方法学细节。",
       "aiRead": {
-        "studyType": "根据题名推测为诊断算法/生物标志物研究（具体设计未知，元数据未提供摘要）",
-        "keyFinding": "现有元数据未提供摘要，无法确认关键结果；题名提示构建了基于血液神经丝蛋白的两步法诊断算法",
-        "limitation": "缺少摘要与全文信息，无法评估样本来源、阈值设定、对照人群、诊断效能及验证方式",
-        "watchNext": "查阅原文，关注两步法的具体分层逻辑、 cutoff 值、敏感度/特异度、是否含外部验证队列，以及在不同起病表型与模拟疾病对照中的表现"
+        "studyType": "无法确定（元数据未提供摘要，仅题名提示为诊断算法研究）",
+        "keyFinding": "无法确定（原始来源未提供摘要，题名仅提示构建两步法血液神经丝蛋白算法用于 ALS 诊断支持）",
+        "limitation": "缺少摘要与全文信息，无法评估样本来源、阈值设定、验证队列及诊断性能",
+        "watchNext": "关注该算法的外部验证队列、诊断敏感性与特异性数据，以及其在真实临床路径中的可操作性"
       },
       "tags": [
         "ALS",
@@ -496,8 +642,8 @@
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
       "abstractZh": "Europe PMC 记录显示，所获取的元数据中未提供摘要。",
-      "frontierRationale": "该研究聚焦近期快速推进的血液 NfL 诊断算法化应用，具有明确的 ALS 诊断转化价值，但当前仅有题名信息，前沿性判断需待全文验证。",
-      "aiReviewedAt": "2026-12-06T03:12:18.029Z"
+      "frontierRationale": "该研究提出面向临床诊断落地的两步法血 NfL 算法，具有将 ALS 生物标志物转化为诊断工具的潜在转化价值。",
+      "aiReviewedAt": "2026-12-07T03:25:31.450Z"
     },
     {
       "id": "epmc-PPR-PPR1385807",
@@ -512,17 +658,17 @@
       "origin": "Europe PMC",
       "category": "遗传",
       "priority": "medium",
-      "evidenceLevel": "观察性临床研究（含动物模型病理描述，预印本，未经同行评议）",
+      "evidenceLevel": "观察性临床研究（预印本，未提供摘要）",
       "relevanceScore": 7,
       "relevanceFlag": "high",
-      "titleZh": "肌萎缩侧索硬化中的骨关节炎样表型：患者临床观察及SOD1G93A小鼠病理特征",
-      "summaryZh": "该预印本报告在ALS患者中观察到骨关节炎样表型，并在SOD1G93A小鼠模型中进行了病理学特征分析。研究同时包含临床观察与动物模型病理描述，提示ALS中可能存在关节/骨骼相关改变。",
-      "insight": "ALS研究长期聚焦于运动神经元本身，该工作提示非神经系统的关节表型可能被忽视，值得关注其是否与疾病进展、炎症或SOD1相关病理存在联系，并为生物标志物或联合管理提供线索。",
+      "titleZh": "肌萎缩侧索硬化中的骨关节炎样表型：患者临床观察及SOD1G93A小鼠病理特征分析",
+      "summaryZh": "该预印本报告在ALS患者中观察到骨关节炎样表型，并在SOD1G93A小鼠模型中进行了病理特征分析。原始来源未提供摘要，因此无法获取研究设计、样本量、具体观察指标及结果数据等细节。",
+      "insight": "ALS的关节与骨骼合并症长期被忽视，若骨关节炎样改变在患者和SOD1G93A小鼠中均可重复，可能提示疾病过程涉及关节组织，并为临床管理及生物标志物研究提供新切入点；但需注意该文为预印本且缺乏摘要，结论尚待同行评议与全文数据验证。",
       "aiRead": {
-        "studyType": "临床观察结合SOD1G93A小鼠病理特征的预印本研究",
-        "keyFinding": "ALS患者中观察到骨关节炎样表型，并在SOD1G93A小鼠中进行了相应病理特征描述（具体结果未在元数据中提供）。",
-        "limitation": "仅有题名与登记信息，无摘要与具体数据；为预印本，未经同行评议，不能据此推断因果关系或疗效。",
-        "watchNext": "关注该预印本正式发表后的样本量、对照设置及关节表型与ALS进展、炎症指标和SOD1病理的关联分析。"
+        "studyType": "观察性临床研究结合动物模型病理描述（预印本）",
+        "keyFinding": "题名提示ALS患者存在骨关节炎样临床表型，SOD1G93A小鼠中可见相应病理特征；因无摘要，具体结果无法核实。",
+        "limitation": "仅有题名与登记字段，无摘要与全文数据；预印本未经同行评议，样本量、对照设置及因果推断均不明确。",
+        "watchNext": "关注该预印本的同行评议版本及全文，重点查看患者队列规模、关节表型的定义与对照比较，以及SOD1G93A小鼠关节病理与运动功能、疾病进展的关联分析。"
       },
       "tags": [
         "ALS",
@@ -531,9 +677,9 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "Europe PMC记录显示，所获取的元数据中未提供摘要。",
-      "frontierRationale": "新近预印本首次系统描述ALS患者骨关节炎样表型并在SOD1G93A小鼠中做病理对应，拓展了ALS非神经元表型的研究视角。",
-      "aiReviewedAt": "2026-12-06T03:12:20.435Z"
+      "abstractZh": "Europe PMC记录显示，抓取的元数据中未提供摘要。",
+      "frontierRationale": "新近预印本首次在ALS患者与SOD1G93A小鼠中平行描述骨关节炎样表型，提示ALS非运动系统受累的新观察方向，但尚属早期探索。",
+      "aiReviewedAt": "2026-12-07T03:25:34.817Z"
     },
     {
       "id": "epmc-PPR-PPR1385327",
@@ -548,17 +694,17 @@
       "origin": "Europe PMC",
       "category": "生物标志物",
       "priority": "medium",
-      "evidenceLevel": "仅题名/登记字段，无摘要；证据等级待人工判定",
+      "evidenceLevel": "预印本，仅有题名与登记字段，无摘要；证据等级待人工判定",
       "relevanceScore": 5,
       "relevanceFlag": "medium",
       "titleZh": "基于蛋白质比值的散发性肌萎缩侧索硬化脑脊液生物标志物研究",
-      "summaryZh": "该条目为 Europe PMC 收录的预印本记录，题名指向散发性 ALS 的脑脊液生物标志物研究，重点在蛋白质比值类指标；由于原始元数据未含摘要，具体队列、方法、样本量与结果均无法从当前信息确认。",
-      "insight": "脑脊液蛋白比值类标志物若可重复，可能比单一蛋白更耐受个体间差异和样本处理偏差，对 ALS 诊断分型与试验分层有潜在价值；但本条目前仅有题名信息，需待全文公开后评估其方法学质量与验证程度。",
+      "summaryZh": "该条目为 Europe PMC 收录的预印本记录，题名指向以蛋白质比值构建散发性 ALS 脑脊液生物标志物的研究；当前元数据未包含摘要，无法获知样本量、检测平台、候选蛋白及验证结果等具体信息。",
+      "insight": "脑脊液蛋白比值类标志物若能稳定区分散发性 ALS 并反映疾病进展，将补足单一蛋白标志物特异性不足的问题，值得关注其后续的方法学细节与独立队列验证。",
       "aiRead": {
-        "studyType": "预印本记录（元数据未提供摘要，研究设计未知）",
-        "keyFinding": "当前元数据未提供摘要，无法确认具体研究发现",
-        "limitation": "缺少摘要与全文细节，样本来源、检测平台、对照设置及验证情况均不明确",
-        "watchNext": "关注该预印本正式发表或全文公开后的队列规模、比值指标组合及独立验证结果"
+        "studyType": "预印本研究（具体设计未知，元数据未提供摘要）",
+        "keyFinding": "元数据未提供摘要，无法确认关键结果",
+        "limitation": "仅有题名与来源字段，缺少摘要、样本信息与数据，无法评估方法学质量与结论可靠性",
+        "watchNext": "关注该预印本正式发表版本及摘要更新，重点看候选蛋白组合、队列规模与独立验证情况"
       },
       "tags": [
         "ALS",
@@ -567,8 +713,8 @@
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
       "abstractZh": "Europe PMC 记录显示，所获取的元数据中未提供摘要。",
-      "frontierRationale": "属于新近预印本，聚焦散发性 ALS 的脑脊液蛋白比值标志物，具备潜在的诊断分层与转化应用价值。",
-      "aiReviewedAt": "2026-12-06T03:12:22.491Z"
+      "frontierRationale": "该预印本聚焦散发性 ALS 的脑脊液蛋白比值标志物，属于近期出现的生物标志物探索方向，具有潜在的诊断分层转化价值。",
+      "aiReviewedAt": "2026-12-07T03:25:37.731Z"
     },
     {
       "id": "epmc-MED-42619655",
@@ -583,17 +729,17 @@
       "origin": "Europe PMC",
       "category": "治疗",
       "priority": "low",
-      "evidenceLevel": "待人工判定（仅题录，无摘要，无法评估研究设计与证据强度）",
+      "evidenceLevel": "待人工判定（原始元数据无摘要，无法评估研究设计与证据强度）",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "titleZh": "铜(I)光敏剂用于抗菌光动力疗法：从溶液研究到二氧化硅固定化复合材料",
-      "summaryZh": "该条目为 Europe PMC 收录的《Dalton Trans》论文题录，仅提供标题，未提供摘要。标题显示研究主题为铜(I)光敏剂及其在抗菌光动力疗法中的应用，并涉及从溶液研究到二氧化硅固定化复合材料的制备。",
-      "insight": "该条目与 ALS 无直接关联，其标签中的 ALS 可能为误标或宽泛归类。对 ALS 研究者而言，除非关注光动力/抗菌材料在神经炎症或中枢感染模型中的潜在交叉应用，否则跟踪价值有限。",
+      "summaryZh": "该条目为Dalton Trans期刊的化学材料研究，主题是铜(I)光敏剂及其二氧化硅固定化复合材料用于抗菌光动力疗法。原始元数据未提供摘要，因此无法获知具体实验结果。该条目虽被标注ALS标签，但题名与登记信息均未涉及ALS或神经退行性疾病。",
+      "insight": "对ALS研究者而言，该条目目前与ALS的直接关联不明确：题名和可获取元数据均聚焦抗菌光动力治疗的材料化学，未提及运动神经元、神经炎症或神经退行性模型。若后续发现其光敏剂或固定化材料平台可用于神经组织局部抗菌或氧化应激调控，才值得进一步跟踪；现阶段仅可作为交叉技术储备记录。",
       "aiRead": {
-        "studyType": "原始研究（据标题推断为材料化学/光敏剂研究，具体设计未知）",
-        "keyFinding": "题录未提供摘要，无法确认关键发现；标题提示铜(I)光敏剂可从溶液体系拓展至二氧化硅固定化复合材料用于抗菌光动力疗法。",
-        "limitation": "仅有题名与期刊信息，无摘要、无研究设计细节、无结果数据，无法评估证据等级；且与 ALS 的关联性未在题录中体现。",
-        "watchNext": "建议核查该文献是否被误标为 ALS 相关；若关注光动力疗法在神经领域的应用，可追踪后续是否有中枢神经系统感染或神经炎症模型的验证研究。"
+        "studyType": "化学材料研究（题名提示为溶液研究与二氧化硅固定化复合材料开发；原始元数据无摘要，无法确认具体设计）",
+        "keyFinding": "原始元数据未提供摘要，无法确认关键发现；题名仅提示铜(I)光敏剂从溶液研究向二氧化硅固定化复合材料的转化。",
+        "limitation": "无摘要，无法评估实验方法、抗菌效果、材料稳定性及任何与ALS相关的生物学验证；ALS标签缺乏题名或登记信息支持。",
+        "watchNext": "关注后续全文是否报告光敏剂的抗菌效力、细胞毒性及是否开展神经相关模型验证；若无ALS相关数据，建议不纳入ALS重点跟踪。"
       },
       "tags": [
         "ALS",
@@ -601,9 +747,9 @@
       ],
       "needsReview": true,
       "translationStatus": "ai-translated-draft",
-      "abstractZh": "Europe PMC 记录已找到，但抓取的元数据中没有可用的摘要。",
-      "frontierRationale": "该研究为2026年新近发表的抗菌光动力材料研究，但与 ALS 的直接相关性不明确，转化价值主要体现在抗菌材料而非神经退行性疾病。",
-      "aiReviewedAt": "2026-12-06T03:12:24.944Z"
+      "abstractZh": "Europe PMC记录已找到，但所获取的元数据中没有摘要。",
+      "frontierRationale": "该研究属于2026年新近发表的抗菌光动力材料研究，但与ALS的直接相关性尚未在题名或可获取元数据中体现，转化价值有待验证。",
+      "aiReviewedAt": "2026-12-07T03:25:41.079Z"
     },
     {
       "id": "pmid-43132976",
@@ -618,17 +764,17 @@
       "origin": "PubMed",
       "category": "治疗",
       "priority": "high",
-      "evidenceLevel": "体外结构生物学研究（冷冻电镜/冷冻电子断层扫描），待人工判定",
+      "evidenceLevel": "待人工判定",
       "relevanceScore": 9,
       "relevanceFlag": "high",
-      "titleZh": "与ALS和FTD相关的C9orf72 G4C2重复序列与扩展片段ES9S相互作用以促进核糖体聚集",
-      "summaryZh": "该研究通过冷冻电镜和冷冻电子断层扫描发现，C9orf72的G4C2重复RNA可与核糖体40S亚基上的ES9S片段发生特异性碱基配对，直接结合核糖体并促使其形成高阶RNA-核糖体聚集体；合成的ES9S模拟物能竞争性打断这种结合。值得注意的是，阻断该结合并不影响G4C2重复序列翻译成二肽重复蛋白，说明核糖体结合与重复相关非AUG翻译是两条独立机制。",
-      "insight": "该研究首次在结构层面揭示C9orf72 G4C2重复RNA与核糖体小亚基的直接物理结合位点，并将“核糖体聚集”与经典的“二肽重复蛋白毒性”机制区分开来，为ALS/FTD中G4C2 RNA毒性提供了新的机制解释和潜在干预靶点（ES9S相互作用界面），值得关注后续能否在细胞和动物模型中验证ES9S模拟物的保护作用。",
+      "titleZh": "待复核翻译：ALS- and FTD-associated C9orf72 G 4 C 2 repeats interact with expansion segment ES9S to promote ribosome aggregation.",
+      "summaryZh": "自动抓取条目，分类为“治疗”。英文摘要首句：A hexanucleotide GGGGCC (G 4 C 2 ) repeat expansion in C9orf72 is the most common genetic cause of amyotrophic lateral sclerosis and frontotemporal dementia, yet the molecular mechanisms by which these repeats drive neurodegeneration are not fully understood. 涉及术语：amyotrophic lateral sclerosis=肌萎缩侧索硬化症；frontotemporal dementia=额颞叶痴呆。",
+      "insight": "该条目涉及潜在治疗策略，应区分动物实验、早期临床和确证性临床结果，并优先核查原文终点和样本量。",
       "aiRead": {
-        "studyType": "体外结构生物学研究，结合冷冻电子断层扫描与冷冻电子显微镜",
-        "keyFinding": "含G4C2重复的RNA通过与非翻译区扩展片段ES9S碱基配对直接结合40S核糖体亚基，促进核糖体-RNA高阶聚集体形成，且该过程与重复相关非AUG翻译相互独立。",
-        "limitation": "研究主要在体外重构体系中进行，尚未在ALS/FTD细胞或动物模型中验证ES9S结合对神经毒性的贡献，ES9S模拟物的体内有效性未知。",
-        "watchNext": "关注后续在C9orf72患者来源细胞或动物模型中验证阻断ES9S相互作用能否减轻RNA毒性及核糖体聚集，以及ES9S模拟物作为候选干预手段的转化潜力。"
+        "studyType": "待人工判定",
+        "keyFinding": "A hexanucleotide GGGGCC (G 4 C 2 ) repeat expansion in C9orf72 is the most common genetic cause of amyotrophic lateral sclerosis and frontotemporal dementia, yet the molecular mechanisms by which these repeats drive neurodegeneration are not fully understood.",
+        "limitation": "机器初筛结果，研究设计、样本量、终点和结论强度仍需人工复核。",
+        "watchNext": "关注是否进入人体试验、疗效终点、样本量和安全性信号。"
       },
       "tags": [
         "ALS",
@@ -638,121 +784,7 @@
         "治疗"
       ],
       "needsReview": true,
-      "translationStatus": "ai-translated-draft",
-      "abstractZh": "C9orf72中的六核苷酸GGGGCC（G4C2）重复扩增是肌萎缩侧索硬化症和额颞叶痴呆最常见的遗传病因，但这些重复序列驱动神经退行性变的分子机制尚未完全阐明。本研究利用冷冻电子断层扫描和冷冻电子显微镜技术，发现含G4C2重复序列的RNA（而非反义C4G2转录本）通过与40S核糖体亚基头部扩展片段ES9S之间特定的碱基配对相互作用，直接结合人核糖体。这种结合模式促进高阶核糖体-RNA聚集体的形成，而合成的ES9S模拟物可竞争性破坏该聚集。抑制ES9S介导的相互作用并不改变G4C2重复序列以非AUG依赖方式翻译为全部三个阅读框的二肽重复蛋白，提示核糖体结合与翻译在机制上相互独立。我们鉴定出C9orf72 G4C2重复序列与小核糖体亚基之间的直接物理相互作用，为理解G4C2 RNA在肌萎缩侧索硬化症和额颞叶痴呆中的毒性提供了分子层面的见解。",
-      "frontierRationale": "该研究于2026年发表，首次以高分辨率结构手段揭示C9orf72 G4C2重复RNA与核糖体ES9S的直接结合界面，为ALS中最常见遗传病因的RNA毒性机制提供了新的可干预靶点。",
-      "aiReviewedAt": "2026-12-06T03:12:28.991Z"
-    },
-    {
-      "id": "pmid-43132231",
-      "publishedAt": "2026-12-03",
-      "source": "Neuroscience",
-      "title": "VCP-regulated proteostasis: mechanisms and therapeutic perspectives in neurodegenerative diseases.",
-      "summary": "Valosin-containing protein (VCP) plays a crucial role in proteostasis maintenance through its interaction with various adaptors/cofactors. VCP maintains proteostasis and promotes the removal of misfolded protein aggregates under physiological conditions. Consequently, it is important to further elucidate the biological functions of VCP in multiple diseases associated with disrupted proteostasis. Neurodegenerative diseases are a class of disorders typically characterized by pathological protein aggregates. Impaired proteostasis in the central nervous system is widely recognized as a core pathological feature of these diseases. Alleviating or reversing protein imbalance has long been regarded as a key therapeutic strategy for neurodegenerative diseases. Accumulating studies have suggested that VCP-regulated proteostasis contributes to neurodegenerative disease progression, suggesting that targeting VCP may represent a promising avenue for exploring developing therapeutic strategies. Although further in-depth and systematic research is still warranted, VCP continues to attract attention as a biologically relevant target for studying neurodegeneration. Herein, this review focuses on the fundamental role of VCP in maintaining proteostasis, and systematically discusses the functions involved in the pathogenesis and progression of major neurodegenerative diseases, including Alzheimer's disease (AD), Parkinson's disease (PD), Huntington's disease (HD) and Amyotrophic lateral sclerosis (ALS). We illustrate that VCP may exert either beneficial or detrimental effects depending on disease and cellular contexts. We also summarize recently identified VCP activators and discuss their therapeutic potential alongside the risks associated with nonselective VCP activation. This review aims to offer perspectives for VCP research and support the development of targeted therapeutic strategies for patients with neurodegenerative diseases.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132231/",
-      "doi": "10.1016/j.neuroscience.2026.11.064",
-      "pmid": "43132231",
-      "trialId": "",
-      "origin": "PubMed",
-      "category": "临床试验",
-      "priority": "high",
-      "evidenceLevel": "综述（非原始临床研究）",
-      "relevanceScore": 7,
-      "relevanceFlag": "high",
-      "titleZh": "VCP调控的蛋白质稳态：神经退行性疾病中的机制与治疗前景",
-      "summaryZh": "这是一篇综述，系统梳理VCP在维持蛋白质稳态中的作用，及其在阿尔茨海默病、帕金森病、亨廷顿病和ALS等神经退行性疾病发病与进展中的功能。作者指出，VCP的作用可能因疾病和细胞背景不同而有益或有害；文章还总结了新发现的VCP激活剂及其治疗潜力，同时提示非选择性激活VCP存在风险。",
-      "insight": "VCP是ALS已知的致病基因之一，也是蛋白质稳态和自噬通路的关键节点。这篇综述把VCP在多种神经退行性疾病中的双面作用与VCP激活剂的开发风险放在一起讨论，有助于ALS研究者判断靶向VCP的治疗窗口和选择性调控策略，避免把VCP简单当作单向激活或抑制的靶点。",
-      "aiRead": {
-        "studyType": "叙述性综述",
-        "keyFinding": "VCP通过衔接蛋白/辅因子维持蛋白质稳态并清除错误折叠蛋白聚集体，在AD、PD、HD和ALS中可能因疾病与细胞背景发挥有益或有害作用；新近鉴定的VCP激活剂具有治疗潜力，但非选择性激活存在风险。",
-        "limitation": "为综述性总结，未提供新的原始实验或临床数据；VCP激活剂的疗效与安全性尚未在ALS临床中得到验证。",
-        "watchNext": "关注后续VCP选择性激活剂或调节剂的临床前验证，以及针对ALS中VCP功能获得/缺失效应的机制研究。"
-      },
-      "tags": [
-        "ALS",
-        "蛋白稳态",
-        "临床试验"
-      ],
-      "needsReview": true,
-      "translationStatus": "ai-translated-draft",
-      "abstractZh": "含缬酪肽蛋白（VCP）通过与多种衔接蛋白/辅因子相互作用，在维持蛋白质稳态中发挥关键作用。在生理条件下，VCP维持蛋白质稳态并促进错误折叠蛋白聚集体的清除。因此，进一步阐明VCP在多种与蛋白质稳态紊乱相关疾病中的生物学功能具有重要意义。神经退行性疾病是一类通常以病理性蛋白聚集体为特征的疾病。中枢神经系统中的蛋白质稳态受损被广泛认为是这些疾病的核心病理特征。缓解或逆转蛋白质失衡长期以来被视为神经退行性疾病的关键治疗策略。越来越多的研究表明，VCP调控的蛋白质稳态参与神经退行性疾病的进展，提示靶向VCP可能是探索开发治疗策略的一条有前景的途径。尽管仍需进一步深入和系统的研究，VCP作为研究神经退行性的生物学相关靶点持续受到关注。本文综述聚焦于VCP在维持蛋白质稳态中的基础作用，并系统讨论其在主要神经退行性疾病（包括阿尔茨海默病（AD）、帕金森病（PD）、亨廷顿病（HD）和肌萎缩侧索硬化（ALS））的发病机制和进展中所涉及的功能。我们阐明，VCP可能根据疾病和细胞背景发挥有益或有害的作用。我们还总结了近期发现的VCP激活剂，并讨论其治疗潜力以及非选择性VCP激活相关的风险。本综述旨在为VCP研究提供视角，并支持为神经退行性疾病患者开发靶向治疗策略。",
-      "frontierRationale": "该综述新近系统整合了VCP调控蛋白质稳态在ALS等神经退行性疾病中的机制与VCP激活剂治疗前景，对ALS靶点转化具有直接参考价值。",
-      "aiReviewedAt": "2026-12-06T03:12:32.120Z"
-    },
-    {
-      "id": "pmid-43132196",
-      "publishedAt": "2026-12-03",
-      "source": "Ageing research reviews",
-      "title": "TDP-43 proteinopathy in aging: Dysregulated modification networks as potential contributors to clinical heterogeneity and therapeutic opportunities.",
-      "summary": "TAR DNA-binding protein 43 (TDP-43) proteinopathies constitute a pathological hallmark of age-related neurodegenerative disorders, including amyotrophic lateral sclerosis (ALS), frontotemporal dementia (FTD), and Alzheimer's disease (AD). Although post-translational modifications (PTMs) of TDP-43-particularly phosphorylation, ubiquitination, and acetylation-have long been recognized as pathological markers, accumulating evidence now demonstrates that these modifications form an integrated regulatory network. This review synthesizes recent advances in understanding this PTM crosstalk circuitry and proposes a \"network dysregulation\" framework that unifies diverse etiological insults-from genetic mutations to aging-related proteostatic decline-into a convergent pathological cascade. Crucially, we propose that differential perturbation patterns of this circuitry across brain regions and genetic backgrounds may constitute one contributing factor toward the striking clinical heterogeneity observed in TDP-43 proteinopathies. This framework has direct therapeutic implications: rather than pursuing individual PTM-centric interventions, disease-modifying strategies must pivot toward network-level combinatorial modulation that simultaneously rebalances kinase/phosphatase, acetyltransferase/deacetylase, and E3/DUB axes to overcome compensatory rewiring. Moreover, modification-specific signatures-quantified through fluid biomarkers and cryptic splicing readouts-hold promise not only for patient stratification and treatment monitoring, but also for adaptive dose titration, which remains a long-term conceptual translational goal, and substantial technical barriers must be overcome before clinical implementation for precision-medicine-guided PTM homeostasis restoration across heterogeneous TDP-43 proteinopathy spectra.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132196/",
-      "doi": "10.1016/j.arr.2026.103464",
-      "pmid": "43132196",
-      "trialId": "",
-      "origin": "PubMed",
-      "category": "治疗",
-      "priority": "high",
-      "evidenceLevel": "综述/荟萃分析",
-      "relevanceScore": 9,
-      "relevanceFlag": "high",
-      "titleZh": "衰老中的TDP-43蛋白病：失调的修饰网络作为临床异质性和治疗机会的潜在贡献因素",
-      "summaryZh": "这篇综述提出，TDP-43的多种翻译后修饰（磷酸化、泛素化、乙酰化等）并非孤立事件，而是形成相互作用的调控网络。该网络在不同脑区和遗传背景下的失调模式差异，可能解释ALS等TDP-43蛋白病临床表现的异质性。作者主张治疗策略应从针对单一修饰转向网络层面的组合调节，并认为修饰特异性特征有潜力用于患者分层和治疗监测，但距离临床转化仍有技术障碍。",
-      "insight": "该文将TDP-43的多种PTM整合为“网络失调”框架，为理解ALS临床异质性提供了新视角，并指出组合调节激酶/磷酸酶、乙酰转移酶/去乙酰化酶和E3/DUB轴的治疗方向。对ALS研究者而言，这提示未来生物标志物开发和治疗设计需考虑PTM网络的整体状态，而非单一修饰。",
-      "aiRead": {
-        "studyType": "叙述性综述",
-        "keyFinding": "TDP-43的磷酸化、泛素化、乙酰化等PTM形成整合调控网络，其差异扰动模式可能贡献于TDP-43蛋白病的临床异质性；治疗应转向网络层面组合调节。",
-        "limitation": "为综述性论述，所提出的框架和转化前景尚未在临床或实验中得到系统验证，技术障碍明确存在。",
-        "watchNext": "关注后续研究是否验证PTM网络失调与ALS临床表型的关联，以及液体生物标志物和隐性剪接读数能否用于患者分层和治疗监测。"
-      },
-      "tags": [
-        "ALS",
-        "TDP-43",
-        "RNA代谢",
-        "蛋白稳态",
-        "生物标志物",
-        "治疗"
-      ],
-      "needsReview": true,
-      "translationStatus": "ai-translated-draft",
-      "abstractZh": "TAR DNA结合蛋白43（TDP-43）蛋白病是年龄相关神经退行性疾病的病理标志，包括肌萎缩侧索硬化（ALS）、额颞叶痴呆（FTD）和阿尔茨海默病（AD）。尽管TDP-43的翻译后修饰（PTMs）——特别是磷酸化、泛素化和乙酰化——长期以来被认为是病理标志物，但越来越多的证据表明这些修饰形成了一个整合的调控网络。本综述综合了理解这种PTM串扰回路的最新进展，并提出了一个“网络失调”框架，将多种病因学损伤——从基因突变到衰老相关的蛋白质稳态下降——统一为一个汇聚的病理级联。关键的是，我们提出，该回路在不同脑区和遗传背景下的差异扰动模式可能是TDP-43蛋白病中观察到的显著临床异质性的一个贡献因素。该框架具有直接的治疗意义：疾病修饰策略必须转向网络层面的组合调节，同时重新平衡激酶/磷酸酶、乙酰转移酶/去乙酰化酶和E3/DUB轴以克服补偿性重连，而不是追求以单个PTM为中心的干预措施。此外，通过液体生物标志物和隐性剪接读数量化的修饰特异性特征不仅有望用于患者分层和治疗监测，还有望用于适应性剂量滴定，这仍是一个长期的概念性转化目标，在临床实施之前必须克服大量技术障碍，以实现精准医学指导下的PTM稳态恢复，适用于异质性TDP-43蛋白病谱系。",
-      "frontierRationale": "该综述于2026年提出TDP-43 PTM网络失调框架，直接关联ALS病理机制与临床异质性，并指向网络层面组合治疗和生物标志物转化方向。",
-      "aiReviewedAt": "2026-12-06T03:12:35.681Z"
-    },
-    {
-      "id": "pmid-43130650",
-      "publishedAt": "2026-12-03",
-      "source": "Journal of neurology",
-      "title": "Impaired perivascular space diffusivity in GRN-mutated frontotemporal dementia: a distinct pathophysiological signature.",
-      "summary": "Diffusion tensor imaging analysis along the perivascular space (DTI-ALPS) is a non-invasive magnetic resonance imaging (MRI) proxy of perivascular fluid dynamics. We assessed DTI-ALPS in GRN-mutated frontotemporal dementia (FTD) compared with sporadic FTD (sFTD) and healthy controls, its clinical correlates, and its relationship with white matter (WM) damage, a hallmark of GRN-related disease. Eighteen GRN-mutated FTD patients, 43 sFTD patients, and 32 controls, comparable for age and sex, underwent 3 T brain MRI. DTI-ALPS was compared across groups using analysis of covariance adjusted for age, sex, WM hyperintensity volume, and local fractional anisotropy (FA). Associations with disease duration, cognition, and sleep disturbances were explored using partial correlations and group comparisons. Tract-based spatial statistics assessed voxel-wise FA and its relationship with DTI-ALPS. GRN mutation carriers showed lower DTI-ALPS than controls (p < 0.001) and sFTD patients (p = 0.032); sFTD patients also showed lower values than controls (p = 0.041). Lower DTI-ALPS was associated with longer disease duration in both GRN-mutated (ρ =- 0.59, p = 0.027) and sporadic (ρ =- 0.40, p = 0.012) patients, but not with global cognition or disease severity. Among GRN carriers, those with sleep disturbances had lower DTI-ALPS (p = 0.019). In GRN-mutated patients, DTI-ALPS correlated positively with FA across widespread WM tracts, including corona radiata and corpus callosum; no association emerged in sFTD. DTI-ALPS was lowest in GRN-FTD and associated with WM damage. Together with exploratory associations with sleep disturbances and disease duration, these findings suggest possible gliovascular involvement in progranulin-related disease, warranting confirmation in larger longitudinal and multimodal studies.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43130650/",
-      "doi": "10.1007/s00415-026-14294-y",
-      "pmid": "43130650",
-      "trialId": "",
-      "origin": "PubMed",
-      "category": "临床试验",
-      "priority": "medium",
-      "evidenceLevel": "观察性临床研究",
-      "relevanceScore": 2,
-      "relevanceFlag": "low",
-      "titleZh": "GRN突变型额颞叶痴呆中血管周围间隙弥散性受损：一种独特的病理生理特征",
-      "summaryZh": "这项观察性临床研究比较了GRN突变型额颞叶痴呆、散发性额颞叶痴呆和健康对照者的DTI-ALPS指标（反映血管周围液体动力学的MRI替代指标）。结果显示GRN突变型患者DTI-ALPS最低，且与白质纤维束FA正相关；DTI-ALPS降低还与更长病程相关，在GRN携带者中伴睡眠障碍者更低。作者提出GRN相关疾病可能存在胶质血管机制参与，但需更大规模纵向研究验证。",
-      "insight": "该研究将血管周围间隙清除功能与GRN突变型FTD的白质损伤和睡眠障碍联系起来，为ALS-FTD谱系中胶质血管单元和类淋巴系统参与提供了临床影像学线索，值得关注其后续纵向验证及与ALS中GRN相关病例的对照研究。",
-      "aiRead": {
-        "studyType": "单中心横断面观察性临床研究，比较GRN突变型FTD、散发性FTD和健康对照的DTI-ALPS",
-        "keyFinding": "GRN突变型FTD患者DTI-ALPS最低，且与广泛白质纤维束FA正相关；DTI-ALPS降低与更长病程相关，GRN携带者中伴睡眠障碍者更低",
-        "limitation": "样本量小、横断面设计、DTI-ALPS为间接替代指标，探索性关联需更大规模纵向和多模态研究证实",
-        "watchNext": "关注更大样本纵向研究及多模态影像验证，以及GRN相关ALS-FTD谱系中类淋巴/胶质血管功能的进一步探索"
-      },
-      "tags": [
-        "ALS",
-        "FUS",
-        "临床试验"
-      ],
-      "needsReview": true,
-      "translationStatus": "ai-translated-draft",
-      "abstractZh": "沿血管周围间隙的弥散张量成像分析（DTI-ALPS）是血管周围液体动力学的无创磁共振成像（MRI）替代指标。我们评估了GRN突变型额颞叶痴呆（FTD）患者与散发性FTD（sFTD）患者及健康对照相比的DTI-ALPS表现、其临床相关性，以及其与白质（WM）损伤（GRN相关疾病的标志性特征）的关系。18例GRN突变型FTD患者、43例sFTD患者和32名年龄与性别可比的对照者接受了3T脑MRI检查。采用协方差分析比较各组DTI-ALPS，并校正年龄、性别、白质高信号体积和局部各向异性分数（FA）。通过偏相关分析和组间比较探索其与病程、认知及睡眠障碍的关联。基于纤维束的空间统计评估体素水平FA及其与DTI-ALPS的关系。GRN突变携带者的DTI-ALPS低于对照者（p < 0.001）和sFTD患者（p = 0.032）；sFTD患者的DTI-ALPS也低于对照者（p = 0.041）。较低的DTI-ALPS与GRN突变型（ρ =- 0.59，p = 0.027）和散发性（ρ =- 0.40，p = 0.012）患者较长的病程相关，但与整体认知或疾病严重程度无关。在GRN携带者中，伴有睡眠障碍者的DTI-ALPS较低（p = 0.019）。在GRN突变型患者中，DTI-ALPS与广泛白质纤维束（包括放射冠和胼胝体）的FA呈正相关；sFTD中未发现此种关联。GRN-FTD中DTI-ALPS最低，且与白质损伤相关。结合与睡眠障碍和病程的探索性关联，这些发现提示颗粒蛋白前体相关疾病可能存在胶质血管参与，值得在更大规模纵向和多模态研究中加以证实。",
-      "frontierRationale": "新近发表的临床影像研究首次在GRN突变型FTD中揭示DTI-ALPS降低并与白质损伤相关，提示胶质血管机制，对ALS-FTD谱系的病理生理研究具有转化价值。",
-      "aiReviewedAt": "2026-12-06T03:12:39.711Z"
+      "translationStatus": "machine-assisted-draft"
     },
     {
       "id": "epmc-PMC-PMC13823679",
@@ -784,102 +816,6 @@
         "NfL",
         "神经炎症",
         "生物标志物"
-      ],
-      "needsReview": true,
-      "translationStatus": "machine-assisted-draft"
-    },
-    {
-      "id": "epmc-PMC-PMC13823454",
-      "publishedAt": "2026-12-03",
-      "source": "Front Aging Neurosci",
-      "title": "Editorial: Women in aging neuroscience: neurodegenerative disorders",
-      "summary": "Europe PMC record found, but no abstract was available in the fetched metadata.",
-      "url": "https://europepmc.org/article/PMC/PMC13823454",
-      "doi": "",
-      "pmid": "",
-      "trialId": "",
-      "origin": "Europe PMC",
-      "category": "机制",
-      "priority": "low",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "titleZh": "待复核翻译：Editorial: Women in aging neuroscience: neurodegenerative disorders",
-      "summaryZh": "自动抓取条目，分类为“机制”。英文摘要首句：Europe PMC record found, but no abstract was available in the fetched metadata. 未识别到核心术语，需要人工补充中文摘要。",
-      "insight": "Europe PMC 新近记录，建议复核摘要、研究设计和原文结论后进入精选列表。",
-      "aiRead": {
-        "studyType": "机制研究",
-        "keyFinding": "Europe PMC record found, but no abstract was available in the fetched metadata.",
-        "limitation": "机器初筛结果，研究设计、样本量、终点和结论强度仍需人工复核。",
-        "watchNext": "关注是否从机制假说推进到动物模型、患者样本或治疗干预证据。"
-      },
-      "tags": [
-        "ALS",
-        "机制"
-      ],
-      "needsReview": true,
-      "translationStatus": "machine-assisted-draft"
-    },
-    {
-      "id": "epmc-PMC-PMC13825181",
-      "publishedAt": "2026-12-03",
-      "source": "Front Hum Neurosci",
-      "title": "Psychological experiences and information needs of patients awaiting eligibility assessment for an implantable brain–computer interface in a clinical trial: a qualitative study",
-      "summary": "Europe PMC record found, but no abstract was available in the fetched metadata.",
-      "url": "https://europepmc.org/article/PMC/PMC13825181",
-      "doi": "",
-      "pmid": "",
-      "trialId": "",
-      "origin": "Europe PMC",
-      "category": "临床试验",
-      "priority": "medium",
-      "evidenceLevel": "临床试验研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "titleZh": "Psychological experiences and information needs of patients awaiting eligibility assessment for an implantable brain–computer interface in a 临床试验: a qualitative study",
-      "summaryZh": "自动抓取条目，分类为“临床试验”。英文摘要首句：Europe PMC record found, but no abstract was available in the fetched metadata. 未识别到核心术语，需要人工补充中文摘要。",
-      "insight": "该条目来自临床试验注册库，重点关注入组状态、分期、干预方式、终点和最近更新时间，不能等同于疗效已经证实。",
-      "aiRead": {
-        "studyType": "临床试验研究",
-        "keyFinding": "Europe PMC record found, but no abstract was available in the fetched metadata.",
-        "limitation": "机器初筛结果，研究设计、样本量、终点和结论强度仍需人工复核。",
-        "watchNext": "关注入组状态、主要终点、结果发布日期和是否有同类药物对照。"
-      },
-      "tags": [
-        "ALS",
-        "临床试验"
-      ],
-      "needsReview": true,
-      "translationStatus": "machine-assisted-draft"
-    },
-    {
-      "id": "epmc-MED-43135522",
-      "publishedAt": "2026-12-03",
-      "source": "Laryngoscope Investig Otolaryngol",
-      "title": "Physician and Hospital Outpatient Medicare Reimbursement for Non-Mandibular Facial Fracture Repair.",
-      "summary": "Europe PMC record found, but no abstract was available in the fetched metadata.",
-      "url": "https://doi.org/10.1002/lio2.70640",
-      "doi": "10.1002/lio2.70640",
-      "pmid": "43135522",
-      "trialId": "",
-      "origin": "Europe PMC",
-      "category": "机制",
-      "priority": "low",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "titleZh": "待复核翻译：Physician and Hospital Outpatient Medicare Reimbursement for Non-Mandibular Facial Fracture Repair.",
-      "summaryZh": "自动抓取条目，分类为“机制”。英文摘要首句：Europe PMC record found, but no abstract was available in the fetched metadata. 未识别到核心术语，需要人工补充中文摘要。",
-      "insight": "Europe PMC 新近记录，建议复核摘要、研究设计和原文结论后进入精选列表。",
-      "aiRead": {
-        "studyType": "机制研究",
-        "keyFinding": "Europe PMC record found, but no abstract was available in the fetched metadata.",
-        "limitation": "机器初筛结果，研究设计、样本量、终点和结论强度仍需人工复核。",
-        "watchNext": "关注是否从机制假说推进到动物模型、患者样本或治疗干预证据。"
-      },
-      "tags": [
-        "ALS",
-        "机制"
       ],
       "needsReview": true,
       "translationStatus": "machine-assisted-draft"
