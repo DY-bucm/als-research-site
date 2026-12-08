@@ -1,101 +1,310 @@
 {
-  "updatedAt": "2026-12-07T03:25:41.199Z",
-  "previousSnapshot": "data/archive/2026-12-06.json",
+  "updatedAt": "2026-12-08T07:40:59.411Z",
+  "previousSnapshot": "data/archive/2026-12-07.json",
   "current": "data/items.json",
   "summary": {
-    "added": 4,
-    "removed": 6,
-    "changed": 12
+    "added": 16,
+    "removed": 16,
+    "changed": 17
   },
   "added": [
     {
-      "id": "pmid-43143615",
-      "titleZh": "肌萎缩侧索硬化功能评定量表修订版（ALSFRS-R）的最小重要变化（MIC）：其是否随时间及临床表型呈现不变性？",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143615/"
-    },
-    {
-      "id": "pmid-43143564",
-      "titleZh": "ASO介导的FUS敲低减轻成年斑马鱼ALS敲入模型的退行性运动表型",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143564/"
-    },
-    {
-      "id": "pmid-43143226",
-      "titleZh": "ZNF598调控的FAT10化修饰驱动多聚(GR)诱导的ALS/FTD发病机制中应激颗粒样collidosome的形成",
+      "id": "pmid-43106015",
+      "titleZh": "待复核翻译：Aptamers in neurodegenerative disease: Systematic review and computational analysis of aptamer-protein interactions.",
       "category": "治疗",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143226/"
+      "priority": "medium",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106015/"
     },
     {
-      "id": "epmc-PPR-PPR1386116",
-      "titleZh": "人诱导多能干细胞来源运动神经元与胚胎及胎儿神经发生的纵向比较揭示转录组保真度不均衡",
-      "category": "机制",
-      "priority": "medium",
-      "url": "https://doi.org/10.64898/2026.12.04.771248"
+      "id": "trial-NCT07959003",
+      "titleZh": "肌萎缩侧索硬化症 (ALS), a Complex Interaction of Genes, Metabolism, and Environment: Precision Medicine Applied to ALS",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT07959003"
+    },
+    {
+      "id": "trial-NCT07002034",
+      "titleZh": "待复核翻译：RE104 Safety and Efficacy Study in Adjustment Disorder in Cancer and Other Medical Illnesses",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT07002034"
+    },
+    {
+      "id": "trial-NCT07454733",
+      "titleZh": "待复核翻译：Do Video Recordings of Multidisciplinary Clinics Improve Quality of Life for People With ALS and Their Caregivers?",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT07454733"
+    },
+    {
+      "id": "trial-NCT06351592",
+      "titleZh": "First in Human (FIH) Study of ALN-SOD in Adult Participants With 肌萎缩侧索硬化症 Associated With Mutation in the SOD1 Gene (SOD1-ALS)",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT06351592"
+    },
+    {
+      "id": "trial-NCT04176224",
+      "titleZh": "Clinical Pharmacology Study of Oral Edaravone in Patients With 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT04176224"
+    },
+    {
+      "id": "trial-NCT06819124",
+      "titleZh": "待复核翻译：Examining Interactions Between PALS and Caregivers",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT06819124"
+    },
+    {
+      "id": "trial-NCT06513546",
+      "titleZh": "待复核翻译：A Study to Evaluate the Safety, Efficacy, and Pharmacodynamics of PLL001 in ALS Patients",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT06513546"
+    },
+    {
+      "id": "trial-NCT06199284",
+      "titleZh": "Atalante Exoskeleton in the Rehabilitation of Patients With 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT06199284"
+    },
+    {
+      "id": "trial-NCT05176093",
+      "titleZh": "A 6-Month Extension Study to Assess the Long-Term Safety of Engensis in 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT05176093"
+    },
+    {
+      "id": "trial-NCT05581771",
+      "titleZh": "待复核翻译：Factors Associated With Success of NIPPV in ALS Patients",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT05581771"
+    },
+    {
+      "id": "trial-NCT02496767",
+      "titleZh": "待复核翻译：Ventilatory Investigation of Tirasemtiv and Assessment of Longitudinal Indices After Treatment for a Year",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT02496767"
+    },
+    {
+      "id": "trial-NCT03806647",
+      "titleZh": "待复核翻译：Development and Needs Assessment and Efficiency of Smart Communication System for Patients With ALS (Part 1)",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03806647"
+    },
+    {
+      "id": "trial-NCT03067857",
+      "titleZh": "Autologous Bone Marrow-Derived 干细胞 Therapy for 运动神经元病",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03067857"
+    },
+    {
+      "id": "trial-NCT01119001",
+      "titleZh": "A P300 Brain Computer Interface Keyboard to Control Assistive Technology For Use by People With 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01119001"
+    },
+    {
+      "id": "trial-NCT00204464",
+      "titleZh": "待复核翻译：Study of the Effects Strengthening Exercises in Individuals With ALS",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT00204464"
     }
   ],
   "removed": [
     {
-      "id": "pmid-43132231",
-      "titleZh": "VCP调控的蛋白质稳态：神经退行性疾病中的机制与治疗前景",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132231/"
-    },
-    {
-      "id": "pmid-43132196",
-      "titleZh": "衰老中的TDP-43蛋白病：失调的修饰网络作为临床异质性和治疗机会的潜在贡献因素",
+      "id": "pmid-43132976",
+      "titleZh": "待复核翻译：ALS- and FTD-associated C9orf72 G 4 C 2 repeats interact with expansion segment ES9S to promote ribosome aggregation.",
       "category": "治疗",
       "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132196/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132976/"
     },
     {
-      "id": "pmid-43130650",
-      "titleZh": "GRN突变型额颞叶痴呆中血管周围间隙弥散性受损：一种独特的病理生理特征",
+      "id": "trial-NCT03508453",
+      "titleZh": "IC14 for Treatment of 肌萎缩侧索硬化症",
       "category": "临床试验",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43130650/"
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03508453"
     },
     {
-      "id": "epmc-PMC-PMC13823454",
-      "titleZh": "待复核翻译：Editorial: Women in aging neuroscience: neurodegenerative disorders",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13823454"
-    },
-    {
-      "id": "epmc-PMC-PMC13825181",
-      "titleZh": "Psychological experiences and information needs of patients awaiting eligibility assessment for an implantable brain–computer interface in a 临床试验: a qualitative study",
+      "id": "trial-NCT05276349",
+      "titleZh": "待复核翻译：Home-based Remote Digital Monitoring to Assess ALS Progression (Track ALS)",
       "category": "临床试验",
-      "priority": "medium",
-      "url": "https://europepmc.org/article/PMC/PMC13825181"
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT05276349"
     },
     {
-      "id": "epmc-MED-43135522",
-      "titleZh": "待复核翻译：Physician and Hospital Outpatient Medicare Reimbursement for Non-Mandibular Facial Fracture Repair.",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/lio2.70640"
+      "id": "trial-NCT01459302",
+      "titleZh": "Genetic Study of Familial and Sporadic ALS/运动神经元病, Miyoshi Myopathy and Other Neuromuscular Disorders",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01459302"
+    },
+    {
+      "id": "trial-NCT03464903",
+      "titleZh": "待复核翻译：Study of ALS Reversals 2: Genetic Analyses",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03464903"
+    },
+    {
+      "id": "trial-NCT04953624",
+      "titleZh": "待复核翻译：Appetite and Related Factors in Patients With ALS",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT04953624"
+    },
+    {
+      "id": "trial-NCT04008329",
+      "titleZh": "A Registered Cohort Study on 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT04008329"
+    },
+    {
+      "id": "trial-NCT03296501",
+      "titleZh": "待复核翻译：Intraspinal Transplantation of Autologous ADRC in ALS Patients",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03296501"
+    },
+    {
+      "id": "trial-NCT02000713",
+      "titleZh": "Cervical Spinal Cord Metabolism and Microstructure in 肌萎缩侧索硬化症(ALS)",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT02000713"
+    },
+    {
+      "id": "trial-NCT02710162",
+      "titleZh": "Accurate Screening Tools for Dysphagia in 肌萎缩侧索硬化症 (ALS)",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT02710162"
+    },
+    {
+      "id": "trial-NCT02236897",
+      "titleZh": "待复核翻译：PET Imaging in ALS Patients",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT02236897"
+    },
+    {
+      "id": "trial-NCT02645461",
+      "titleZh": "待复核翻译：Acetylcholine Receptors From Human Muscles as Pharmacological Target for ALS",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT02645461"
+    },
+    {
+      "id": "trial-NCT01583088",
+      "titleZh": "Early Stage 肌萎缩侧索硬化症 Phrenic Stimulation",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01583088"
+    },
+    {
+      "id": "trial-NCT00076154",
+      "titleZh": "National Registry of Veterans With 肌萎缩侧索硬化症 and DNA Bank",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT00076154"
+    },
+    {
+      "id": "trial-NCT00403104",
+      "titleZh": "Placebo Controlled Study of ONO2506PO in the Presence of Riluzole in Patients With 肌萎缩侧索硬化症 (ALS)",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT00403104"
+    },
+    {
+      "id": "trial-NCT00635960",
+      "titleZh": "Growth Hormone in 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT00635960"
     }
   ],
   "changed": [
     {
       "id": "pmid-43138521",
-      "titleZh": "用于肌萎缩侧索硬化生物标志物支持诊断的两步血液神经丝蛋白算法",
+      "titleZh": "A 2-Step Blood Neurofilament Algorithm for 生物标志物-Supported Diagnosis of 肌萎缩侧索硬化症.",
       "changes": [
         {
           "field": "evidenceLevel",
-          "before": "观察性临床研究（单中心回顾性，II级证据）",
-          "after": "观察性临床研究（II级证据）"
+          "before": "观察性临床研究（II级证据）",
+          "after": "观察性临床研究"
         }
       ]
     },
     {
       "id": "pmid-43131498",
-      "titleZh": "基因靶向治疗时代扩大肌萎缩侧索硬化遗传诊断的可及性",
+      "titleZh": "Expanding Access to Genetic Diagnosis in 肌萎缩侧索硬化症 in the Age of Gene-Targeted Therapy.",
+      "changes": [
+        {
+          "field": "evidenceLevel",
+          "before": "全国性在线调查（横断面描述性研究）",
+          "after": "待人工判定"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43131458",
+      "titleZh": "Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症.",
+      "changes": [
+        {
+          "field": "evidenceLevel",
+          "before": "机制研究（影像学教学条目，无摘要）",
+          "after": "机制研究"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43038492",
+      "titleZh": "Expanding 肌萎缩侧索硬化症 Genetic Spectrum via Systematic Screening of Adult-Onset Neurologic Disease Genes.",
+      "changes": [
+        {
+          "field": "priority",
+          "before": "high",
+          "after": "medium"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43038487",
+      "titleZh": "待复核翻译：Robustness of Plasma P-Tau217 Diagnostic Thresholds for Alzheimer Disease Across Various Clinical Populations and Laboratory Environments.",
+      "changes": [
+        {
+          "field": "priority",
+          "before": "medium",
+          "after": "low"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43143615",
+      "titleZh": "The Minimal Important Change (MIC) of the 肌萎缩侧索硬化症 Functional Rating Scale-Revised (ALSFRS-R): does it display invariance over time and by clinical phenotype?",
+      "changes": [
+        {
+          "field": "priority",
+          "before": "high",
+          "after": "medium"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43143564",
+      "titleZh": "待复核翻译：ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS.",
       "changes": [
         {
           "field": "priority",
@@ -104,117 +313,137 @@
         },
         {
           "field": "evidenceLevel",
-          "before": "全国性登记处横断面在线调查（自报数据）",
-          "after": "全国性在线调查（横断面描述性研究）"
-        }
-      ]
-    },
-    {
-      "id": "pmid-43138533",
-      "titleZh": "激素替代治疗对肌萎缩侧索硬化风险和预后的影响",
-      "changes": [
-        {
-          "field": "evidenceLevel",
-          "before": "观察性临床研究（全国性人群匹配病例对照研究及队列分析）",
+          "before": "动物模型临床前研究",
           "after": "观察性临床研究"
         }
       ]
     },
     {
-      "id": "pmid-43131458",
-      "titleZh": "神经影像教学：肌萎缩侧索硬化症脑MRI上的酒杯征",
+      "id": "epmc-PPR-PPR1386116",
+      "titleZh": "待复核翻译：A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
       "changes": [
         {
+          "field": "priority",
+          "before": "medium",
+          "after": "low"
+        },
+        {
           "field": "evidenceLevel",
-          "before": "教学类影像病例报告（无摘要，仅题名）",
-          "after": "机制研究（影像学教学条目，无摘要）"
+          "before": "机制研究（原始来源未提供摘要，仅基于题名与登记信息）",
+          "after": "机制研究"
+        }
+      ]
+    },
+    {
+      "id": "pmid-43140270",
+      "titleZh": "Behavior on the 肌萎缩侧索硬化症-额颞叶痴呆 Spectrum.",
+      "changes": [
+        {
+          "field": "priority",
+          "before": "medium",
+          "after": "low"
         }
       ]
     },
     {
       "id": "pmid-43139656",
-      "titleZh": "以躯干前屈症为首发运动表现的肌萎缩侧索硬化-额颞叶痴呆重叠综合征",
+      "titleZh": "Camptocormia as the presenting motor manifestation of 肌萎缩侧索硬化症-额颞叶痴呆 overlap syndrome.",
       "changes": [
         {
           "field": "evidenceLevel",
-          "before": "病例报告（机制/临床表型描述）",
-          "after": "病例报告/机制研究（PubMed元数据无摘要）"
+          "before": "病例报告/机制研究（PubMed元数据无摘要）",
+          "after": "机制研究"
         }
       ]
     },
     {
       "id": "pmid-43138918",
-      "titleZh": "神经退行性疾病中的N6-甲基腺苷RNA修饰：从分子机制到治疗机会",
+      "titleZh": "待复核翻译：N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.",
       "changes": [
         {
+          "field": "priority",
+          "before": "medium",
+          "after": "high"
+        },
+        {
           "field": "evidenceLevel",
-          "before": "综述（非原始临床或实验研究）",
-          "after": "综述（叙述性综述，非原始临床或实验研究）"
+          "before": "综述（叙述性综述，非原始临床或实验研究）",
+          "after": "临床试验研究"
         }
       ]
     },
     {
       "id": "pmid-43136203",
-      "titleZh": "Brait-Fahn-Schwarz病：文献综述及潜在的新诊断标准",
+      "titleZh": "待复核翻译：Brait-Fahn-Schwarz disease: review of the literature and potential new diagnostic criteria.",
       "changes": [
         {
           "field": "evidenceLevel",
-          "before": "观察性临床研究（文献综述）",
-          "after": "叙述性综述（文献综述与病例汇总，含暂定诊断标准建议）"
+          "before": "叙述性综述（文献综述与病例汇总，含暂定诊断标准建议）",
+          "after": "观察性临床研究"
+        }
+      ]
+    },
+    {
+      "id": "epmc-MED-43138533",
+      "titleZh": "Effects of Hormone Replacement Therapy on the Risk and Prognosis of 肌萎缩侧索硬化症.",
+      "changes": [
+        {
+          "field": "evidenceLevel",
+          "before": "待人工判定（来源未提供摘要，无法判断研究设计与证据等级）",
+          "after": "待人工判定"
         }
       ]
     },
     {
       "id": "epmc-MED-43138521",
-      "titleZh": "用于生物标志物支持的肌萎缩侧索硬化诊断的两步法血液神经丝蛋白算法",
+      "titleZh": "A 2-Step Blood Neurofilament Algorithm for 生物标志物-Supported Diagnosis of 肌萎缩侧索硬化症.",
       "changes": [
         {
           "field": "evidenceLevel",
-          "before": "待人工判定（仅题名与登记信息，无摘要，无法评估研究设计与证据强度）",
-          "after": "待人工判定（原始元数据未提供摘要，无法判断研究设计与证据等级）"
+          "before": "待人工判定（原始元数据未提供摘要，无法判断研究设计与证据等级）",
+          "after": "待人工判定"
         }
       ]
     },
     {
       "id": "epmc-PPR-PPR1385807",
-      "titleZh": "肌萎缩侧索硬化中的骨关节炎样表型：患者临床观察及SOD1G93A小鼠病理特征分析",
+      "titleZh": "Osteoarthritis-like Phenotype in 肌萎缩侧索硬化症: Clinical Observation In Patients and Pathological Characterization in SOD1G93A Mice",
       "changes": [
         {
           "field": "evidenceLevel",
-          "before": "观察性临床研究（含动物模型病理描述，预印本，未经同行评议）",
-          "after": "观察性临床研究（预印本，未提供摘要）"
+          "before": "观察性临床研究（预印本，未提供摘要）",
+          "after": "观察性临床研究"
         }
       ]
     },
     {
       "id": "epmc-PPR-PPR1385327",
-      "titleZh": "基于蛋白质比值的散发性肌萎缩侧索硬化脑脊液生物标志物研究",
+      "titleZh": "Research Protein ratio-based cerebrospinal fluid 生物标志物s for sporadic 肌萎缩侧索硬化症",
       "changes": [
         {
+          "field": "priority",
+          "before": "medium",
+          "after": "low"
+        },
+        {
           "field": "evidenceLevel",
-          "before": "仅题名/登记字段，无摘要；证据等级待人工判定",
-          "after": "预印本，仅有题名与登记字段，无摘要；证据等级待人工判定"
+          "before": "预印本，仅有题名与登记字段，无摘要；证据等级待人工判定",
+          "after": "待人工判定"
         }
       ]
     },
     {
       "id": "epmc-MED-42619655",
-      "titleZh": "铜(I)光敏剂用于抗菌光动力疗法：从溶液研究到二氧化硅固定化复合材料",
+      "titleZh": "待复核翻译：Copper(I) photosensitisers for antimicrobial photodynamic therapy: from solution studies to silica-immobilised composite materials.",
       "changes": [
         {
-          "field": "evidenceLevel",
-          "before": "待人工判定（仅题录，无摘要，无法评估研究设计与证据强度）",
-          "after": "待人工判定（原始元数据无摘要，无法评估研究设计与证据强度）"
-        }
-      ]
-    },
-    {
-      "id": "pmid-43132976",
-      "titleZh": "待复核翻译：ALS- and FTD-associated C9orf72 G 4 C 2 repeats interact with expansion segment ES9S to promote ribosome aggregation.",
-      "changes": [
+          "field": "priority",
+          "before": "low",
+          "after": "medium"
+        },
         {
           "field": "evidenceLevel",
-          "before": "体外结构生物学研究（冷冻电镜/冷冻电子断层扫描），待人工判定",
+          "before": "待人工判定（原始元数据无摘要，无法评估研究设计与证据强度）",
           "after": "待人工判定"
         }
       ]
