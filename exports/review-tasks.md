@@ -8,79 +8,75 @@
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
-- [ ] Advancing prevention in 肌萎缩侧索硬化症 and 额颞叶痴呆. (pmid-43153290)
-  - https://pubmed.ncbi.nlm.nih.gov/43153290/
-- [ ] [高优先级] Icerguastat in bulbar-onset 肌萎缩侧索硬化症: an exploratory II 期 study of safety and 生物标志物s. (pmid-43152665)
-  - https://pubmed.ncbi.nlm.nih.gov/43152665/
-- [ ] 待复核翻译：TARDBP restricts PRRSV-2 replication by targeting the N protein for K63-linked ubiquitination and autophagic degradation. (pmid-43152635)
-  - https://pubmed.ncbi.nlm.nih.gov/43152635/
-- [ ] [高优先级] Primary cilia in 运动神经元病s: 肌萎缩侧索硬化症 and spinal muscular atrophy. (pmid-43150867)
-  - https://pubmed.ncbi.nlm.nih.gov/43150867/
-- [ ] 待复核翻译：Aptamers in neurodegenerative disease: Systematic review and computational analysis of aptamer-protein interactions. (pmid-43106015)
-  - https://pubmed.ncbi.nlm.nih.gov/43106015/
-- [ ] Expanding 肌萎缩侧索硬化症 Genetic Spectrum via Systematic Screening of Adult-Onset Neurologic Disease Genes. (pmid-43038492)
-  - https://pubmed.ncbi.nlm.nih.gov/43038492/
-- [ ] 待复核翻译：Robustness of Plasma P-Tau217 Diagnostic Thresholds for Alzheimer Disease Across Various Clinical Populations and Laboratory Environments. (pmid-43038487)
-  - https://pubmed.ncbi.nlm.nih.gov/43038487/
-- [ ] Reconciling cryptic relatedness to drive gene discovery in 肌萎缩侧索硬化症/额颞叶痴呆. (pmid-43021426)
-  - https://pubmed.ncbi.nlm.nih.gov/43021426/
-- [ ] 待复核翻译：Identity-by-descent to resolve reduced penetrance and advance gene discovery in neurodegenerative disease. (pmid-42789481)
-  - https://pubmed.ncbi.nlm.nih.gov/42789481/
-- [ ] The diagnostic 生物标志物 problem in 肌萎缩侧索硬化症. (pmid-42736600)
-  - https://pubmed.ncbi.nlm.nih.gov/42736600/
-- [ ] Conceptualizing cognition and behaviour across 肌萎缩侧索硬化症 and 额颞叶痴呆. (pmid-42720086)
-  - https://pubmed.ncbi.nlm.nih.gov/42720086/
+- [ ] Base editing rescues a hereditary 运动神经元病 in mouse and patient-derived iPSC organoid models. (pmid-42740795)
+  - https://pubmed.ncbi.nlm.nih.gov/42740795/
+- [ ] Neuroimmune mechanisms and therapeutic opportunities in 肌萎缩侧索硬化症 (epmc-PMC-PMC13845589)
+  - https://europepmc.org/article/PMC/PMC13845589
+- [ ] [疑似误收] 待复核翻译：Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease (epmc-PMC-PMC13846506)
+  - https://europepmc.org/article/PMC/PMC13846506
+- [ ] [疑似误收] 待复核翻译：Modeling Parkinson’s disease in astrocytes: a simulation model characterizing calcium wave propagation and degradation in atrophied astrocytes (epmc-PMC-PMC13845697)
+  - https://europepmc.org/article/PMC/PMC13845697
+- [ ] [疑似误收] 待复核翻译：Clinical positioning of risdiplam in spinal muscular atrophy: a narrative review (epmc-PMC-PMC13845727)
+  - https://europepmc.org/article/PMC/PMC13845727
+- [ ] [高优先级] APOE ε4-associated systemic immune endophenotype in 肌萎缩侧索硬化症: a longitudinal proteomic 生物标志物 study. (pmid-43159808)
+  - https://pubmed.ncbi.nlm.nih.gov/43159808/
+- [ ] [高优先级] Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of 肌萎缩侧索硬化症. (pmid-43159451)
+  - https://pubmed.ncbi.nlm.nih.gov/43159451/
+- [ ] [高优先级] Axon initial segment architecture and vulnerability in 肌萎缩侧索硬化症. (pmid-43158879)
+  - https://pubmed.ncbi.nlm.nih.gov/43158879/
+- [ ] Genotype-associated heterogeneity of brain glucose metabolism in 肌萎缩侧索硬化症: A multimodal 18 F-FDG PET study. (pmid-43158861)
+  - https://pubmed.ncbi.nlm.nih.gov/43158861/
+- [ ] [高优先级] 待复核翻译：Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions. (pmid-43158529)
+  - https://pubmed.ncbi.nlm.nih.gov/43158529/
+- [ ] Age-Dependent Penetrance of TARDBP P.G376D in a Multigenerational Family with 肌萎缩侧索硬化症. (pmid-43158303)
+  - https://pubmed.ncbi.nlm.nih.gov/43158303/
+- [ ] [疑似误收] 待复核翻译：Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions. (epmc-MED-43158529)
+  - https://doi.org/10.4103/mgr.medgasres-d-26-00212
+- [ ] [高优先级] 待复核翻译：Top-Down Ion Mobility-Mass Spectrometry Ties Structural Signatures to Oligomerization Pathways of ALS-Associated SOD1 Variants. (pmid-43155762)
+  - https://pubmed.ncbi.nlm.nih.gov/43155762/
+- [ ] [高优先级] Delineating sex-dependent and anatomic decline of motor functions in the SOD1G93A mouse model of 肌萎缩侧索硬化症. (pmid-43155290)
+  - https://pubmed.ncbi.nlm.nih.gov/43155290/
+- [ ] [高优先级] Repeat-containing intron expression links R-loops to disease progression in 肌萎缩侧索硬化症. (pmid-43155131)
+  - https://pubmed.ncbi.nlm.nih.gov/43155131/
+- [ ] [高优先级] 待复核翻译：When axonal stress fails to resolve: a distal-to-proximal model of ALS. (pmid-43154922)
+  - https://pubmed.ncbi.nlm.nih.gov/43154922/
+- [ ] [高优先级] Investigation in the effects of the phytocannabinoid Δ&lt;sup&gt;9&lt;/sup&gt;-THC in the form of a botanical drug extract against inflammatory events and protein aggregation in SOD1&lt;sup&gt;G93A&lt;/sup&gt; transgenic mice, an experimental model of 肌萎缩侧索硬化症. (epmc-MED-43154077)
+  - https://doi.org/10.1016/j.biopha.2026.120087
+- [ ] [疑似误收] 待复核翻译：Telehealth Components and Effects for Symptom Management in Home-Based Palliative Care: Mixed Methods Systematic Review. (epmc-MED-43153195)
+  - https://doi.org/10.2196/91000
 - [ ] [疑似误收] 待复核翻译：Cadmium exposure induces Alzheimer′s disease-associated pathology in human cerebral organoid-derived cultures (epmc-PPR-PPR1388025)
   - https://doi.org/10.64898/2026.12.04.771431
 - [ ] [疑似误收] 待复核翻译：A High-Affinity Peptide Nucleic Acid Aptamer Enables Cross-Platform Detection of TDP-43 from Cells to Biofluids (epmc-PPR-PPR1387961)
   - https://doi.org/10.64898/2026.12.07.26355857
 - [ ] Repetitive Nerve Stimulation Decrement in Patients with 肌萎缩侧索硬化症 (epmc-PPR-PPR1387333)
   - https://doi.org/10.21203/rs.3.rs-11683047/v1
-- [ ] [疑似误收] 待复核翻译：Electrophysiological Testing in Myasthenia Gravis: Diagnostic Performance, Muscle Selection and the Limits of the Evidence (epmc-PPR-PPR1386958)
-  - https://doi.org/10.20944/preprints202612.0832.v1
-- [ ] [疑似误收] 待复核翻译：A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity (epmc-PPR-PPR1386116)
-  - https://doi.org/10.64898/2026.12.04.771248
-- [ ] The Minimal Important Change (MIC) of the 肌萎缩侧索硬化症 Functional Rating Scale-Revised (ALSFRS-R): does it display invariance over time and by clinical phenotype? (epmc-MED-43143615)
-  - https://doi.org/10.1080/21678421.2026.2752342
-- [ ] 待复核翻译：ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS. (epmc-MED-43143564)
-  - https://doi.org/10.1186/s40035-026-00602-z
-- [ ] [疑似误收] 待复核翻译：ZNF598-regulated FAT10ylation drives stress granules-like collidosome formation in poly(GR) induced ALS/FTD pathogenesis. (epmc-MED-43143226)
-  - https://doi.org/10.1016/j.nbd.2026.107706
-- [ ] Behavior on the 肌萎缩侧索硬化症-额颞叶痴呆 Spectrum. (epmc-MED-43140270)
-  - https://doi.org/10.1002/mus.70474
-- [ ] 待复核翻译：Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD. (epmc-MED-43139831)
-  - https://doi.org/10.1038/s41593-026-02516-5
-- [ ] Camptocormia as the presenting motor manifestation of 肌萎缩侧索硬化症-额颞叶痴呆 overlap syndrome. (epmc-MED-43139656)
-  - https://doi.org/10.1136/pn-2026-005501
-- [ ] [疑似误收] 待复核翻译：N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities. (epmc-MED-43138918)
-  - https://doi.org/10.1016/j.yexmp.2026.105112
-- [ ] [高优先级] Control of Assistive Devices Via 脑机接口 Technology (trial-NCT06710626)
-  - https://clinicaltrials.gov/study/NCT06710626
-- [ ] [高优先级] 待复核翻译：ALS/MND Natural History Study Data Repository (trial-NCT05966038)
-  - https://clinicaltrials.gov/study/NCT05966038
-- [ ] [高优先级] 待复核翻译：ALS Diagnosis From a Saliva Sample: a Non-coding RNA Analysis Approach (trial-NCT05928416)
-  - https://clinicaltrials.gov/study/NCT05928416
-- [ ] [高优先级] 待复核翻译：An IIT Clinical Study to Evaluate the Safety and Efficacy of a Single Intrathecal Injection of RJK002 in Patients With ALS (trial-NCT06454682)
-  - https://clinicaltrials.gov/study/NCT06454682
-- [ ] [高优先级] 待复核翻译：Polish Version Fatigue Severity Scale (trial-NCT06668649)
-  - https://clinicaltrials.gov/study/NCT06668649
-- [ ] [高优先级] Food Supplement for the Treatment of Patients With 肌萎缩侧索硬化症 (trial-NCT02588807)
-  - https://clinicaltrials.gov/study/NCT02588807
-- [ ] [高优先级] Ibudilast (MN-166) in Subjects With 肌萎缩侧索硬化症 (ALS) (trial-NCT02238626)
-  - https://clinicaltrials.gov/study/NCT02238626
-- [ ] [高优先级] 待复核翻译：A Study for Patients Who Completed VITALITY-ALS (CY 4031) (trial-NCT02936635)
-  - https://clinicaltrials.gov/study/NCT02936635
-- [ ] [高优先级] 待复核翻译：The Reliability and Validity of Turkish Version of ''The Dyspnea-ALS-Scale (DALS-15)" (trial-NCT04305639)
-  - https://clinicaltrials.gov/study/NCT04305639
-- [ ] [高优先级] Exposure to Neurotoxins as Risk Factors for 肌萎缩侧索硬化症 (trial-NCT00339976)
-  - https://clinicaltrials.gov/study/NCT00339976
-- [ ] [高优先级] SOD1 Inhibition by Pyrimethamine in Familial 肌萎缩侧索硬化症 (ALS) (trial-NCT01083667)
-  - https://clinicaltrials.gov/study/NCT01083667
-- [ ] [高优先级] Intravenous Injection of Adipose Derived Mesenchymal 干细胞 for ALS (trial-NCT02492516)
-  - https://clinicaltrials.gov/study/NCT02492516
-- [ ] [高优先级] Study of Dopamine and Serotonin Transporters in Patients With 肌萎缩侧索硬化症 and Controls (trial-NCT01160263)
-  - https://clinicaltrials.gov/study/NCT01160263
-- [ ] [高优先级] 待复核翻译：Influence of G-CSF and EPO on Associative Learning and Motor Skills (trial-NCT00298597)
-  - https://clinicaltrials.gov/study/NCT00298597
-- [ ] [高优先级] 待复核翻译：Noninvasive Ventilation in ALS Patients With Mild Respiratory Involvement (trial-NCT00386464)
-  - https://clinicaltrials.gov/study/NCT00386464
+- [ ] [高优先级] 待复核翻译：Safety and Therapeutic Potential of the FDA-approved Drug Metformin for C9orf72 ALS/FTD (trial-NCT04220021)
+  - https://clinicaltrials.gov/study/NCT04220021
+- [ ] [高优先级] Blood-Brain Barrier Opening Using MR-Guided Focused Ultrasound in Patients With 肌萎缩侧索硬化症 (trial-NCT03321487)
+  - https://clinicaltrials.gov/study/NCT03321487
+- [ ] [高优先级] MND Together: I 期 (trial-NCT07393932)
+  - https://clinicaltrials.gov/study/NCT07393932
+- [ ] [高优先级] Contribution of Diaphragmatic Ultrasound for Monitoring Diaphragmatic Function in Patients With 肌萎缩侧索硬化症 (trial-NCT05352958)
+  - https://clinicaltrials.gov/study/NCT05352958
+- [ ] [高优先级] Individualized Functional Imaging-Guided Repetitive Transcranial Magnetic Stimulation (rTMS) for Treating Postural Gait Disorders in Patients with 肌萎缩侧索硬化症 (ALS): a 随机, Crossover, Controlled, Double-Blind Clinical Study (trial-NCT06819358)
+  - https://clinicaltrials.gov/study/NCT06819358
+- [ ] [高优先级] 待复核翻译：Study of [11C]CPPC to Assess the Safety and Tolerability in Patients With ALS (trial-NCT04749433)
+  - https://clinicaltrials.gov/study/NCT04749433
+- [ ] [高优先级] Therapeutic Nanocatalysis to Slow Disease Progression of 肌萎缩侧索硬化症 (ALS) (trial-NCT04098406)
+  - https://clinicaltrials.gov/study/NCT04098406
+- [ ] [高优先级] A Biospecimen and Clinical Data Study on Patients for Drug & 生物标志物 Discovery (trial-NCT01592552)
+  - https://clinicaltrials.gov/study/NCT01592552
+- [ ] [高优先级] 待复核翻译：Effects of Oral Levosimendan (ODM-109) on Respiratory Function in Patients With ALS (trial-NCT03505021)
+  - https://clinicaltrials.gov/study/NCT03505021
+- [ ] [高优先级] The E-health Application To Modify ORal Energy Intake and Measure Outcomes REmotely in ALS 临床试验 (EAT MORE2) (trial-NCT04051333)
+  - https://clinicaltrials.gov/study/NCT04051333
+- [ ] [高优先级] 待复核翻译：Dexpramipexole Japanese PK Study (trial-NCT01424163)
+  - https://clinicaltrials.gov/study/NCT01424163
+- [ ] [高优先级] 临床试验 on the Use of Cell Therapy in the Treatment of Patients With 肌萎缩侧索硬化症 (trial-NCT04849065)
+  - https://clinicaltrials.gov/study/NCT04849065
+- [ ] [高优先级] Early Treatment of 肌萎缩侧索硬化症 (ALS) With Nutrition and Non-Invasive Positive Pressure Ventilation (trial-NCT00116558)
+  - https://clinicaltrials.gov/study/NCT00116558
+- [ ] [高优先级] 肌萎缩侧索硬化症 and the Innate Immune System (trial-NCT02869048)
+  - https://clinicaltrials.gov/study/NCT02869048
+- [ ] [高优先级] Assessment of the Cyberlink Control System for Use by the 肌萎缩侧索硬化症 (ALS) Patient (trial-NCT00718016)
+  - https://clinicaltrials.gov/study/NCT00718016

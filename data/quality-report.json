@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T06:42:04.494Z",
+  "updatedAt": "2026-12-10T10:21:37.233Z",
   "summary": {
-    "totalItems": 42,
-    "issueCount": 39
+    "totalItems": 40,
+    "issueCount": 47
   },
   "sources": [
     {
@@ -22,6 +22,61 @@
     }
   ],
   "lowRelevance": [
+    {
+      "id": "epmc-PMC-PMC13846506",
+      "title": "Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease",
+      "titleZh": "待复核翻译：Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease",
+      "category": "治疗",
+      "evidenceLevel": "待人工判定",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13846506"
+    },
+    {
+      "id": "epmc-PMC-PMC13845697",
+      "title": "Modeling Parkinson’s disease in astrocytes: a simulation model characterizing calcium wave propagation and degradation in atrophied astrocytes",
+      "titleZh": "待复核翻译：Modeling Parkinson’s disease in astrocytes: a simulation model characterizing calcium wave propagation and degradation in atrophied astrocytes",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13845697"
+    },
+    {
+      "id": "epmc-PMC-PMC13845727",
+      "title": "Clinical positioning of risdiplam in spinal muscular atrophy: a narrative review",
+      "titleZh": "待复核翻译：Clinical positioning of risdiplam in spinal muscular atrophy: a narrative review",
+      "category": "机制",
+      "evidenceLevel": "综述/荟萃分析",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13845727"
+    },
+    {
+      "id": "epmc-MED-43158529",
+      "title": "Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions.",
+      "titleZh": "待复核翻译：Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions.",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.4103/mgr.medgasres-d-26-00212"
+    },
+    {
+      "id": "epmc-MED-43153195",
+      "title": "Telehealth Components and Effects for Symptom Management in Home-Based Palliative Care: Mixed Methods Systematic Review.",
+      "titleZh": "待复核翻译：Telehealth Components and Effects for Symptom Management in Home-Based Palliative Care: Mixed Methods Systematic Review.",
+      "category": "机制",
+      "evidenceLevel": "综述/荟萃分析",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.2196/91000"
+    },
     {
       "id": "epmc-PPR-PPR1388025",
       "title": "Cadmium exposure induces Alzheimer′s disease-associated pathology in human cerebral organoid-derived cultures",
@@ -43,53 +98,54 @@
       "relevanceFlag": "low",
       "priority": "medium",
       "url": "https://doi.org/10.64898/2026.12.07.26355857"
-    },
+    }
+  ],
+  "missingIdentifiers": [
     {
-      "id": "epmc-PPR-PPR1386958",
-      "title": "Electrophysiological Testing in Myasthenia Gravis: Diagnostic Performance, Muscle Selection and the Limits of the Evidence",
-      "titleZh": "待复核翻译：Electrophysiological Testing in Myasthenia Gravis: Diagnostic Performance, Muscle Selection and the Limits of the Evidence",
-      "category": "生物标志物",
+      "id": "epmc-PMC-PMC13845589",
+      "title": "Neuroimmune mechanisms and therapeutic opportunities in amyotrophic lateral sclerosis",
+      "titleZh": "Neuroimmune mechanisms and therapeutic opportunities in 肌萎缩侧索硬化症",
+      "category": "治疗",
       "evidenceLevel": "待人工判定",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.20944/preprints202612.0832.v1"
+      "relevanceScore": 5,
+      "relevanceFlag": "medium",
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13845589"
     },
     {
-      "id": "epmc-PPR-PPR1386116",
-      "title": "A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
-      "titleZh": "待复核翻译：A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.64898/2026.12.04.771248"
-    },
-    {
-      "id": "epmc-MED-43143226",
-      "title": "ZNF598-regulated FAT10ylation drives stress granules-like collidosome formation in poly(GR) induced ALS/FTD pathogenesis.",
-      "titleZh": "待复核翻译：ZNF598-regulated FAT10ylation drives stress granules-like collidosome formation in poly(GR) induced ALS/FTD pathogenesis.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 2,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1016/j.nbd.2026.107706"
-    },
-    {
-      "id": "epmc-MED-43138918",
-      "title": "N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.",
-      "titleZh": "待复核翻译：N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.",
+      "id": "epmc-PMC-PMC13846506",
+      "title": "Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease",
+      "titleZh": "待复核翻译：Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease",
       "category": "治疗",
       "evidenceLevel": "待人工判定",
       "relevanceScore": 0,
       "relevanceFlag": "low",
       "priority": "medium",
-      "url": "https://doi.org/10.1016/j.yexmp.2026.105112"
+      "url": "https://europepmc.org/article/PMC/PMC13846506"
+    },
+    {
+      "id": "epmc-PMC-PMC13845697",
+      "title": "Modeling Parkinson’s disease in astrocytes: a simulation model characterizing calcium wave propagation and degradation in atrophied astrocytes",
+      "titleZh": "待复核翻译：Modeling Parkinson’s disease in astrocytes: a simulation model characterizing calcium wave propagation and degradation in atrophied astrocytes",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13845697"
+    },
+    {
+      "id": "epmc-PMC-PMC13845727",
+      "title": "Clinical positioning of risdiplam in spinal muscular atrophy: a narrative review",
+      "titleZh": "待复核翻译：Clinical positioning of risdiplam in spinal muscular atrophy: a narrative review",
+      "category": "机制",
+      "evidenceLevel": "综述/荟萃分析",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13845727"
     }
   ],
-  "missingIdentifiers": [],
   "missingAbstract": [
     {
       "id": "pmid-43131458",
@@ -103,26 +159,81 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43131458/"
     },
     {
-      "id": "pmid-43153290",
-      "title": "Advancing prevention in amyotrophic lateral sclerosis and frontotemporal dementia.",
-      "titleZh": "Advancing prevention in 肌萎缩侧索硬化症 and 额颞叶痴呆.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
+      "id": "epmc-PMC-PMC13845589",
+      "title": "Neuroimmune mechanisms and therapeutic opportunities in amyotrophic lateral sclerosis",
+      "titleZh": "Neuroimmune mechanisms and therapeutic opportunities in 肌萎缩侧索硬化症",
+      "category": "治疗",
+      "evidenceLevel": "待人工判定",
       "relevanceScore": 5,
       "relevanceFlag": "medium",
-      "priority": "low",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153290/"
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13845589"
     },
     {
-      "id": "pmid-43021426",
-      "title": "Reconciling cryptic relatedness to drive gene discovery in amyotrophic lateral sclerosis/frontotemporal dementia.",
-      "titleZh": "Reconciling cryptic relatedness to drive gene discovery in 肌萎缩侧索硬化症/额颞叶痴呆.",
+      "id": "epmc-PMC-PMC13846506",
+      "title": "Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease",
+      "titleZh": "待复核翻译：Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease",
+      "category": "治疗",
+      "evidenceLevel": "待人工判定",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13846506"
+    },
+    {
+      "id": "epmc-PMC-PMC13845697",
+      "title": "Modeling Parkinson’s disease in astrocytes: a simulation model characterizing calcium wave propagation and degradation in atrophied astrocytes",
+      "titleZh": "待复核翻译：Modeling Parkinson’s disease in astrocytes: a simulation model characterizing calcium wave propagation and degradation in atrophied astrocytes",
       "category": "机制",
       "evidenceLevel": "机制研究",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
       "priority": "low",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43021426/"
+      "url": "https://europepmc.org/article/PMC/PMC13845697"
+    },
+    {
+      "id": "epmc-PMC-PMC13845727",
+      "title": "Clinical positioning of risdiplam in spinal muscular atrophy: a narrative review",
+      "titleZh": "待复核翻译：Clinical positioning of risdiplam in spinal muscular atrophy: a narrative review",
+      "category": "机制",
+      "evidenceLevel": "综述/荟萃分析",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13845727"
+    },
+    {
+      "id": "epmc-MED-43158529",
+      "title": "Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions.",
+      "titleZh": "待复核翻译：Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions.",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.4103/mgr.medgasres-d-26-00212"
+    },
+    {
+      "id": "epmc-MED-43154077",
+      "title": "Investigation in the effects of the phytocannabinoid Δ&lt;sup&gt;9&lt;/sup&gt;-THC in the form of a botanical drug extract against inflammatory events and protein aggregation in SOD1&lt;sup&gt;G93A&lt;/sup&gt; transgenic mice, an experimental model of amyotrophic lateral sclerosis.",
+      "titleZh": "Investigation in the effects of the phytocannabinoid Δ&lt;sup&gt;9&lt;/sup&gt;-THC in the form of a botanical drug extract against inflammatory events and protein aggregation in SOD1&lt;sup&gt;G93A&lt;/sup&gt; transgenic mice, an experimental model of 肌萎缩侧索硬化症.",
+      "category": "治疗",
+      "evidenceLevel": "动物/细胞实验",
+      "relevanceScore": 7,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://doi.org/10.1016/j.biopha.2026.120087"
+    },
+    {
+      "id": "epmc-MED-43153195",
+      "title": "Telehealth Components and Effects for Symptom Management in Home-Based Palliative Care: Mixed Methods Systematic Review.",
+      "titleZh": "待复核翻译：Telehealth Components and Effects for Symptom Management in Home-Based Palliative Care: Mixed Methods Systematic Review.",
+      "category": "机制",
+      "evidenceLevel": "综述/荟萃分析",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.2196/91000"
     },
     {
       "id": "epmc-PPR-PPR1388025",
@@ -156,105 +267,6 @@
       "relevanceFlag": "medium",
       "priority": "low",
       "url": "https://doi.org/10.21203/rs.3.rs-11683047/v1"
-    },
-    {
-      "id": "epmc-PPR-PPR1386958",
-      "title": "Electrophysiological Testing in Myasthenia Gravis: Diagnostic Performance, Muscle Selection and the Limits of the Evidence",
-      "titleZh": "待复核翻译：Electrophysiological Testing in Myasthenia Gravis: Diagnostic Performance, Muscle Selection and the Limits of the Evidence",
-      "category": "生物标志物",
-      "evidenceLevel": "待人工判定",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.20944/preprints202612.0832.v1"
-    },
-    {
-      "id": "epmc-PPR-PPR1386116",
-      "title": "A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
-      "titleZh": "待复核翻译：A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.64898/2026.12.04.771248"
-    },
-    {
-      "id": "epmc-MED-43143615",
-      "title": "The Minimal Important Change (MIC) of the Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R): does it display invariance over time and by clinical phenotype?",
-      "titleZh": "The Minimal Important Change (MIC) of the 肌萎缩侧索硬化症 Functional Rating Scale-Revised (ALSFRS-R): does it display invariance over time and by clinical phenotype?",
-      "category": "临床试验",
-      "evidenceLevel": "待人工判定",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "medium",
-      "url": "https://doi.org/10.1080/21678421.2026.2752342"
-    },
-    {
-      "id": "epmc-MED-43143564",
-      "title": "ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS.",
-      "titleZh": "待复核翻译：ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS.",
-      "category": "遗传",
-      "evidenceLevel": "待人工判定",
-      "relevanceScore": 4,
-      "relevanceFlag": "medium",
-      "priority": "low",
-      "url": "https://doi.org/10.1186/s40035-026-00602-z"
-    },
-    {
-      "id": "epmc-MED-43143226",
-      "title": "ZNF598-regulated FAT10ylation drives stress granules-like collidosome formation in poly(GR) induced ALS/FTD pathogenesis.",
-      "titleZh": "待复核翻译：ZNF598-regulated FAT10ylation drives stress granules-like collidosome formation in poly(GR) induced ALS/FTD pathogenesis.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 2,
-      "relevanceFlag": "low",
-      "priority": "low",
-      "url": "https://doi.org/10.1016/j.nbd.2026.107706"
-    },
-    {
-      "id": "epmc-MED-43140270",
-      "title": "Behavior on the Amyotrophic Lateral Sclerosis-Frontotemporal Dementia Spectrum.",
-      "titleZh": "Behavior on the 肌萎缩侧索硬化症-额颞叶痴呆 Spectrum.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "low",
-      "url": "https://doi.org/10.1002/mus.70474"
-    },
-    {
-      "id": "epmc-MED-43139831",
-      "title": "Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD.",
-      "titleZh": "待复核翻译：Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 4,
-      "relevanceFlag": "medium",
-      "priority": "medium",
-      "url": "https://doi.org/10.1038/s41593-026-02516-5"
-    },
-    {
-      "id": "epmc-MED-43139656",
-      "title": "Camptocormia as the presenting motor manifestation of amyotrophic lateral sclerosis-frontotemporal dementia overlap syndrome.",
-      "titleZh": "Camptocormia as the presenting motor manifestation of 肌萎缩侧索硬化症-额颞叶痴呆 overlap syndrome.",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "low",
-      "url": "https://doi.org/10.1136/pn-2026-005501"
-    },
-    {
-      "id": "epmc-MED-43138918",
-      "title": "N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.",
-      "titleZh": "待复核翻译：N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.",
-      "category": "治疗",
-      "evidenceLevel": "待人工判定",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "medium",
-      "url": "https://doi.org/10.1016/j.yexmp.2026.105112"
     }
   ],
   "highPriorityNeedsReview": [
@@ -270,207 +282,284 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43138521/"
     },
     {
-      "id": "pmid-43152665",
-      "title": "Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers.",
-      "titleZh": "Icerguastat in bulbar-onset 肌萎缩侧索硬化症: an exploratory II 期 study of safety and 生物标志物s.",
+      "id": "pmid-43159808",
+      "title": "APOE ε4-associated systemic immune endophenotype in amyotrophic lateral sclerosis: a longitudinal proteomic biomarker study.",
+      "titleZh": "APOE ε4-associated systemic immune endophenotype in 肌萎缩侧索硬化症: a longitudinal proteomic 生物标志物 study.",
+      "category": "临床试验",
+      "evidenceLevel": "观察性临床研究",
+      "relevanceScore": 13,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159808/"
+    },
+    {
+      "id": "pmid-43159451",
+      "title": "Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of amyotrophic lateral sclerosis.",
+      "titleZh": "Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of 肌萎缩侧索硬化症.",
+      "category": "临床试验",
+      "evidenceLevel": "观察性临床研究",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159451/"
+    },
+    {
+      "id": "pmid-43158879",
+      "title": "Axon initial segment architecture and vulnerability in amyotrophic lateral sclerosis.",
+      "titleZh": "Axon initial segment architecture and vulnerability in 肌萎缩侧索硬化症.",
+      "category": "临床试验",
+      "evidenceLevel": "综述/荟萃分析",
+      "relevanceScore": 17,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158879/"
+    },
+    {
+      "id": "pmid-43158529",
+      "title": "Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions.",
+      "titleZh": "待复核翻译：Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions.",
       "category": "临床试验",
       "evidenceLevel": "随机对照试验",
+      "relevanceScore": 5,
+      "relevanceFlag": "medium",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158529/"
+    },
+    {
+      "id": "pmid-43155762",
+      "title": "Top-Down Ion Mobility-Mass Spectrometry Ties Structural Signatures to Oligomerization Pathways of ALS-Associated SOD1 Variants.",
+      "titleZh": "待复核翻译：Top-Down Ion Mobility-Mass Spectrometry Ties Structural Signatures to Oligomerization Pathways of ALS-Associated SOD1 Variants.",
+      "category": "治疗",
+      "evidenceLevel": "待人工判定",
       "relevanceScore": 9,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152665/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155762/"
     },
     {
-      "id": "pmid-43150867",
-      "title": "Primary cilia in motor neuron diseases: amyotrophic lateral sclerosis and spinal muscular atrophy.",
-      "titleZh": "Primary cilia in 运动神经元病s: 肌萎缩侧索硬化症 and spinal muscular atrophy.",
+      "id": "pmid-43155290",
+      "title": "Delineating sex-dependent and anatomic decline of motor functions in the SOD1G93A mouse model of amyotrophic lateral sclerosis.",
+      "titleZh": "Delineating sex-dependent and anatomic decline of motor functions in the SOD1G93A mouse model of 肌萎缩侧索硬化症.",
       "category": "临床试验",
+      "evidenceLevel": "观察性临床研究",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155290/"
+    },
+    {
+      "id": "pmid-43155131",
+      "title": "Repeat-containing intron expression links R-loops to disease progression in amyotrophic lateral sclerosis.",
+      "titleZh": "Repeat-containing intron expression links R-loops to disease progression in 肌萎缩侧索硬化症.",
+      "category": "治疗",
+      "evidenceLevel": "观察性临床研究",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155131/"
+    },
+    {
+      "id": "pmid-43154922",
+      "title": "When axonal stress fails to resolve: a distal-to-proximal model of ALS.",
+      "titleZh": "待复核翻译：When axonal stress fails to resolve: a distal-to-proximal model of ALS.",
+      "category": "临床试验",
+      "evidenceLevel": "待人工判定",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154922/"
+    },
+    {
+      "id": "epmc-MED-43154077",
+      "title": "Investigation in the effects of the phytocannabinoid Δ&lt;sup&gt;9&lt;/sup&gt;-THC in the form of a botanical drug extract against inflammatory events and protein aggregation in SOD1&lt;sup&gt;G93A&lt;/sup&gt; transgenic mice, an experimental model of amyotrophic lateral sclerosis.",
+      "titleZh": "Investigation in the effects of the phytocannabinoid Δ&lt;sup&gt;9&lt;/sup&gt;-THC in the form of a botanical drug extract against inflammatory events and protein aggregation in SOD1&lt;sup&gt;G93A&lt;/sup&gt; transgenic mice, an experimental model of 肌萎缩侧索硬化症.",
+      "category": "治疗",
       "evidenceLevel": "动物/细胞实验",
-      "relevanceScore": 13,
+      "relevanceScore": 7,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43150867/"
+      "url": "https://doi.org/10.1016/j.biopha.2026.120087"
     },
     {
-      "id": "trial-NCT06710626",
-      "title": "Control of Assistive Devices Via Brain-Computer Interface Technology",
-      "titleZh": "Control of Assistive Devices Via 脑机接口 Technology",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06710626"
-    },
-    {
-      "id": "trial-NCT05966038",
-      "title": "ALS/MND Natural History Study Data Repository",
-      "titleZh": "待复核翻译：ALS/MND Natural History Study Data Repository",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 10,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05966038"
-    },
-    {
-      "id": "trial-NCT05928416",
-      "title": "ALS Diagnosis From a Saliva Sample: a Non-coding RNA Analysis Approach",
-      "titleZh": "待复核翻译：ALS Diagnosis From a Saliva Sample: a Non-coding RNA Analysis Approach",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05928416"
-    },
-    {
-      "id": "trial-NCT06454682",
-      "title": "An IIT Clinical Study to Evaluate the Safety and Efficacy of a Single Intrathecal Injection of RJK002 in Patients With ALS",
-      "titleZh": "待复核翻译：An IIT Clinical Study to Evaluate the Safety and Efficacy of a Single Intrathecal Injection of RJK002 in Patients With ALS",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06454682"
-    },
-    {
-      "id": "trial-NCT06668649",
-      "title": "Polish Version Fatigue Severity Scale",
-      "titleZh": "待复核翻译：Polish Version Fatigue Severity Scale",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 9,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06668649"
-    },
-    {
-      "id": "trial-NCT02588807",
-      "title": "Food Supplement for the Treatment of Patients With Amyotrophic Lateral Sclerosis",
-      "titleZh": "Food Supplement for the Treatment of Patients With 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 9,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02588807"
-    },
-    {
-      "id": "trial-NCT02238626",
-      "title": "Ibudilast (MN-166) in Subjects With Amyotrophic Lateral Sclerosis (ALS)",
-      "titleZh": "Ibudilast (MN-166) in Subjects With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02238626"
-    },
-    {
-      "id": "trial-NCT02936635",
-      "title": "A Study for Patients Who Completed VITALITY-ALS (CY 4031)",
-      "titleZh": "待复核翻译：A Study for Patients Who Completed VITALITY-ALS (CY 4031)",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02936635"
-    },
-    {
-      "id": "trial-NCT04305639",
-      "title": "The Reliability and Validity of Turkish Version of ''The Dyspnea-ALS-Scale (DALS-15)\"",
-      "titleZh": "待复核翻译：The Reliability and Validity of Turkish Version of ''The Dyspnea-ALS-Scale (DALS-15)\"",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04305639"
-    },
-    {
-      "id": "trial-NCT00339976",
-      "title": "Exposure to Neurotoxins as Risk Factors for Amyotrophic Lateral Sclerosis",
-      "titleZh": "Exposure to Neurotoxins as Risk Factors for 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00339976"
-    },
-    {
-      "id": "trial-NCT01083667",
-      "title": "SOD1 Inhibition by Pyrimethamine in Familial Amyotrophic Lateral Sclerosis (ALS)",
-      "titleZh": "SOD1 Inhibition by Pyrimethamine in Familial 肌萎缩侧索硬化症 (ALS)",
+      "id": "trial-NCT04220021",
+      "title": "Safety and Therapeutic Potential of the FDA-approved Drug Metformin for C9orf72 ALS/FTD",
+      "titleZh": "待复核翻译：Safety and Therapeutic Potential of the FDA-approved Drug Metformin for C9orf72 ALS/FTD",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 13,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01083667"
+      "url": "https://clinicaltrials.gov/study/NCT04220021"
     },
     {
-      "id": "trial-NCT02492516",
-      "title": "Intravenous Injection of Adipose Derived Mesenchymal Stem Cell for ALS",
-      "titleZh": "Intravenous Injection of Adipose Derived Mesenchymal 干细胞 for ALS",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验注册",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02492516"
-    },
-    {
-      "id": "trial-NCT01160263",
-      "title": "Study of Dopamine and Serotonin Transporters in Patients With Amyotrophic Lateral Sclerosis and Controls",
-      "titleZh": "Study of Dopamine and Serotonin Transporters in Patients With 肌萎缩侧索硬化症 and Controls",
+      "id": "trial-NCT03321487",
+      "title": "Blood-Brain Barrier Opening Using MR-Guided Focused Ultrasound in Patients With Amyotrophic Lateral Sclerosis",
+      "titleZh": "Blood-Brain Barrier Opening Using MR-Guided Focused Ultrasound in Patients With 肌萎缩侧索硬化症",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 9,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01160263"
+      "url": "https://clinicaltrials.gov/study/NCT03321487"
     },
     {
-      "id": "trial-NCT00298597",
-      "title": "Influence of G-CSF and EPO on Associative Learning and Motor Skills",
-      "titleZh": "待复核翻译：Influence of G-CSF and EPO on Associative Learning and Motor Skills",
+      "id": "trial-NCT07393932",
+      "title": "MND Together: Phase 1",
+      "titleZh": "MND Together: I 期",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 8,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT07393932"
+    },
+    {
+      "id": "trial-NCT05352958",
+      "title": "Contribution of Diaphragmatic Ultrasound for Monitoring Diaphragmatic Function in Patients With Amyotrophic Lateral Sclerosis",
+      "titleZh": "Contribution of Diaphragmatic Ultrasound for Monitoring Diaphragmatic Function in Patients With 肌萎缩侧索硬化症",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 9,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00298597"
+      "url": "https://clinicaltrials.gov/study/NCT05352958"
     },
     {
-      "id": "trial-NCT00386464",
-      "title": "Noninvasive Ventilation in ALS Patients With Mild Respiratory Involvement",
-      "titleZh": "待复核翻译：Noninvasive Ventilation in ALS Patients With Mild Respiratory Involvement",
+      "id": "trial-NCT06819358",
+      "title": "Individualized Functional Imaging-Guided Repetitive Transcranial Magnetic Stimulation (rTMS) for Treating Postural Gait Disorders in Patients with Amyotrophic Lateral Sclerosis (ALS): a Randomized, Crossover, Controlled, Double-Blind Clinical Study",
+      "titleZh": "Individualized Functional Imaging-Guided Repetitive Transcranial Magnetic Stimulation (rTMS) for Treating Postural Gait Disorders in Patients with 肌萎缩侧索硬化症 (ALS): a 随机, Crossover, Controlled, Double-Blind Clinical Study",
       "category": "临床试验",
       "evidenceLevel": "临床试验注册",
       "relevanceScore": 11,
       "relevanceFlag": "high",
       "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00386464"
+      "url": "https://clinicaltrials.gov/study/NCT06819358"
+    },
+    {
+      "id": "trial-NCT04749433",
+      "title": "Study of [11C]CPPC to Assess the Safety and Tolerability in Patients With ALS",
+      "titleZh": "待复核翻译：Study of [11C]CPPC to Assess the Safety and Tolerability in Patients With ALS",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT04749433"
+    },
+    {
+      "id": "trial-NCT04098406",
+      "title": "Therapeutic Nanocatalysis to Slow Disease Progression of Amyotrophic Lateral Sclerosis (ALS)",
+      "titleZh": "Therapeutic Nanocatalysis to Slow Disease Progression of 肌萎缩侧索硬化症 (ALS)",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT04098406"
+    },
+    {
+      "id": "trial-NCT01592552",
+      "title": "A Biospecimen and Clinical Data Study on Patients for Drug & Biomarker Discovery",
+      "titleZh": "A Biospecimen and Clinical Data Study on Patients for Drug & 生物标志物 Discovery",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01592552"
+    },
+    {
+      "id": "trial-NCT03505021",
+      "title": "Effects of Oral Levosimendan (ODM-109) on Respiratory Function in Patients With ALS",
+      "titleZh": "待复核翻译：Effects of Oral Levosimendan (ODM-109) on Respiratory Function in Patients With ALS",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT03505021"
+    },
+    {
+      "id": "trial-NCT04051333",
+      "title": "The E-health Application To Modify ORal Energy Intake and Measure Outcomes REmotely in ALS Clinical Trial (EAT MORE2)",
+      "titleZh": "The E-health Application To Modify ORal Energy Intake and Measure Outcomes REmotely in ALS 临床试验 (EAT MORE2)",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT04051333"
+    },
+    {
+      "id": "trial-NCT01424163",
+      "title": "Dexpramipexole Japanese PK Study",
+      "titleZh": "待复核翻译：Dexpramipexole Japanese PK Study",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 9,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT01424163"
+    },
+    {
+      "id": "trial-NCT04849065",
+      "title": "Clinical Trial on the Use of Cell Therapy in the Treatment of Patients With Amyotrophic Lateral Sclerosis",
+      "titleZh": "临床试验 on the Use of Cell Therapy in the Treatment of Patients With 肌萎缩侧索硬化症",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT04849065"
+    },
+    {
+      "id": "trial-NCT00116558",
+      "title": "Early Treatment of Amyotrophic Lateral Sclerosis (ALS) With Nutrition and Non-Invasive Positive Pressure Ventilation",
+      "titleZh": "Early Treatment of 肌萎缩侧索硬化症 (ALS) With Nutrition and Non-Invasive Positive Pressure Ventilation",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT00116558"
+    },
+    {
+      "id": "trial-NCT02869048",
+      "title": "Amyotrophic Lateral Sclerosis and the Innate Immune System",
+      "titleZh": "肌萎缩侧索硬化症 and the Innate Immune System",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 13,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT02869048"
+    },
+    {
+      "id": "trial-NCT00718016",
+      "title": "Assessment of the Cyberlink Control System for Use by the Amyotrophic Lateral Sclerosis (ALS) Patient",
+      "titleZh": "Assessment of the Cyberlink Control System for Use by the 肌萎缩侧索硬化症 (ALS) Patient",
+      "category": "临床试验",
+      "evidenceLevel": "临床试验注册",
+      "relevanceScore": 15,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://clinicaltrials.gov/study/NCT00718016"
     }
   ],
   "failedSources": [],
   "issueCounts": {
-    "疑似误收": 6,
-    "缺标识符": 0,
-    "缺摘要": 15,
-    "高优先级待复核": 18,
+    "疑似误收": 7,
+    "缺标识符": 4,
+    "缺摘要": 11,
+    "高优先级待复核": 25,
     "来源失败": 0
   },
   "reviewCounts": {
-    "待复核": 42
+    "待复核": 40
   },
   "relevanceCounts": {
-    "high": 26,
-    "medium": 10,
-    "low": 6
+    "high": 29,
+    "medium": 4,
+    "low": 7
   }
 }
