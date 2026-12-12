@@ -1,14 +1,37 @@
 {
-  "updatedAt": "2026-12-11T11:32:37.086Z",
+  "updatedAt": "2026-12-12T11:50:09.910Z",
   "period": {
     "days": 10,
-    "from": "2026-12-02",
-    "to": "2026-12-11"
+    "from": "2026-12-03",
+    "to": "2026-12-12"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 50,
+  "count": 43,
   "articles": [
+    {
+      "id": "pmid-43170924",
+      "pmid": "43170924",
+      "doi": "10.1007/s12015-026-11298-z",
+      "title": "Mesenchymal Stem Cell-Based Therapies for Amyotrophic Lateral Sclerosis: Molecular Mechanisms to Clinical Translation.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder characterized by progressive motor neuron degeneration arising from genetic, molecular, metabolic, and cellular abnormalities. Protein aggregation, mitochondrial dysfunction, oxidative and endoplasmic reticulum stress, excitotoxicity, neuroinflammation, impaired axonal transport, and neuromuscular junction disruption collectively contribute to ALS disease progression, creating formidable challenges for effective therapies. Mesenchymal stem cells (MSCs) offer a multifaceted therapeutic strategy capable of targeting several components of this pathological network. Rather than acting primarily through cell replacement, MSCs function as bioactive therapeutic factories that provide neurotrophic support, modulate inflammatory and immune responses, attenuate oxidative stress, promote tissue repair, and potentially preserve motor neurons and neuromuscular junctions. MSC-derived extracellular vesicles and secretomes may further provide cell-free approaches that retain key paracrine benefits while enabling repeated administration. Preclinical studies in various animal models of ALS have demonstrated delayed disease progression, preservation of motor function, and prolonged survival with MSC therapy, while early clinical studies have generally established feasibility and safety but have not demonstrated consistent efficacy. Major translational barriers include heterogeneity in MSC source and potency, dosing, administration route and frequency, limited cell persistence, difficulty to achieve effective delivery to the central nervous system, patient and disease heterogeneity, and the absence of validated biomarkers and standardized potency assays. This review integrates the current understanding of ALS pathogenesis with the underlying molecular mechanisms, preclinical evidence, clinical experience, and translational limitations of MSC-based therapies, and discusses emerging opportunities involving engineered MSCs, extracellular vesicles, biomarker-guided patient stratification, and combinatorial therapeutic strategies.Clinical trial number - not applicable.",
+      "journal": "Stem cell reviews and reports",
+      "authors": [
+        "Sikder MM",
+        "Ali D",
+        "Kim S",
+        "Cheng G",
+        "Kaushal S",
+        "Nih LR",
+        "Dawn B"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "publishedAt": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170924/"
+    },
     {
       "id": "pmid-43166555",
       "pmid": "43166555",
@@ -31,7 +54,7 @@
       "id": "pmid-43166828",
       "pmid": "43166828",
       "doi": "10.1016/j.molmet.2026.102489",
-      "title": "Hexokinase 1: A Metabolic Gatekeeper with Multifaceted Roles in Disease Pathogenesis and Therapy.",
+      "title": "Hexokinase 1: A metabolic gatekeeper with multifaceted roles in disease pathogenesis and therapy.",
       "abstract": "Hexokinase 1 (HK1), which catalyses the first step of glycolysis, is conventionally regarded as a housekeeping glycolytic protein. Accumulating evidence indicates otherwise: through its N-terminal mitochondrial-binding domain, HK1 behaves as a bifunctional protein whose activities differ markedly between its mitochondrial-bound and cytosolic states, a model in which subcellular localization, rather than expression level alone, shapes HK1 output. Docked on VDAC1 of the outer mitochondrial membrane, HK1 couples glycolysis to oxidative phosphorylation, supports the tricarboxylic-acid cycle, protects against apoptosis mainly through mitochondrial binding, and preserves mitochondrial quality control through Drp1 displacement and Parkin-dependent mitophagy. Detachment can reverse these outputs and, in a cell-type-dependent manner, divert glucose flux towards the pentose phosphate and hexosamine pathways; HK1 has also been implicated in NLRP3 inflammasome activation and pyroptosis. However, these findings are context-dependent, being governed by cell type, HK2 isoform and metabolic state, rather than constituting an obligate universal effect following dissociation. This Review integrates the structural basis of this dichotomy with the transcriptional, epigenetic, post-transcriptional and post-translational layers that set localization, examines how opposite perturbations of the same switch drive cancer, Alzheimer's disease, amyotrophic lateral sclerosis and inflammatory disease, and evaluates preclinical strategies directed at the HK1-VDAC1 interface. We argue that isoform selectivity against HK2, functional redundancy between the isoforms and the absence of biomarkers reporting localization rather than expression are the decisive barriers to clinical translation.",
       "journal": "Molecular metabolism",
       "authors": [
@@ -47,6 +70,25 @@
       ],
       "publishedAt": "2026-12-10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166828/"
+    },
+    {
+      "id": "pmid-43172712",
+      "pmid": "43172712",
+      "doi": "10.1136/bcr-2026-276087",
+      "title": "Progressive spastic tetraplegia and axial hypotonia in a child with a novel homozygous SOD1 missense variant.",
+      "abstract": "Progressive spastic tetraplegia and axial hypotonia (STAHP) is a neurodevelopmental disorder distinct from amyotrophic lateral sclerosis. All previously reported biallelic superoxide dismutase 1 ( SOD1 ) variants associated with STAHP have been truncating or in-frame deletion variants, with documented absence of enzyme activity. Here we report the first case of STAHP described from South Asia, in a boy born to consanguineous parents who developed severe neurodevelopmental regression at 14 months after normal early milestones. Clinical examination demonstrated progressive spastic tetraplegia, axial hypotonia and macrocephaly, with cognitive and communicative function age-appropriate on formal assessment at 26 months. Neuroimaging demonstrated mild cortical atrophy with ventriculomegaly. Exome sequencing identified a novel homozygous missense variant, SOD1 c.152T>G, p (Phe51Cys) and supportive physiotherapy was initiated. Because enzymatic, protein and transcript-level studies could not be performed, the mechanism of this allele remains undetermined, and a toxic gain-of-function mechanism cannot be excluded. The case highlights the developing motor system's vulnerability to SOD1 impairment.",
+      "journal": "BMJ case reports",
+      "authors": [
+        "Nasir M",
+        "Abdullah K",
+        "Abbas A",
+        "Kirmani S"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172712/"
     },
     {
       "id": "pmid-43166386",
@@ -893,6 +935,23 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43131498/"
     },
     {
+      "id": "pmid-43176402",
+      "pmid": "43176402",
+      "doi": "10.3390/ijms272310964",
+      "title": "Genetically Proxied Lipid-Lowering Drug Targets, Circulating Polyunsaturated Fatty Acids, and Neuropsychiatric Disorders: A Systematic Review and Meta-Analysis of Mendelian Randomization Studies.",
+      "abstract": "A key factor in the development of cardiovascular disease (CVD) is hyperlipidemia, which has been effectively treated with lipid-lowering agents. While these agents have attracted increasing attention as potential neuropsychiatric therapies, their overall impact on human brain disorders remains inconclusive. This study aimed to clarify the causal relationships between genetically proxied lipid-lowering drug targets and various psychiatric and neurodegenerative disorders based on a meta-analysis of Mendelian randomization studies. It also examined the associations between genetically predicted higher circulating polyunsaturated fatty acid (PUFA) levels and human brain disorders. Two databases were searched for eligible studies, and reporting completeness was assessed using the STROBE-MR guidelines. Thirty-four studies were included in the systematic review, with subsets contributing to individual meta-analyses. Some key pooled findings remained significant after multiple-testing correction: an association between genetically proxied ApoB inhibition and decreased amyotrophic lateral sclerosis risk (OR = 0.801, 95% CI 0.726-0.884; FDR-adjusted p = 1.372 × 10 -4 ) and between genetically predicted higher omega-3 PUFA levels and decreased risk of depression (OR = 0.949, 0.916-0.984; p = 0.024) or MDD (OR = 0.938, 0.910-0.968; p = 5.000 × 10 -4 ). While these findings indicate target-specific associations between lipid-related pathways and neuropsychiatric outcomes, they should not be interpreted as clinical recommendations.",
+      "journal": "International journal of molecular sciences",
+      "authors": [
+        "Jasińska-Stroschein M"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "publishedAt": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176402/"
+    },
+    {
       "id": "pmid-43132196",
       "pmid": "43132196",
       "doi": "10.1016/j.arr.2026.103464",
@@ -964,251 +1023,24 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132231/"
     },
     {
-      "id": "pmid-42817823",
-      "pmid": "42817823",
-      "doi": "10.1093/g3journal/jkag281",
-      "title": "A genetic screen for suppressors of neuron degeneration in a C. elegans sod-1G85R model of amyotrophic lateral sclerosis.",
-      "abstract": "Genetic variants in superoxide dismutase 1 (SOD1) cause the progressive neurodegenerative disease amyotrophic lateral sclerosis (ALS). Treatments for this disease are limited, and the unique vulnerability of cholinergic and glutamatergic motor neurons to degeneration seen in ALS patients is not clearly understood. Identifying genetic modifiers of neurodegeneration can provide insight into the selective vulnerability of motor neurons in ALS and may accelerate identification of novel therapeutic targets. Here, we describe a forward genetic screen for suppressors of the stress-induced glutamatergic neuron degeneration in a single-copy C. elegans model of sod-1G85R. Using two different screening strategies, we identified 53 suppressor lines that decreased glutamatergic neuron degeneration to varying degrees. To rapidly identify suppressor genes, we sequenced suppressor lines and identified candidate suppressor genes based on frequency of de novo exonic mutations and previously published work. Two candidates were tested and excluded as suppressor genes: erh-1 and imph-1. For a subset of unidentified suppressor lines, we determined if cholinergic neurodegeneration was also suppressed; roughly one-third of suppressor lines showed no corresponding cholinergic neuron rescue, suggesting that mechanisms involved in cholinergic and glutamatergic degeneration are at least partially divergent. This study outlines the first unbiased genetic screen in a knock-in model of SOD1 neurodegeneration, describes a cohort of candidate suppressor lines with decreased SOD1-dependent neurodegeneration, excludes two candidates, and discusses approaches for suppressor mutation isolation and gene identification.",
-      "journal": "G3 (Bethesda, Md.)",
+      "id": "pmid-43176389",
+      "pmid": "43176389",
+      "doi": "10.3390/ijms272310949",
+      "title": "Vitamin D in Neurodegenerative Diseases: Molecular Mechanisms, Neuroprotective Potential, and Clinical Evidence.",
+      "abstract": "Alzheimer's disease (AD), Parkinson's disease (PD), amyotrophic lateral sclerosis (ALS), Huntington's disease (HD), and multiple sclerosis (MS) are major neurodegenerative diseases. These diseases are characterized mainly by progressive neuronal dysfunction and irreversible loss of neural tissue, affecting cognitive, motor, and functional abilities in older adults. Recent studies indicate that vitamin D, besides calcium homeostasis and skeletal health, also exerts diverse neuroprotective effects. Vitamin D modulates oxidative stress, immune and inflammatory responses, and neuronal survival and signaling. The central nervous system has vitamin D receptors and enzymes involved in vitamin D metabolism, which help maintain homeostasis and normal brain function. Epidemiological studies have linked vitamin D deficiency with an increased risk and progression of neurodegenerative disorders. Several preclinical studies also identified the molecular mechanisms through which vitamin D regulates neurodegeneration. Although current preclinical findings are promising, clinical trials have produced mixed results. Thus, recent studies highlight the need for standardized dosing strategies, improved formulations to enhance bioavailability, and well-designed randomized controlled trials. Preclinical and clinical evidence also suggests that vitamin D may influence molecular pathways implicated in neurodegeneration. However, its clinical efficacy as an adjunctive therapeutic intervention remains uncertain and requires further evaluation in well-designed randomized controlled trials. This review discusses the current understanding of vitamin D's biological functions in the nervous system and explores its mechanistic role in major neurodegenerative diseases.",
+      "journal": "International journal of molecular sciences",
       "authors": [
-        "Yanagi KS",
-        "Lin-Moore AT",
-        "Gordon NC",
-        "Lins JJ",
-        "Coyne EM",
-        "Meininger KL",
-        "Moy SL",
-        "Stinson LA",
-        "Walsh MB",
-        "Gallati MM",
-        "Mahapatra A",
-        "Aderogba R",
-        "Jaworski A",
-        "Hart AC"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42817823/"
-    },
-    {
-      "id": "pmid-43123409",
-      "pmid": "43123409",
-      "doi": "10.1007/s10278-026-02585-9",
-      "title": "AFTG-Net: A Deep Attention-Based Fusion Framework of Topological and Gradient Features for Pathological Image Analysis.",
-      "abstract": "Skeletal muscle pathology is characterized by structural abnormalities in sarcomeres, an increase in central nuclei, and alterations in the cross-sectional area of myofibers. In order to classify amyotrophic lateral sclerosis (ALS), diabetes, and healthy controls, pathologists examine the changes in myofiber size using wheat germ agglutinin (WGA)-stained histopathological images of various skeletal muscles (quadriceps, gastrocnemius, tibialis anterior, extensor digitorum longus, and soleus). Histological image analysis of skeletal muscle pathology is a time-consuming process that is dependent on inter- and intrauser variability, which can impact the consistency and accuracy of the diagnosis. Conventional techniques like ImageJ-based tools are time-consuming and produce varying outcomes due to their manual cell counting, segmentation, and thresholding. This study introduces AFTG-Net, an attention-based machine learning framework that classifies skeletal muscle histopathological images using complementary geometric and topological descriptors. The model uses globally structural information from topological data analysis (TDA) based on persistent homology and local edge and texture patterns from the histogram of oriented gradients. The two descriptors are scaled by a per-sample weight, concatenated, and passed to an attention-based classifier. This integration enables the model to effectively distinguish pathological changes associated with amyotrophic lateral sclerosis (ALS) and type I diabetes from healthy muscle tissue. We conducted comprehensive comparisons with various state-of-the-art and baseline methods, such as traditional feature-based and deep learning models. We assessed all models by analyzing WGA-stained skeletal muscle images from wild-type and disease models (G93A*SOD1 for ALS and Akita for type 1 diabetes). Under image-level stratified cross-validation, AFTG-Net achieved 92% accuracy in distinguishing diseased from healthy muscle images and 90% accuracy in the three-class task, exceeding all traditional feature-based models evaluated, whereas the best deep learning baseline (InceptionV3) achieved 96% and 94%, respectively. Because images from the same animal could appear in both training and validation folds, these estimates are expected to be optimistic, and subject-level validation is required.",
-      "journal": "Journal of imaging informatics in medicine",
-      "authors": [
-        "Akan T",
-        "Alp S",
-        "Aishwarya R",
-        "Bhuiyan MS",
-        "Gelir F",
-        "Bhuiyan MAN"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43123409/"
-    },
-    {
-      "id": "pmid-43121233",
-      "pmid": "43121233",
-      "doi": "10.1080/17582024.2026.2769110",
-      "title": "Amyotrophic lateral sclerosis patient perspectives on healthcare in India: the APPeal study.",
-      "abstract": "ALS is a fatal neurodegenerative disease with significant socio-economic impacts. In India, challenges such as diagnostic delays, financial constraints, and limited access to assistive technologies further exacerbate the patient experience. However, there is a paucity of patient-centered data to inform healthcare planning and policy reform. To investigate the lived experiences of ALS patients attending two tertiary care centers in India regarding diagnostic timelines, healthcare access, and financial burden. A multi-center, cross-sectional survey ( n = 34) was conducted at two tertiary centers. The tool assessed demographics, costs of care, and assistive technology use. Median diagnostic delay was 7 months (range 1-24 months). Diagnostic expenses were (52.9% incurred ₹1,00,000-₹3,00,000 [1-3 lakh INR; ~USD $1,200-$3,600]; 29.4% exceeded ₹3,00,000 [>3 lakh INR; >USD $3,600]). Only 17.6% reported being employed and 55.9% lacked health insurance. While 35% had speech impairments, only 6% used speech-assisting devices. Psychosocial support was absent for 90% of patients at diagnosis. ALS patients in India face systemic barriers, including delayed diagnosis, financial cost, limited access to assistive technologies, and inadequate psychosocial support. Patient perspectives from this study suggest the need for a more responsive, equitable ALS care framework in India. Amyotrophic Lateral Sclerosis (ALS) is a progressive and fatal neurological disease that causes severe muscle weakness and breathing challenges. While much is known about ALS in Western nations, very little is understood about the lived experiences of patients navigating the healthcare system in resource-limited settings like India. This study, known as the Amyotrophic lateral sclerosis patient perspectives on healthcare in India (the APPEAL study), investigated the challenges faced by 34 Indian patients diagnosed with ALS across two specialized centers, based in the north and south of India. Our findings highlight hurdles, including diagnostic delays, out-of-pocket diagnostic and treatment costs that strain family resources, limited access to essential assistive technologies (such as breathing and communication aids), and a lack of emotional or psychological support at the time of diagnosis. Despite these obstacles, patients showed a willingness to participate in clinical research and support initiatives. These insights emphasize the need for increased awareness among the public and healthcare professionals, integrated multidisciplinary care, better insurance coverage, and structured psychological counseling to build a more compassionate and equitable care framework for ALS patients in India.",
-      "journal": "Neurodegenerative disease management",
-      "authors": [
-        "Nair SS",
-        "Bhatia A",
-        "Jaison V"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121233/"
-    },
-    {
-      "id": "pmid-43122489",
-      "pmid": "43122489",
-      "doi": "10.1080/21678421.2026.2769747",
-      "title": "Epidemiology of amyotrophic lateral sclerosis and exploration of potential risk factors: a nationwide nested case-control study.",
-      "abstract": "Population-based evidence on amyotrophic lateral sclerosis (ALS) in Japan remains limited. We aimed to estimate ALS prevalence and rates of first-recorded diagnoses and explore prediagnostic factors, including differences by sex and age. We used a Japanese employer-based health insurance claims database from January 2005 through April 2025. A retrospective cohort study estimated point prevalence and diagnosis rates, while a nested case-control study explored associated factors. Each case was matched with three controls by sex, age, and observable period. Multivariable conditional logistic regression used a 2-year lag for primary analyses and a 5-year lag in sensitivity analyses. During 105,215,475.8 person-years, 1,183 first-recorded ALS diagnoses were identified, corresponding to a rate of 1.12 per 100,000 person-years. In 2025, prevalence was 4.64 per 100,000 persons. Prevalence and diagnosis rates were higher in males, with a male-to-female prevalence ratio of 1.37 (95% CI, 1.16-1.62) and diagnosis rate ratio of 1.67 (95% CI, 1.48-1.89). Diagnosis rates increased with age, reaching 10.59 per 100,000 person-years at 70-75 years. The nested case-control analysis included 774 cases and 2,322 controls. Lower body mass index (BMI) was associated with ALS (adjusted OR per 1-kg/m 2 increase, 0.96; 95% CI, 0.94-0.99), whereas depression was positively associated with ALS (adjusted OR, 1.42; 95% CI, 1.01-2.00). Findings were directionally consistent in sensitivity analyses. ALS prevalence increased over time, while rates of first-recorded diagnoses rose with age. Lower BMI and depression may characterize the period preceding recorded ALS diagnosis and warrant further investigation.",
-      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
-      "authors": [
-        "Ihara Y",
-        "Miyaue N",
-        "Nagai M"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43122489/"
-    },
-    {
-      "id": "pmid-43146220",
-      "pmid": "43146220",
-      "doi": "10.2147/JIR.S647285",
-      "title": "Immunoheterogeneity of Lymphocyte Subsets in a Large Cohort: Identification of Four Immune Subtypes and Clinical Association Analysis.",
-      "abstract": "Lymphocyte subsets are critical indicators for assessing immune status, but their complex multidimensional information challenges direct clinical application. This study integrated 12 patient-level lymphocyte subset parameters via principal component analysis (PCA) to establish a biologically meaningful immunophenotyping system and to investigate its distribution characteristics and diagnostic value across clinical diseases. A total of 5,092 patients with lymphocyte subset results and clinical diagnoses were enrolled. PCA extracted immune dimensions from a 5,092×12 matrix, and patients were classified into four immune subtypes based on the highest-scoring principal component. Immune phenotypes, blood counts, coagulation, liver/kidney function, lipid metabolism, and cytokine profiles were compared among subtypes. Disease distribution was analyzed, and ROC analysis was performed for pemphigus, Epstein-Barr virus (EBV) infection, and autoimmune encephalitis to evaluate diagnostic performance. PCA extracted four dimensions, explaining 88.42% of total variance. PC1 reflected total T-cell count; PC2 captured NK/T-cell balance; PC3 reflected the helper/cytotoxic T-cell regulatory axis; and PC4 reflected B-cell proportion. Subtypes were PC1 (T-cell-dominant, 21.6%), PC2 (NK-cell-dominant, 25.8%), PC3 (CD4-dominant, 26.5%), and PC4 (B-cell-dominant, 26.0%). Subtypes differed significantly in immune phenotypes, blood counts, coagulation, liver/kidney function, and cytokines. PC1 showed most renal impairment, PC3 the highest inflammatory markers, and PC4 anemia and a hypometabolic phenotype. Lupus nephritis and hemolytic uremic syndrome were enriched in PC4; Sjögren's syndrome predominantly clustered in PC4; autoimmune encephalitis and neuromyelitis optica in PC1; amyotrophic lateral sclerosis/motor neuron disease in PC3; breast cancer and multiple myeloma in PC4; EBV infection and pemphigus in PC1. ROC analysis showed pemphigus diagnosis relied on PC1 and PC4 (AUC=0.867 and 0.858), EBV on PC1 and PC3 (AUC=0.975 and 0.905), and autoimmune encephalitis on PC1 (AUC=0.870) and PC2 (screening sensitivity 88.9%). These associations are biologically plausible but exploratory and require validation. This study established a lymphocyte subset-based immunophenotyping system. The four subtypes demonstrate distinct biological characteristics and clinical heterogeneity, with specific disease associations and excellent diagnostic performance in three representative conditions. These findings are hypothesis-generating; diagnostic and precision-therapy implications require validation in independent, multicenter, prospective cohorts. This work provides a novel approach and valuable tool for immunophenotyping and potential precision therapy, with scientific and translational value.",
-      "journal": "Journal of inflammation research",
-      "authors": [
-        "Shen Z",
-        "Nie Y",
-        "Zhang Q",
-        "Tao J",
-        "Liu Q",
-        "Wang H",
-        "Li Z",
-        "Wang C",
-        "Xu X",
-        "Yang S",
-        "Cui L"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146220/"
-    },
-    {
-      "id": "pmid-43138836",
-      "pmid": "43138836",
-      "doi": "10.1016/j.jns.2026.126276",
-      "title": "Is amyotrophic lateral sclerosis a neurodevelopmental disorder?",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is an adult-onset neurodegenerative disorder with strikingly selective motor-system vulnerability. We propose that developmental and evolutionary specialization of the direct corticomotoneuronal system creates a latent susceptibility that becomes clinically manifest after additional genetic, age-related, and environmental insults. This model does not require ALS to originate from abnormal childhood development. Instead, the molecular programs that establish specialized motor connections may also determine their lifelong maintenance requirements. Preferential impairment of precision-grip muscles, relative preservation of extraocular and sphincter function, and early cortical physiological abnormalities are compatible with this view. FUS and TDP-43 provide candidate molecular bridges between axon development, RNA processing, local translation, and adult synaptic maintenance. Subsequent stressors may exhaust compensatory reserve through mitochondrial dysfunction, disturbed protein metabolism, impaired axonal transport, and excitability changes. Ultra-high-dose methylcobalamin provides a potential translational connection through one‑carbon metabolism, although its effects on FUS, TDP-43, or corticomotoneuronal connectivity have not been elucidated. ALS may thus be considered a neurodevelopmentally conditioned neurodegenerative disorder, rather than a classical developmental or degenerative disease.",
-      "journal": "Journal of the neurological sciences",
-      "authors": [
-        "Kaji R"
+        "Zecena E",
+        "Kaur G",
+        "Lovato E",
+        "Ramana KV"
       ],
       "publicationTypes": [
         "Journal Article",
         "Review"
       ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138836/"
-    },
-    {
-      "id": "pmid-43126216",
-      "pmid": "43126216",
-      "doi": "10.1016/j.arr.2026.103463",
-      "title": "Lipid metabolic dysregulation in amyotrophic lateral sclerosis: Mechanisms, biomarkers, and therapeutic opportunities.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder characterized by the progressive loss of upper and lower motor neurons. Despite extensive efforts to elucidate its molecular basis, effective disease-modifying therapies remain limited, highlighting a persistent translational gap. Although ALS pathogenesis involves diverse cellular disturbances, including impaired proteostasis, mitochondrial dysfunction, neuroinflammation, and altered inter-organelle communication, the mechanisms that coordinate these processes at a systems level remain incompletely understood. Accumulating evidence suggests that dysregulation of lipid metabolism is a recurrent feature of ALS pathology, with potential links to alterations in energy homeostasis, membrane composition, and inter-organelle communication. Advances in lipidomics have revealed recurring, but not uniform, lipid patterns across patient-derived biofluids, post-mortem tissues, experimental animal models, and human pluripotent stem cell (hPSC)-based systems. Collectively, these findings suggest that the contribution of lipid dysregulation to ALS pathogenesis remains uncertain, as many observations are correlative and require further mechanistic validation. In this Review, we integrate evidence from human clinical samples, experimental models, and hPSC-derived systems to provide a cross-level synthesis of lipid metabolic alterations in ALS. We summarize recurrent and divergent lipid alterations across biological compartments and examine how disrupted lipid homeostasis may interact with mitochondrial dysfunction, oxidative stress, neuroinflammation, impaired proteostasis, and dysregulated mitochondria-associated membranes. Finally, we discuss the potential translational implications of lipid dysregulation, including opportunities for biomarker discovery, disease stratification, and the identification of lipid-associated pathways that warrant further investigation as therapeutic targets.",
-      "journal": "Ageing research reviews",
-      "authors": [
-        "Huang J",
-        "Liu M",
-        "Tang J",
-        "Zhu Y"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126216/"
-    },
-    {
-      "id": "pmid-43138119",
-      "pmid": "43138119",
-      "doi": "10.1159/ene/acsag005",
-      "title": "Needs and Expectations of ALS Patients and Caregivers: An Integrated Perspective.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disease requiring complex multidisciplinary care. As disability advances, patients' and caregivers' needs may diverge. The objectives of the study were to assess needs, priorities and satisfaction with care among people with ALS (pALS) and their caregivers; to examine the association between satisfaction and quality of life (QoL); to explore differences according to clinical characteristics; to understand the Italian ALS community's willingness to engage in research. In this cross-sectional multicenter study, 154 pALS and 211 caregivers were recruited (July 2021-November 2022). Structured interviews explored information received, care priorities, research expectations and satisfaction. Answers to the interview were compared between patients and caregivers and between different patients' subgroups with the chi-square or Fisher's exact test. The scores of QoL questionnaires were compared between satisfied and unsatisfied patients (ALSAQ-40) and caregivers (SF-36) with the Wilcoxon-Mann-Whitney test. Patients prioritized finding a cure (95%) and overcoming disease-related limitations (72%) over safe and tolerable drugs (55%), similarly to caregivers. Research on psychological and emotional support was rated more important by caregivers (70%) than patients (49%). QoL was higher among satisfied patients, with better ALSAQ-40 scores in mobility, daily activities, communication and emotional domains. Caregivers needing urgent psychological support were fewer among the satisfied (35%) than the not satisfied (50%), and SF-36 mental health scores were also higher in satisfied caregivers. Incorporating both pALS and caregiver perspectives into clinical practice and research planning may enhance patient- and family-centered care, improve QoL, and better align healthcare research and resources with societal needs.",
-      "journal": "European neurology",
-      "authors": [
-        "Bianchi E",
-        "Beghi E",
-        "Carlino A",
-        "Cerri F",
-        "Lunetta C",
-        "Vitelli E",
-        "Al-Chalabi A",
-        "Leone MA",
-        "Pupillo E"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Multicenter Study"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138119/"
-    },
-    {
-      "id": "pmid-43126131",
-      "pmid": "43126131",
-      "doi": "10.1016/j.neuron.2026.11.002",
-      "title": "TDP43 dysfunction and mitochondrial ATAD3A loss form a neurodegenerative feedback loop in amyotrophic lateral sclerosis.",
-      "abstract": "TDP43 pathology and mitochondrial dysfunction are hallmarks of amyotrophic lateral sclerosis (ALS), but their mechanistic relationship remains unclear. Here, we uncover a noncanonical feedback loop between TDP43 and mitochondrial protein ATPase family AAA domain-containing 3A (ATAD3A), which drives mitochondrial dysfunction and neuroinflammation in ALS, leading to neuronal death. Pathological TDP43 accumulation destabilizes ATAD3A mRNA, reducing ATAD3A and causing mitochondrial disruption and mitochondrial DNA release. This intensifies TDP43 aggregation and activates the cGAS-STING signaling, escalating neuronal death. We report reduced ATAD3A in human ALS motor neurons and demonstrate that ATAD3A deficiency in neurons accelerates TDP43 cytoplasmic accumulation and ALS-like symptoms in mice. Restoring ATAD3A in ALS mice alleviates TDP43 pathology, neuroinflammation, neurodegeneration, and motor deficits, and restoring ATAD3A in human iPSC-derived motor neurons with TARDBP mutations enhances their function. Thus, we identify an ATAD3A-TDP43 axis as a promising therapeutic target in ALS.",
-      "journal": "Neuron",
-      "authors": [
-        "Wang R",
-        "Barone C",
-        "Cooke S",
-        "Hu D",
-        "Wang EJ",
-        "Wang Q",
-        "Xu R",
-        "Sun X",
-        "Ferreira RS",
-        "Li Q",
-        "Miranda HC",
-        "Surewicz WK",
-        "Barmada SJ",
-        "Pieper AA",
-        "Qi X"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126131/"
-    },
-    {
-      "id": "pmid-42581651",
-      "pmid": "42581651",
-      "doi": "10.1093/aje/kwag189",
-      "title": "The Selenium and Vitamin E Cancer Prevention Trial (SELECT): a secondary, post-intervention analysis on potential excess chronic disease incidence induced by selenium administration.",
-      "abstract": "The potential for trace amounts of selenium supplements to prevent prostate cancer and other neoplasms was studied in the Selenium and Vitamin E Prevention Trial, a randomized trial conducted in North America for 7-12 years. A total of 34 887 eligible men aged 55 or older were assigned to take either 200 μg selenium from L-selenomethionine, 400 IU vitamin E, both selenium and vitamin E, or placebo. The trial was stopped for futility and concerns about adverse effects. Subsequently, we used incidence and mortality data from Medicare through 2019 and the National Death Index through 2024 to investigate the extent to which selenium administration was associated with increased long-term risk of cancer and neurodegenerative disease, during 341 697 person-years of follow-up. Lung cancer showed little increased risk. Associations were near null for leukemia, non-Hodgkin lymphoma, and Parkinson's disease, and there was a lower risk for melanoma and colorectal cancer. In contrast, we found a higher risk for Hodgkin lymphoma, multiple myeloma, and amyotrophic lateral sclerosis, which has been associated with selenium overexposure in some nonexperimental studies. Though these latter associations were based on few cases, they were consistent with findings from a range of other studies, possibly indicating long-term adverse effects of this organic selenium compound (registration no. NCT00006392).",
-      "journal": "American journal of epidemiology",
-      "authors": [
-        "Vinceti M",
-        "Till C",
-        "Goodman PJ",
-        "Filippini T",
-        "Rothman KJ",
-        "Thompson IM"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42581651/"
-    },
-    {
-      "id": "pmid-43138139",
-      "pmid": "43138139",
-      "doi": "10.1159/000550424",
-      "title": "Utility of Simple Speech Measures in Amyotrophic Lateral Sclerosis Assessment: Focus on Alternating Motion Rate as a Screening Tool.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disorder characterized by progressive degeneration of motor neurons. Early detection of bulbar symptoms is crucial for timely diagnosis and intervention; however, variability in symptom progression complicates clinical assessment. This retrospective observational study aimed to classify patients with ALS into three groups - spinal onset, spinal onset with bulbar involvement, and bulbar onset - and to identify speech evaluation metrics that effectively differentiate these groups. Data from 68 patients with ALS were retrospectively analyzed. Speech samples were collected and evaluated for alternating motion rate (AMR), maximum phonation time (MPT), nasality, maximum tongue pressure (MTP), speech rate, and speech intelligibility. Group comparisons and receiver operating characteristic (ROC) curve analyses were conducted to assess discriminatory ability. AMR significantly differed among the three groups, with the spinal-onset group demonstrating the highest rates and the bulbar-onset group showing the lowest rates. ROC analysis indicated that AMR exhibited excellent discriminatory power, particularly in distinguishing spinal-from bulbar-onset ALS. Significant differences were also observed in MTP, nasality, speech rate, and speech intelligibility, although some metrics were less effective in differentiating the intermediate group. No significant group differences were found in MPT. These findings suggest that the AMR is a sensitive and easily administered measure for detecting bulbar symptoms and distinguishing ALS subtypes. The intermediate characteristics observed in the spinal-onset with bulbar involvement group support this classification as a distinct clinical phenotype. Combining AMR with secondary measures such as MTP, nasality, speech rate, and speech intelligibility may enhance early detection of bulbar symptoms and improve clinical decision-making.",
-      "journal": "Folia phoniatrica et logopaedica : official organ of the International Association of Logopedics and Phoniatrics (IALP)",
-      "authors": [
-        "Tsujisawa Y",
-        "Takahashi-Iwata I",
-        "Yabe I",
-        "Mukaino M",
-        "Shibamoto I"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Observational Study"
-      ],
-      "publishedAt": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138139/"
+      "publishedAt": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176389/"
     }
   ]
 }
