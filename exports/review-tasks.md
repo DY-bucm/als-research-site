@@ -8,6 +8,16 @@
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
+- [ ] [疑似误收] 待复核翻译：Hydrogel-Based Flexible Neural Interfaces for Brain–Computer Interfaces and Neurorehabilitation: A Review (epmc-PMC-PMC13857312)
+  - https://europepmc.org/article/PMC/PMC13857312
+- [ ] [疑似误收] 待复核翻译：Measuring the brain proteome: a review of quantitative neuroproteomics (epmc-PMC-PMC13856857)
+  - https://europepmc.org/article/PMC/PMC13856857
+- [ ] [疑似误收] 待复核翻译：HERVs as viral organelles of the genome: endosymbiosis dysregulation in autoimmunity, neurodegeneration, and cancer (epmc-PMC-PMC13856825)
+  - https://europepmc.org/article/PMC/PMC13856825
+- [ ] [疑似误收] [高优先级] Effects of probiotic supplementation on inflammation and gut–brain axis-related neurological, cognitive, and mental health outcomes: a systematic review of 随机 controlled trials (epmc-PMC-PMC13856300)
+  - https://europepmc.org/article/PMC/PMC13856300
+- [ ] [疑似误收] 待复核翻译：Profilin 1 regulates the endoplasmic reticulum through distinct actin-dependent and innate immune signaling mechanisms (epmc-PPR-PPR1391236)
+  - https://doi.org/10.64898/2026.12.10.773009
 - [ ] Mesenchymal 干细胞-Based Therapies for 肌萎缩侧索硬化症: Molecular Mechanisms to Clinical Translation. (pmid-43170924)
   - https://pubmed.ncbi.nlm.nih.gov/43170924/
 - [ ] [疑似误收] 待复核翻译：Ion channel–scaffold transcript imbalance in human cortical TDP-43 proteinopathy (epmc-PPR-PPR1390707)
@@ -22,10 +32,6 @@
   - https://pubmed.ncbi.nlm.nih.gov/43166386/
 - [ ] Base editing rescues a hereditary 运动神经元病 in mouse and patient-derived iPSC organoid models. (pmid-42740795)
   - https://pubmed.ncbi.nlm.nih.gov/42740795/
-- [ ] [疑似误收] 待复核翻译：The breakthroughs in genomic medicine (epmc-PMC-PMC13848104)
-  - https://europepmc.org/article/PMC/PMC13848104
-- [ ] [疑似误收] 待复核翻译：Biomass-derived carbon quantum dots: emerging advances in metal ion sensing (epmc-PMC-PMC13850144)
-  - https://europepmc.org/article/PMC/PMC13850144
 - [ ] Neuroimmune mechanisms and therapeutic opportunities in 肌萎缩侧索硬化症 (epmc-PMC-PMC13845589)
   - https://europepmc.org/article/PMC/PMC13845589
 - [ ] [疑似误收] 待复核翻译：Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease (epmc-PMC-PMC13846506)
@@ -34,8 +40,6 @@
   - https://europepmc.org/article/PMC/PMC13845697
 - [ ] [疑似误收] 待复核翻译：Clinical positioning of risdiplam in spinal muscular atrophy: a narrative review (epmc-PMC-PMC13845727)
   - https://europepmc.org/article/PMC/PMC13845727
-- [ ] [疑似误收] 待复核翻译：From In Silico to In Vitro: Modelling a Direct Current Stimulation System for Motoneuron Cultures (epmc-PPR-PPR1390065)
-  - https://doi.org/10.64898/2026.12.08.771979
 - [ ] TDP-43 is the main protein pathology underlying the p.Pro563Leu variant in the ARPP21 gene in two Spanish patients with 肌萎缩侧索硬化症. (pmid-43161255)
   - https://pubmed.ncbi.nlm.nih.gov/43161255/
 - [ ] [高优先级] APOE ε4-associated systemic immune endophenotype in 肌萎缩侧索硬化症: a longitudinal proteomic 生物标志物 study. (pmid-43159808)
@@ -46,8 +50,6 @@
   - https://pubmed.ncbi.nlm.nih.gov/43158879/
 - [ ] Genotype-associated heterogeneity of brain glucose metabolism in 肌萎缩侧索硬化症: A multimodal 18 F-FDG PET study. (pmid-43158861)
   - https://pubmed.ncbi.nlm.nih.gov/43158861/
-- [ ] [疑似误收] 待复核翻译：The C9orf72-SMCR8 complex acts as a RAB5 GAP to coordinate endosomal maturation and restrain small extracellular vesicle release (epmc-PPR-PPR1390275)
-  - https://doi.org/10.64898/2026.12.08.771807
 - [ ] [高优先级] 待复核翻译：Resiliency Intervention for Patients With ALS and Their Care-Partners (trial-NCT06968468)
   - https://clinicaltrials.gov/study/NCT06968468
 - [ ] [高优先级] 待复核翻译：Healey ALS MyMatch Common Screening Protocol (trial-NCT07400393)
