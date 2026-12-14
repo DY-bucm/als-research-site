@@ -1,14 +1,33 @@
 {
-  "updatedAt": "2026-12-13T09:38:37.484Z",
+  "updatedAt": "2026-12-14T09:58:19.372Z",
   "period": {
     "days": 10,
-    "from": "2026-12-04",
-    "to": "2026-12-13"
+    "from": "2026-12-05",
+    "to": "2026-12-14"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 36,
+  "count": 30,
   "articles": [
+    {
+      "id": "pmid-43180131",
+      "pmid": "43180131",
+      "doi": "10.1016/j.neuroscience.2026.12.018",
+      "title": "Stage-dependent AQP4 alterations in the perineuronal compartment in amyotrophic lateral sclerosis and spinal muscular atrophy mouse models.",
+      "abstract": "The glymphatic system is a fluid transport and waste clearance pathway in the central nervous system in which aquaporin-4 (AQP4)plays a key role. Although AQP4 has been extensively studied invascular compartment, its potential involvement around motor neurons (MNs) in motor neuron diseases (MNDs) remains poorly understood. We performed a morphological analysis of AQP4immunoreactivityand localization in the lumbar spinal cord of two experimental MND models: the adult-onset SOD1 G93A model of amyotrophic lateral sclerosis (ALS) and the early-onset delta7 SMA model of spinal muscular atrophy (SMA). AQP4 immunofluorescence was assessed at three disease stages, quantifying total signal intensity, spatial distribution in relation to MNs, and perineuronal localization.Compared withwild-type (WT) controls, SOD1 G93A mice showeda significantincrease in total AQP4immunoreactivityat late symptomatic stage.Mean total AQP4 immunoreactivityin SOD1 G93A micewas higher at the early symptomatic than at pre-symptomatic stageand then partially decreased at the late symptomatic stage. In SMA model, AQP4 showeda similar but less pronounced descriptive profile of group means, with a higher mean at early symptomatic stageandlower AQP4 immunoreactivitythan WT at pre-symptomatic and late symptomatic stages. In both models, AQP4 signal was enriched proximal to MNs compared with more distal regions. Additional analyses in ALS revealedperineuronal AQP4 signal enrichment relative to WT at early and late symptomatic stages.These findings highlight the perineuronal compartment as a site of AQP4 alterations in ALS and SMA mouse models, where localized enrichment can occur without significant increase in whole-field immunoreactivity.",
+      "journal": "Neuroscience",
+      "authors": [
+        "Pacca P",
+        "Tuninetti A",
+        "Vercelli A",
+        "Boido M"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180131/"
+    },
     {
       "id": "pmid-43170924",
       "pmid": "43170924",
@@ -85,7 +104,8 @@
         "Kirmani S"
       ],
       "publicationTypes": [
-        "Journal Article"
+        "Journal Article",
+        "Case Reports"
       ],
       "publishedAt": "2026-12-10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172712/"
@@ -741,149 +761,6 @@
       ],
       "publishedAt": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143226/"
-    },
-    {
-      "id": "pmid-43138521",
-      "pmid": "43138521",
-      "doi": "10.1212/CPJ.0000000000200689",
-      "title": "A 2-Step Blood Neurofilament Algorithm for Biomarker-Supported Diagnosis of Amyotrophic Lateral Sclerosis.",
-      "abstract": "Timely diagnosis of amyotrophic lateral sclerosis (ALS) remains challenging because criteria rely on evolving clinical signs. Although CSF neurofilament (NF) analysis supports diagnosis, it requires a lumbar puncture (LP). We evaluated whether a risk-stratified blood NF-based algorithm could decrease the number of LPs in the event of biomarker-supported clinical diagnosis of ALS. We analyzed blood samples from 178 individuals with suspected motor neuron disease (110 confirmed ALS and 68 ALS mimics) and 47 neurologically relevant controls. Samples originated from a prospectively collected biobank collection at our tertiary care center. Blood neurofilament light chain (NfL, Lumipulse) and phosphorylated neurofilament heavy chain ([pNfH], Euroimmun) were retrospectively measured. We compared binary cutoff and 2-cutoff models based on preset sensitivity and specificity and developed a 2-step blood-based algorithm involving initial risk stratification based on NfL, followed by reflex pNfH testing for indeterminate cases. Primary endpoints included accuracy, positive/negative predictive value (PPV/NPV), and proportion of individuals for whom CSF testing could be avoided. NfL discriminated ALS from controls with an AUC of 0.914 (95% CI 0.875-0.952), outperforming pNfH (AUC of 0.835 (95% CI 0.780-0.889); P DeLong = 0.004). At a high-sensitivity (90%) threshold, NfL excluded ALS in 81.7% of controls (NPV 89.5%) and saved 46.7% of LPs, whereas pNfH ruled-out 42.6% (NPV 81.7%) and saved 26.7% of LPs. At a high-specificity (90%) threshold, NfL ruled-in 81.8% of ALS cases (PPV 88.2%) and reduced 45.3% of LPs, while pNfH ruled in 63.6% (PPV 85.4%) and reduced LPs in 36.4%. A 2-cutoff model increased LP avoidance (NfL: up to 92.0%; pNfH: up to 63.1%) while maintaining a high blood-based accuracy (NfL: 88.9%; pNfH: 83.8%). A 2-step algorithm using NfL with reflex pNfH achieved blood-based accuracies of 88.9%-93.2% and reduced LPs by 59.1%-96.4% across different thresholds. A 2-step, blood neurofilament-based algorithm provides high diagnostic accuracy and substantially reduces the number of LPs in the event of biomarker-supported clinical diagnosis of ALS. External validation could establish this scalable, minimally invasive workflow as a frontline biomarker strategy in routine ALS diagnosis. This study provides Class II evidence that a 2-step blood neurofilament level measurement accurately distinguishes patients with ALS from those with other neurologic disorders.",
-      "journal": "Neurology. Clinical practice",
-      "authors": [
-        "Dubin J",
-        "De Vocht J",
-        "De Schaepdryver M",
-        "Van Damme P",
-        "Poesen K"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138521/"
-    },
-    {
-      "id": "pmid-43140270",
-      "pmid": "43140270",
-      "doi": "10.1002/mus.70474",
-      "title": "Behavior on the Amyotrophic Lateral Sclerosis-Frontotemporal Dementia Spectrum.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative condition and can co-occur with frontotemporal dementia (FTD), known as the ALS-FTD spectrum. In ALS, behavioral symptoms and features are common, range from mild to severe (ALS-FTD), and are captured by various measures and diagnostic criteria. Apathy is the most widely reported behavioral symptom, but others (disinhibition, loss of sympathy or empathy, rigidity, hyperorality or altered food preferences, as well as psychosis and loss of insight) are also reported at varying prevalences. Several measures exist to capture behavioral symptoms, but these differ in terms of what is measured (e.g., which behaviors, presence vs. absence, frequency vs. severity, time period covered), how they are measured (e.g., interview vs. questionnaire, quantitative vs. qualitative), and who reports them (e.g., close-other, self, clinician). There are multiple factors that might influence the assessment and interpretation of behavioral features. Biological understanding and diagnostic labeling of behavior are commonplace, with an emphasis on pathologizing behavior. However, psychological, social and cultural drivers of behavior across the lifespan are important to consider, as they can influence why someone might behave in a certain way as well as how others may perceive these behaviors. Consideration towards these non-biological factors can provide a person-centered and contextual interpretation of behavior across the ALS-FTD spectrum. This review describes commonly reported behavioral symptoms and how they are measured in ALS. Recommendations to help conceptualize behavioral presentations in the context of psychological, cultural, and social factors are provided.",
-      "journal": "Muscle & nerve",
-      "authors": [
-        "McHutchison C",
-        "Radakovic R"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140270/"
-    },
-    {
-      "id": "pmid-43136203",
-      "pmid": "43136203",
-      "doi": "10.5603/pjnns.114545",
-      "title": "Brait-Fahn-Schwarz disease: review of the literature and potential new diagnostic criteria.",
-      "abstract": "Brait-Fahn-Schwarz disease (BFS) is a rare overlap syndrome in which Parkinson's disease (PD) is followed by amyotrophic lateral sclerosis (ALS). Key features include a good response to levodopa and the absence of clinically significant dementia in reported cases. In this review, we summarize current knowledge of BFS and analyze all cases reported in the literature, with the aim of proposing provisional diagnostic criteria to improve clinical recognition and diagnostic consistency. Overlap between ALS and parkinsonism has also been described in endemic regions such as Guam and the Kii Peninsula, where ALS-parkinsonism- dementia complex (ALS-PDC) is characterized by muscle atrophy, bulbar paralysis, dysarthria, dysphagia, progressive dementia, and parkinsonism. ALS-PDC is thought to be influenced by environmental factors. In contrast, BFS has been described in nonendemic populations in which PD precedes ALS without the dementia component typical of ALS-PDC. Although parkinsonian features may be observed in up to 17% of patients with ALS, only a small proportion meet full diagnostic criteria for both ALS and PD. Establishing standardized diagnostic criteria for BFS is important for improving recognition, increasing clinical awareness, enhancing diagnostic accuracy, and facilitating appropriate treatment. However, the rarity of reported cases and limited longitudinal data remain important limitations in defining its full clinical spectrum. Further research is needed to validate the proposed diagnostic framework for BFS. Larger studies with longer follow-up are required to confirm the characteristic clinical and biological features described in BFS, assess how frequently they occur, and improve our understanding of disease progression.",
-      "journal": "Neurologia i neurochirurgia polska",
-      "authors": [
-        "Przewodowski W",
-        "Milanowski ŁM",
-        "Koziorowski D",
-        "Acewicz A",
-        "Oskarsson B",
-        "Roemer S",
-        "Wszolek ZK"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43136203/"
-    },
-    {
-      "id": "pmid-43139656",
-      "pmid": "43139656",
-      "doi": "10.1136/pn-2026-005501",
-      "title": "Camptocormia as the presenting motor manifestation of amyotrophic lateral sclerosis-frontotemporal dementia overlap syndrome.",
-      "abstract": "",
-      "journal": "Practical neurology",
-      "authors": [
-        "White LM",
-        "Athersmith J",
-        "Chhetri SK"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139656/"
-    },
-    {
-      "id": "pmid-43139831",
-      "pmid": "43139831",
-      "doi": "10.1038/s41593-026-02516-5",
-      "title": "Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD.",
-      "abstract": "TAR-DNA binding protein 43 (TDP-43) proteinopathies are neurodegenerative diseases, including amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), defined by the cytoplasmic accumulation of hyperphosphorylated TDP-43 aggregates. TDP-43 interacts with proteins involved in translation, but the pathogenic relevance of this is unclear. In this study, we found reduced TDP-43-translation protein interaction in spinal cord tissue from individuals with ALS and FTD and in cells expressing disease-associated TDP-43 mutations. Mice lacking the translation-related protein-binding motif (TBM) in endogenous TDP-43 (Tardbp ΔTBM/+ mice) developed progressive cognitive and motor deficits, neuronal loss and neuroinflammation in the brain and spinal cord. These changes were preceded by TDP-43 pathology, including cytoplasmic mislocalization, hyperphosphorylation and aggregation in neurons and glial cells. Tardbp ΔTBM/+ mice and human induced pluripotent stem cell (iPSC)-derived neurons showed transcriptomic programs characteristic of human TDP-43 proteinopathies, and, similarly, Tardbp ΔTBM/+ mice exhibited conserved disease-associated proteomic signatures. Our findings establish that disrupted interaction between TDP-43 and the translational machinery is sufficient to drive progressive TDP-43 proteinopathy.",
-      "journal": "Nature neuroscience",
-      "authors": [
-        "Gao J",
-        "Qin S",
-        "Tang F",
-        "Ding M",
-        "Xu J",
-        "Wang EJ",
-        "Li H",
-        "Shukla D",
-        "Vicuna L",
-        "Guerrero E",
-        "Deng L",
-        "Miyagi M",
-        "Liang J",
-        "Li PP",
-        "Wang X"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139831/"
-    },
-    {
-      "id": "pmid-43138533",
-      "pmid": "43138533",
-      "doi": "10.1212/WNL.0000000000218785",
-      "title": "Effects of Hormone Replacement Therapy on the Risk and Prognosis of Amyotrophic Lateral Sclerosis.",
-      "abstract": "Hormone replacement therapy (HT) has been suggested to protect against the development of amyotrophic lateral sclerosis (ALS) and improve survival after diagnosis of ALS, but evidence from large-scale studies is limited. To determine whether HT lowers or increases the risk of developing ALS, we investigated the magnitude and timing of associated ALS risk. In addition, we assessed whether previous HT improves survival among female patients with ALS. In the nationwide population-based matched case-control study, we used individual-level data linkage across health registers from 1995 to 2021 to identify female patients with first-time ALS. Each patient was matched 1:10 with individuals from the general population by age, sex, and diagnostic index date. We used conditional logistic regression to examine the relative risk of ALS associated with previous HT use. In the cohort analysis of patients with ALS, we used Cox regression to calculate short-term (1 year) and long-term (>1 year) mortality hazard ratios (HRs) after ALS diagnosis, comparing patients with ALS exposed to prediagnostic HT with those with ALS not receiving prediagnostic or postdiagnostic HT. Of the 2,170 female ALS cases and 21,710 controls, an increasing number of ALS cases were diagnosed during the study period, and the median age was 68 years (interquartile range: 60-75 years). A total of 510 cases (23.5%) and 4,830 controls (22.3%) received HT before ALS, yielding a matched odds ratio of 1.1 (95% CI 1.0-1.2) for ALS. No temporal association between HT and reduced ALS risk was found. Compared with patients with ALS who received prediagnostic HT (N = 510), patients with ALS without prediagnostic or postdiagnostic HT (N = 1,630) were followed for similar durations, with a median follow-up of 490 and 450 days, respectively. Short-term survival was 61.9% (95% CI 57.4-62.2) and 60.0% (95% CI 57.4-62.2) for patients with ALS with and without HT, respectively, resulting in a mortality HR of 0.9 (95% CI 0.8-1.1). Long-term survival was similar in patients with ALS with and without HT (mortality HR of 0.9; 95% CI 0.8-1.1). Previous HT did not protect against ALS development or improve survival among women diagnosed with ALS. The study was unable to determine whether HT initiated after diagnosis improves survival; thus, this warrants further investigation.",
-      "journal": "Neurology",
-      "authors": [
-        "Levison L",
-        "Andersen H"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138533/"
-    },
-    {
-      "id": "pmid-43138918",
-      "pmid": "43138918",
-      "doi": "10.1016/j.yexmp.2026.105112",
-      "title": "N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.",
-      "abstract": "N6-methyladenosine (m6A) is the most abundant internal modification on eukaryotic mRNA and plays a critical role in post-transcriptional regulation. Accumulating evidence has linked aberrant m6A to Alzheimer's disease, Parkinson's disease, Huntington's disease, and amyotrophic lateral sclerosis. This review summarizes how m6A contributes to these disorders through shared and disease-specific mechanisms. In AD, m6A is associated with amyloid-beta and tau pathology, neuroinflammation, and synaptic dysfunction, with functional evidence strongest for METTL3-STUB1-dependent tau clearance. In PD, m6A is implicated in ferroptosis and microglial activation and is associated with α-synuclein pathology. In HD, it modulates synaptic plasticity, promotes mutant huntingtin biogenesis, and is associated with splicing dysregulation involving TDP-43. In ALS, it maintains motor neuron homeostasis and regulates TDP-43 and FUS pathology. Despite progress, no m6A-based therapy has reached clinical trials. Challenges include pleiotropic functions, detection limitations, BBB delivery, and peripheral toxicity. Opportunities include m6A-related SNPs, antisense oligonucleotides, CRISPR editing, and brain-penetrant FTO inhibitors. The convergence of m6A dysregulation across diseases highlights broad therapeutic potential, though no m6A-targeted agent has yet been validated in neurodegenerative disease models, and hurdles remain.",
-      "journal": "Experimental and molecular pathology",
-      "authors": [
-        "Wang Z",
-        "Li K"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138918/"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T09:38:42.857Z",
+  "updatedAt": "2026-12-14T09:58:24.731Z",
   "summary": {
-    "totalItems": 40,
-    "issueCount": 50
+    "totalItems": 41,
+    "issueCount": 52
   },
   "sources": [
     {
@@ -76,6 +76,17 @@
       "relevanceFlag": "low",
       "priority": "medium",
       "url": "https://doi.org/10.64898/2026.12.10.773009"
+    },
+    {
+      "id": "epmc-MED-43173199",
+      "title": "TMEM259 alleles modulate respiratory syncytial virus infection and ER-stress-triggered apoptosis.",
+      "titleZh": "待复核翻译：TMEM259 alleles modulate respiratory syncytial virus infection and ER-stress-triggered apoptosis.",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.1038/s41467-026-79725-w"
     },
     {
       "id": "epmc-PPR-PPR1390707",
@@ -280,6 +291,17 @@
       "url": "https://doi.org/10.64898/2026.12.10.773009"
     },
     {
+      "id": "epmc-MED-43173199",
+      "title": "TMEM259 alleles modulate respiratory syncytial virus infection and ER-stress-triggered apoptosis.",
+      "titleZh": "待复核翻译：TMEM259 alleles modulate respiratory syncytial virus infection and ER-stress-triggered apoptosis.",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.1038/s41467-026-79725-w"
+    },
+    {
       "id": "epmc-PPR-PPR1390707",
       "title": "Ion channel–scaffold transcript imbalance in human cortical TDP-43 proteinopathy",
       "titleZh": "待复核翻译：Ion channel–scaffold transcript imbalance in human cortical TDP-43 proteinopathy",
@@ -348,6 +370,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43138521/"
     },
     {
+      "id": "pmid-42918320",
+      "title": "State transitions in amyotrophic lateral sclerosis: mechanistic convergence and biomarker-guided stratification.",
+      "titleZh": "State transitions in 肌萎缩侧索硬化症: mechanistic convergence and 生物标志物-guided stratification.",
+      "category": "治疗",
+      "evidenceLevel": "综述/荟萃分析",
+      "relevanceScore": 13,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42918320/"
+    },
+    {
+      "id": "pmid-42858780",
+      "title": "Partial convergence of alternative polyadenylation changes across ALS-Associated RNA-Binding proteins.",
+      "titleZh": "待复核翻译：Partial convergence of alternative polyadenylation changes across ALS-Associated RNA-Binding proteins.",
+      "category": "临床试验",
+      "evidenceLevel": "待人工判定",
+      "relevanceScore": 11,
+      "relevanceFlag": "high",
+      "priority": "high",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42858780/"
+    },
+    {
       "id": "epmc-PMC-PMC13856300",
       "title": "Effects of probiotic supplementation on inflammation and gut–brain axis-related neurological, cognitive, and mental health outcomes: a systematic review of randomized controlled trials",
       "titleZh": "Effects of probiotic supplementation on inflammation and gut–brain axis-related neurological, cognitive, and mental health outcomes: a systematic review of 随机 controlled trials",
@@ -390,28 +434,6 @@
       "relevanceFlag": "high",
       "priority": "high",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43159808/"
-    },
-    {
-      "id": "pmid-43159451",
-      "title": "Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of amyotrophic lateral sclerosis.",
-      "titleZh": "Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of 肌萎缩侧索硬化症.",
-      "category": "临床试验",
-      "evidenceLevel": "观察性临床研究",
-      "relevanceScore": 11,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43159451/"
-    },
-    {
-      "id": "pmid-43158879",
-      "title": "Axon initial segment architecture and vulnerability in amyotrophic lateral sclerosis.",
-      "titleZh": "Axon initial segment architecture and vulnerability in 肌萎缩侧索硬化症.",
-      "category": "临床试验",
-      "evidenceLevel": "综述/荟萃分析",
-      "relevanceScore": 17,
-      "relevanceFlag": "high",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158879/"
     },
     {
       "id": "trial-NCT06968468",
@@ -581,18 +603,18 @@
   ],
   "failedSources": [],
   "issueCounts": {
-    "疑似误收": 9,
+    "疑似误收": 10,
     "缺标识符": 8,
-    "缺摘要": 11,
+    "缺摘要": 12,
     "高优先级待复核": 22,
     "来源失败": 0
   },
   "reviewCounts": {
-    "待复核": 40
+    "待复核": 41
   },
   "relevanceCounts": {
     "high": 28,
     "medium": 3,
-    "low": 9
+    "low": 10
   }
 }

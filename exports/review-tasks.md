@@ -8,6 +8,12 @@
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
+- [ ] [高优先级] State transitions in 肌萎缩侧索硬化症: mechanistic convergence and 生物标志物-guided stratification. (pmid-42918320)
+  - https://pubmed.ncbi.nlm.nih.gov/42918320/
+- [ ] [高优先级] 待复核翻译：Partial convergence of alternative polyadenylation changes across ALS-Associated RNA-Binding proteins. (pmid-42858780)
+  - https://pubmed.ncbi.nlm.nih.gov/42858780/
+- [ ] Stage-dependent AQP4 alterations in the perineuronal compartment in 肌萎缩侧索硬化症 and spinal muscular atrophy mouse models. (pmid-43180131)
+  - https://pubmed.ncbi.nlm.nih.gov/43180131/
 - [ ] [疑似误收] 待复核翻译：Hydrogel-Based Flexible Neural Interfaces for Brain–Computer Interfaces and Neurorehabilitation: A Review (epmc-PMC-PMC13857312)
   - https://europepmc.org/article/PMC/PMC13857312
 - [ ] [疑似误收] 待复核翻译：Measuring the brain proteome: a review of quantitative neuroproteomics (epmc-PMC-PMC13856857)
@@ -20,6 +26,8 @@
   - https://doi.org/10.64898/2026.12.10.773009
 - [ ] Mesenchymal 干细胞-Based Therapies for 肌萎缩侧索硬化症: Molecular Mechanisms to Clinical Translation. (pmid-43170924)
   - https://pubmed.ncbi.nlm.nih.gov/43170924/
+- [ ] [疑似误收] 待复核翻译：TMEM259 alleles modulate respiratory syncytial virus infection and ER-stress-triggered apoptosis. (epmc-MED-43173199)
+  - https://doi.org/10.1038/s41467-026-79725-w
 - [ ] [疑似误收] 待复核翻译：Ion channel–scaffold transcript imbalance in human cortical TDP-43 proteinopathy (epmc-PPR-PPR1390707)
   - https://doi.org/10.21203/rs.3.rs-11909606/v1
 - [ ] [高优先级] 待复核翻译：Progressive spastic tetraplegia and axial hypotonia in a child with a novel homozygous SOD1 missense variant. (pmid-43172712)
@@ -44,12 +52,6 @@
   - https://pubmed.ncbi.nlm.nih.gov/43161255/
 - [ ] [高优先级] APOE ε4-associated systemic immune endophenotype in 肌萎缩侧索硬化症: a longitudinal proteomic 生物标志物 study. (pmid-43159808)
   - https://pubmed.ncbi.nlm.nih.gov/43159808/
-- [ ] [高优先级] Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of 肌萎缩侧索硬化症. (pmid-43159451)
-  - https://pubmed.ncbi.nlm.nih.gov/43159451/
-- [ ] [高优先级] Axon initial segment architecture and vulnerability in 肌萎缩侧索硬化症. (pmid-43158879)
-  - https://pubmed.ncbi.nlm.nih.gov/43158879/
-- [ ] Genotype-associated heterogeneity of brain glucose metabolism in 肌萎缩侧索硬化症: A multimodal 18 F-FDG PET study. (pmid-43158861)
-  - https://pubmed.ncbi.nlm.nih.gov/43158861/
 - [ ] [高优先级] 待复核翻译：Resiliency Intervention for Patients With ALS and Their Care-Partners (trial-NCT06968468)
   - https://clinicaltrials.gov/study/NCT06968468
 - [ ] [高优先级] 待复核翻译：Healey ALS MyMatch Common Screening Protocol (trial-NCT07400393)
