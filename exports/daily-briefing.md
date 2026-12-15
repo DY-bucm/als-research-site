@@ -1,36 +1,36 @@
 # ALS 每日简报
 
-更新时间：2026-12-14
+更新时间：2026-12-15
 
 1. **A 2-Step Blood Neurofilament Algorithm for 生物标志物-Supported Diagnosis of 肌萎缩侧索硬化症.**
    - 临床试验 / 观察性临床研究 / high
    - Timely diagnosis of amyotrophic lateral sclerosis (ALS) remains challenging because criteria rely on evolving clinical signs.
    - https://pubmed.ncbi.nlm.nih.gov/43138521/
-2. **State transitions in 肌萎缩侧索硬化症: mechanistic convergence and 生物标志物-guided stratification.**
-   - 治疗 / 综述/荟萃分析 / high
-   - Biological heterogeneity is a major obstacle to therapeutic development in amyotrophic lateral sclerosis (ALS).
-   - https://pubmed.ncbi.nlm.nih.gov/42918320/
-3. **待复核翻译：Partial convergence of alternative polyadenylation changes across ALS-Associated RNA-Binding proteins.**
-   - 临床试验 / 待人工判定 / high
-   - Alternative polyadenylation (APA) regulates transcript 3'-end architecture, stability, localization, and translation.
-   - https://pubmed.ncbi.nlm.nih.gov/42858780/
-4. **待复核翻译：Progressive spastic tetraplegia and axial hypotonia in a child with a novel homozygous SOD1 missense variant.**
-   - 临床试验 / 待人工判定 / high
-   - Progressive spastic tetraplegia and axial hypotonia (STAHP) is a neurodevelopmental disorder distinct from amyotrophic lateral sclerosis.
-   - https://pubmed.ncbi.nlm.nih.gov/43172712/
-5. **待复核翻译：A TDP-43 perturbation-derived splicing score discriminates ALS from controls and correlates with survival and TDP-43 pathology in postmortem spinal cord.**
+2. **线粒体l Dysfunction Precedes Decline in Respiratory Muscle Contractile Function in 肌萎缩侧索硬化症 Mice.**
    - 临床试验 / 观察性临床研究 / high
-   - Loss of nuclear TDP-43 function and consequent RNA splicing disruption are hallmarks of amyotrophic lateral sclerosis (ALS).
-   - https://pubmed.ncbi.nlm.nih.gov/43166555/
-6. **APOE ε4-associated systemic immune endophenotype in 肌萎缩侧索硬化症: a longitudinal proteomic 生物标志物 study.**
-   - 临床试验 / 观察性临床研究 / high
-   - Amyotrophic lateral sclerosis is clinically and biologically heterogeneous, yet genetic modifiers are typically evaluated only through their effect on clinical trajectories.
-   - https://pubmed.ncbi.nlm.nih.gov/43159808/
-7. **待复核翻译：Resiliency Intervention for Patients With ALS and Their Care-Partners**
+   - Amyotrophic Lateral Sclerosis (ALS) is a debilitating motor neuron degenerative disease characterized by progressive motor neuron loss and destruction of the neuromuscular junction (NMJ), eventually leading to muscle paralysis.
+   - https://pubmed.ncbi.nlm.nih.gov/43122568/
+3. **The TDP-43 pathological axis in 肌萎缩侧索硬化症 and age-related neurodegenerative proteinopathies: from protein modification to therapeutic targeting**
+   - 治疗 / 待人工判定 / high
+   - Europe PMC record found, but no abstract was available in the fetched metadata.
+   - https://europepmc.org/article/PMC/PMC13865813
+4. **A 临床试验 of Early Ventilation in 肌萎缩侧索硬化症 (EVENT ALS)**
    - 临床试验 / 临床试验注册 / high
    - Status: RECRUITING.
-   - https://clinicaltrials.gov/study/NCT06968468
-8. **待复核翻译：Healey ALS MyMatch Common Screening Protocol**
+   - https://clinicaltrials.gov/study/NCT07071935
+5. **TRIAL READY (临床试验 Readiness)**
+   - 临床试验 / 临床试验注册 / high
+   - Status: ACTIVE_NOT_RECRUITING.
+   - https://clinicaltrials.gov/study/NCT03912987
+6. **Breathing With 肌萎缩侧索硬化症**
    - 临床试验 / 临床试验注册 / high
    - Status: RECRUITING.
-   - https://clinicaltrials.gov/study/NCT07400393
+   - https://clinicaltrials.gov/study/NCT05819931
+7. **Intrathecal Autologous Adipose-derived Mesenchymal Stromal Cells for 肌萎缩侧索硬化症 (ALS)**
+   - 临床试验 / 临床试验注册 / high
+   - Status: ACTIVE_NOT_RECRUITING.
+   - https://clinicaltrials.gov/study/NCT03268603
+8. **待复核翻译：RAPA-501 Therapy of ALS Expanded Access Protocol**
+   - 临床试验 / 临床试验注册 / high
+   - Status: TEMPORARILY_NOT_AVAILABLE.
+   - https://clinicaltrials.gov/study/NCT06169176
