@@ -8,6 +8,14 @@
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
+- [ ] 待复核翻译：Role of Toll-like receptors and oral-gut-brain axis in neurodegenerative and neuropsychiatric disorders. (pmid-42383392)
+  - https://pubmed.ncbi.nlm.nih.gov/42383392/
+- [ ] [疑似误收] 待复核翻译：From preclinical promise to clinical benefit: Rethinking cell therapy trials for spinal cord injury. (pmid-43192546)
+  - https://pubmed.ncbi.nlm.nih.gov/43192546/
+- [ ] Can we change the natural history of 肌萎缩侧索硬化症? (pmid-43191359)
+  - https://pubmed.ncbi.nlm.nih.gov/43191359/
+- [ ] 待复核翻译：Shouting into the Void? Lessons from Public Comments on a Challenging ALS Drug Review. (pmid-43190489)
+  - https://pubmed.ncbi.nlm.nih.gov/43190489/
 - [ ] Structure and Function of Mitofusin 1 and Its Role in Neurodegenerative Diseases Through the Mediation of 线粒体-Associated Endoplasmic Reticulum Membranes. (pmid-43146390)
   - https://pubmed.ncbi.nlm.nih.gov/43146390/
 - [ ] [高优先级] 线粒体l Dysfunction Precedes Decline in Respiratory Muscle Contractile Function in 肌萎缩侧索硬化症 Mice. (pmid-43122568)
@@ -32,28 +40,24 @@
   - https://europepmc.org/article/PMC/PMC13866037
 - [ ] [高优先级] The TDP-43 pathological axis in 肌萎缩侧索硬化症 and age-related neurodegenerative proteinopathies: from protein modification to therapeutic targeting (epmc-PMC-PMC13865813)
   - https://europepmc.org/article/PMC/PMC13865813
-- [ ] Surface EMG Form-Factor Analysis as a Complementary 生物标志物 in 肌萎缩侧索硬化症. (pmid-43188780)
-  - https://pubmed.ncbi.nlm.nih.gov/43188780/
-- [ ] Upregulation of Damage-Associated Molecular Patterns (DAMP) Recognition Pathways in 肌萎缩侧索硬化症 Identified in the Cross-Study Transcriptomic Analysis. (pmid-43187875)
-  - https://pubmed.ncbi.nlm.nih.gov/43187875/
-- [ ] 待复核翻译：Ile35 residue of SOD1 plays a key role in aggregate formation and eye degeneration in a Drosophila model of ALS. (pmid-43186989)
-  - https://pubmed.ncbi.nlm.nih.gov/43186989/
-- [ ] 肌萎缩侧索硬化症 at the intersection of genetics, environment, and infection. (pmid-43186979)
-  - https://pubmed.ncbi.nlm.nih.gov/43186979/
+- [ ] [疑似误收] 待复核翻译：Individualised brain signatures in a FTLD clinical cohort: cognitive relevance and disease progression (epmc-PPR-PPR1393430)
+  - https://doi.org/10.64898/2026.12.14.26368977
+- [ ] [疑似误收] 待复核翻译：Skeletal Lead from the Leaded Petrol Era and Its Potential Role in Neurodegenerative Disease: Hypothesis and Research Agenda (epmc-PPR-PPR1392678)
+  - https://doi.org/10.20944/preprints202611.0877.v5
+- [ ] Surface EMG Form-Factor Analysis as a Complementary 生物标志物 in 肌萎缩侧索硬化症. (epmc-MED-43188780)
+  - https://doi.org/10.1002/mus.70487
+- [ ] Upregulation of Damage-Associated Molecular Patterns (DAMP) Recognition Pathways in 肌萎缩侧索硬化症 Identified in the Cross-Study Transcriptomic Analysis. (epmc-MED-43187875)
+  - https://doi.org/10.1007/s12035-026-06359-w
+- [ ] 待复核翻译：Ile35 residue of SOD1 plays a key role in aggregate formation and eye degeneration in a Drosophila model of ALS. (epmc-MED-43186989)
+  - https://doi.org/10.1016/j.bbadis.2026.168562
+- [ ] 肌萎缩侧索硬化症 at the intersection of genetics, environment, and infection. (epmc-MED-43186979)
+  - https://doi.org/10.1016/j.nbd.2026.107724
 - [ ] 待复核翻译：The EIF4EBP1/eIF4E cap-dependent translation axis is associated with autophagic blockade and HIF-1α/STAT3 dysregulation in SOD1-G93A ALS. (epmc-MED-43186733)
   - https://doi.org/10.1016/j.neuint.2026.106307
 - [ ] [疑似误收] 待复核翻译：Polyol and Sugar Osmolytes Modulate the Aggregation of the Intrinsically Disordered TDP43 Low-Complexity Domain. (epmc-MED-43186638)
   - https://doi.org/10.1021/acs.biochem.6c00633
 - [ ] Putaminal dopaminergic dysfunction in 肌萎缩侧索硬化症 shown by immunohistochemistry. (epmc-MED-43185958)
   - https://doi.org/10.1093/jnen/nlag128
-- [ ] [疑似误收] ALS/FTD-Associated UBQLN2 Mutation Impairs Homeostatic Clearance of mtDNA-Containing 线粒体 Prior to Neurodegenerative Pathology (epmc-PPR-PPR1392290)
-  - https://doi.org/10.64898/2026.12.11.773339
-- [ ] Restore Intestinal Vitamin D Receptor to Slow Down Progression of 肌萎缩侧索硬化症 (epmc-PPR-PPR1392284)
-  - https://doi.org/10.64898/2026.12.11.773342
-- [ ] [高优先级] Efficacy and safety of pegcetacoplan, a complement C3 inhibitor, in adults with 肌萎缩侧索硬化症 (MERIDIAN): a randomised, double-blind, placebo-controlled II 期 临床试验. (epmc-MED-43183117)
-  - https://doi.org/10.1080/21678421.2026.2769753
-- [ ] [疑似误收] 待复核翻译：TGF-β inhibition ameliorates reactive ALS astrocyte sub-states at single-cell resolution. (epmc-MED-43181567)
-  - https://doi.org/10.1038/s41418-026-01945-w
 - [ ] [高优先级] A 临床试验 of Early Ventilation in 肌萎缩侧索硬化症 (EVENT ALS) (trial-NCT07071935)
   - https://clinicaltrials.gov/study/NCT07071935
 - [ ] [高优先级] TRIAL READY (临床试验 Readiness) (trial-NCT03912987)
