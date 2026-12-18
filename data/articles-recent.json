@@ -1,14 +1,175 @@
 {
-  "updatedAt": "2026-12-16T09:49:28.611Z",
+  "updatedAt": "2026-12-18T01:27:50.422Z",
   "period": {
     "days": 10,
-    "from": "2026-12-07",
-    "to": "2026-12-16"
+    "from": "2026-12-09",
+    "to": "2026-12-18"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 42,
+  "count": 34,
   "articles": [
+    {
+      "id": "pmid-43199567",
+      "pmid": "43199567",
+      "doi": "10.1038/s41556-026-02150-0",
+      "title": "ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling.",
+      "abstract": "T-cell-restricted intracellular antigen 1 (TIA1) is a stress granule-associated RNA-binding protein genetically linked to the neurodegenerative diseases amyotrophic lateral sclerosis and frontotemporal dementia but how TIA1 dysfunction promotes disease remains unclear. Here we identify cyclic GMP-AMP synthase (cGAS) as a translational target of TIA1 and uncover a stress granule-independent mechanism linking RNA dysregulation to innate immune activation. TIA1 binds the 3' untranslated region of cGAS mRNA and represses its translation. The amyotrophic lateral sclerosis- and frontotemporal dementia-associated TIA1 P362L mutation disrupts this interaction, resulting in elevated cGAS translation and enhanced cGAS-STING signalling in macrophages and microglia. In the setting of TDP-43 proteinopathy, TIA1 P362L potentiates cGAS-STING activation, promotes microglial responses, increases TDP-43 pathology and accelerates neurodegeneration in vivo. These findings establish TIA1 as a post-transcriptional regulator of cGAS and identify defective translational control of innate immune signalling as a mechanism linking RNA-binding protein dysfunction to neurodegeneration.",
+      "journal": "Nature cell biology",
+      "authors": [
+        "Zhao XF",
+        "Tian X",
+        "Liu M",
+        "Chen H",
+        "Lu YN",
+        "Xiang Q",
+        "Guo J",
+        "Wang H",
+        "Wang H",
+        "Chen P",
+        "Wu S",
+        "Feng B",
+        "Mackenzie IRA",
+        "Wang J"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199567/"
+    },
+    {
+      "id": "pmid-43199176",
+      "pmid": "43199176",
+      "doi": "10.1136/jnnp-2026-340251",
+      "title": "Are you sure it is functional? Keep motor neuron disease on your radar: lessons from 12 patients.",
+      "abstract": "",
+      "journal": "Journal of neurology, neurosurgery, and psychiatry",
+      "authors": [
+        "Kurtis MM",
+        "Almarcha-Menargues ML",
+        "Horga A",
+        "Casajus A",
+        "Esteban-Perez J",
+        "Pareés I"
+      ],
+      "publicationTypes": [
+        "Letter"
+      ],
+      "publishedAt": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199176/"
+    },
+    {
+      "id": "pmid-43198098",
+      "pmid": "43198098",
+      "doi": "10.1088/1873-4030/aecf83",
+      "title": "Interpretable subject-level classification of neurodegenerative diseases using sparse MODWT-based spectral entropy features.",
+      "abstract": "We evaluated whether temporal variation in plantar force spectral entropy could distinguish each of three patient groups from healthy controls in separate binary comparisons. We analyzed bilateral vertical ground reaction force recordings from 64 participants in the PhysioNet GaitNDD database, including 13 with amyotrophic lateral sclerosis (ALS), 20 with Huntington's disease (HD), 15 with Parkinson's disease (PD) and 16 healthy controls. We extracted 16 spectral entropy descriptors from four subbands of the maximal overlap discrete wavelet transform. Within each outer leave-one-subject-out fold, inner subject-wise validation selected the neighborhood component analysis regularization parameter and the number of descriptors. We averaged linear support vector machine scores across segments to classify each held-out participant. The median numbers of descriptors retained per outer fold were two for ALS, three for HD and two for PD. Accuracy was 93.1% for ALS (27/29, 95% confidence interval [CI] 78.0-98.1%), 91.7% for HD (33/36, 95% CI 78.2-97.1%) and 90.3% for PD (28/31, 95% CI 75.1-96.7%). The corresponding areas under the receiver operating characteristic curve (AUCs) were 0.942 (95% CI 0.813-1.000), 0.975 (95% CI 0.909-1.000) and 0.967 (95% CI 0.888-1.000). In every fold that retained the within-segment standard deviation of spectral entropy in the 1.56-3.13 Hz subband, higher values of this descriptor increased the score for the patient class, holding the other descriptors constant. For HD, the entropy model achieved a higher AUC than both the stride-timing model and the model based on age, sex and gait speed. For PD, only the stride-timing comparison favored the entropy model. For ALS, both paired AUC differences were inconclusive. These findings support independent evaluation of plantar force spectral entropy, particularly in HD.",
+      "journal": "Medical engineering & physics",
+      "authors": [
+        "Yildiz A",
+        "Zan H"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198098/"
+    },
+    {
+      "id": "pmid-43199302",
+      "pmid": "43199302",
+      "doi": "10.1016/j.molmed.2026.11.008",
+      "title": "Roles for TDP-43 oxidation and PP1-GADD34 in ALS/FTD.",
+      "abstract": "Recent research has highlighted TAR DNA-binding protein 43 (TDP-43)'s oxidation by mitochondrial oxidative phosphorylation and its dynamic crosstalk with protein phosphatase 1 (PP1) and its cofactor GADD34. Importantly, this pathway may become misregulated in TDP-43-associated diseases such as amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD). In this forum, we discuss this mechanistic crosstalk and potential therapeutic angles for neurodegeneration.",
+      "journal": "Trends in molecular medicine",
+      "authors": [
+        "Ball HE",
+        "Wong YC"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199302/"
+    },
+    {
+      "id": "pmid-43198980",
+      "pmid": "43198980",
+      "doi": "10.1183/16000617.0235-2026",
+      "title": "Sex differences in ventilatory support across acute and chronic settings: a scoping review.",
+      "abstract": "Sex-related differences in the delivery and outcomes of ventilatory support and positive airway pressure (PAP) have been increasingly recognised, but evidence remains limited across acute and chronic settings. This scoping review mapped the available evidence on sex differences in acute ventilatory support, home mechanical ventilation (HMV) and PAP therapy for sleep disordered breathing (SDB). A scoping review was conducted following PRISMA-ScR guidelines. Three databases were searched on 29 April 2026. Eligible studies included adults receiving ventilatory support or PAP in acute or chronic settings that reported sex-stratified data or analyses of sex differences. Of 7936 records identified, 108 studies met the inclusion criteria, including 22 in acute respiratory failure, 14 in HMV and 72 in PAP for SDB. Evidence on prescription rates and ventilator settings was limited. In acute care, women were generally less likely to receive invasive mechanical ventilation and, in acute respiratory distress syndrome, received less lung-protective ventilation. In chronic HMV, men were more frequently prescribed ventilatory support, particularly for amyotrophic lateral sclerosis and obesity-hypoventilation syndrome. Findings regarding adherence, treatment effectiveness and mortality were inconsistent across HMV and PAP studies. Although PAP improved symptoms and clinical outcomes in both sexes, sex-specific differences in adherence and long-term outcomes varied substantially between studies. Sex appears to influence access to ventilatory support, ventilatory management and clinical outcomes. However, the evidence is heterogeneous and rarely reports prespecified sex-specific outcomes, limiting firm conclusions. Prospective studies designed to evaluate sex differences are needed to support equitable respiratory care.",
+      "journal": "European respiratory review : an official journal of the European Respiratory Society",
+      "authors": [
+        "Machado A",
+        "Jiménez-Gómez M",
+        "Cai J",
+        "Cysneiros A",
+        "Testelmans D",
+        "Schwarz EI",
+        "Duiverman M",
+        "Ribeiro C"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Comment"
+      ],
+      "publishedAt": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198980/"
+    },
+    {
+      "id": "pmid-43199574",
+      "pmid": "43199574",
+      "doi": "10.1038/s41586-026-11394-7",
+      "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing.",
+      "abstract": "TDP-43 proteinopathy is a hallmark of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) 1 . It is also common in Alzheimer's disease (AD) and limbic-predominant age-related TDP-43 encephalopathy (LATE) 2,3 , but its functional consequences are unclear. Here we show that TDP-43 pathology in AD is broadly associated with splicing abnormalities. We define a conserved TDP-43-dependent splicing signature in AD that includes AD-relevant mis-spliced mRNAs such as amyloid precursor protein (APP). TDP-43 drives the formation of elongated APP isoforms across ALS and FTD with TDP-43 proteinopathy (ALS/FTD-TDP) and AD, providing a mechanism for the long-standing observation of APP isoform dysregulation 4 . APP isoform imbalance correlates with and partially mediates the association between TDP-43 pathology and amyloid-β burden and is spatially associated with phosphorylated TDP-43 (pTDP-43) and mis-spliced STMN2 in LATE hippocampus. Our findings argue against a purely nuclear loss-of-function mechanism 5,6 and indicate that mis-splicing is driven also by cytoplasmic TDP-43 gain of function that co-sequesters splicing-regulatory RNA-binding proteins. Accordingly, knockdown of TDP-43-associated RNA-binding proteins recapitulates disease-relevant splicing changes in AD, ALS/FTD-TDP, and some of these proteins colocalize with cytoplasmic pTDP-43 in neuropathological samples. Our findings establish cytoplasmic TDP-43-driven splicing dysfunction as a key component of neurodegeneration, define disease-relevant mis-spliced mRNAs in AD, and unite AD, ALS and FTD-TDP through a shared mechanism of splicing factor sequestration.",
+      "journal": "Nature",
+      "authors": [
+        "van Zuiden W",
+        "Meimoun T",
+        "Bar C",
+        "Siany A",
+        "Abarbanel B",
+        "Moshe L",
+        "Yacovzada NS",
+        "Amzallag E",
+        "Rajkovic A",
+        "Alyagor L",
+        "Weizman E",
+        "Neumann M",
+        "Smith C",
+        "McDade K",
+        "Strange A",
+        "Kazu RS",
+        "Weinreich M",
+        "Buchman AS",
+        "Wang Y",
+        "Bennett DA",
+        "Zhao B",
+        "Jiang L",
+        "Bi J",
+        "Snyder MP",
+        "Morderer D",
+        "Garcia Morato J",
+        "Rossoll W",
+        "Reeves MM",
+        "Dickson DW",
+        "Prudencio M",
+        "Nelson PT",
+        "Glass JD",
+        "Trautwig AN",
+        "Chung M",
+        "McEachin ZT",
+        "Seyfried NT",
+        "Cooper-Knock J",
+        "Hornstein E"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199574/"
+    },
     {
       "id": "pmid-43191359",
       "pmid": "43191359",
@@ -640,382 +801,6 @@
       ],
       "publishedAt": "2026-12-09",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43161255/"
-    },
-    {
-      "id": "pmid-43153290",
-      "pmid": "43153290",
-      "doi": "10.1093/brain/awag399",
-      "title": "Advancing prevention in amyotrophic lateral sclerosis and frontotemporal dementia.",
-      "abstract": "",
-      "journal": "Brain : a journal of neurology",
-      "authors": [
-        "Thompson AG"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153290/"
-    },
-    {
-      "id": "pmid-42720086",
-      "pmid": "42720086",
-      "doi": "10.1093/brain/awag300",
-      "title": "Conceptualizing cognition and behaviour across amyotrophic lateral sclerosis and frontotemporal dementia.",
-      "abstract": "Cognitive and behavioural dysfunction in frontotemporal dementia (FTD) evolves along a clinical continuum from a clinically silent stage of disease, through a prodromal period, often referred to as mild cognitive impairment (MCI) and/or mild behavioural impairment (MBI), and into a clinically manifest stage recognized by the syndromes of behavioural variant FTD and primary progressive aphasia (PPA). Similar cognitive and behavioural manifestations of varying severity are also encountered in individuals with amyotrophic lateral sclerosis (ALS). Notwithstanding this phenotypic overlap as well as a degree of shared genetic risk and underlying pathology, the approach to phenotypic characterization and description meaningfully differs between the ALS and FTD communities. The problem is particularly evident within the ALS community when describing impairment in the prodromal versus clinically manifest disease stages. Pertinent considerations include the nature of cognitive and behavioural assessments, the nosology used to describe symptoms identified, including those encompassed by the terms 'behavioural' and 'neuropsychiatric', the operationalized criteria that define prodromal syndromes and clinically manifest disease, and the extent to which these criteria rely on longitudinal (versus cross-sectional) data. A multi-stakeholder workshop, held in London, Ontario (12-14 May 2025), brought together neurologists, psychiatrists, neuropsychologists, neuropathologists, neuroscientists and neurogeneticists studying ALS and FTD, to promote interdisciplinary dialogue and to define a research agenda that might be jointly tackled to address these critical issues. A new nosology for classifying frontotemporal-related behavioural and neuropsychiatric dysfunction, which could be used to support empirical evidence collection, is proposed alongside a list of cognitive, language, behavioural and neuropsychiatric symptoms to be considered in the evaluation of individuals with ALS. Research priorities for each of the ALS and FTD communities, as well as initiatives that should be undertaken jointly, are highlighted. The long-term goal is to harmonize approaches to phenotypic characterization, the nosology used to describe symptoms and the criteria used to define landmark stages along the clinical continua of the motor neuron and frontotemporal axes, irrespective of clinical stage.",
-      "journal": "Brain : a journal of neurology",
-      "authors": [
-        "Benatar M",
-        "Huey ED",
-        "Onyike CU",
-        "McHutchison C",
-        "Tartaglia MC",
-        "Barker MS",
-        "Abrahams S",
-        "De Vocht J",
-        "Rhodes E",
-        "Pijnenburg YA",
-        "Turner MR",
-        "van Damme P",
-        "Lee EB",
-        "Wuu J",
-        "Benussi A",
-        "Boeve BF",
-        "McMillan CT",
-        "Strong MJ"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42720086/"
-    },
-    {
-      "id": "pmid-43155290",
-      "pmid": "43155290",
-      "doi": "10.1038/s41684-026-01847-x",
-      "title": "Delineating sex-dependent and anatomic decline of motor functions in the SOD1G93A mouse model of amyotrophic lateral sclerosis.",
-      "abstract": "The transgenic SOD1G93A mouse model is the most widely used animal model of amyotrophic lateral sclerosis (ALS), a fatal disease of motor neuron degeneration. While genetic background influences onset and progression variability of motor dysfunction, the C57BL/6 background most reliably exhibits robust ALS phenotypes; thus, it is the most widely used strain in mechanistic studies. In this model, paresis begins in the hindlimbs and spreads rostrally to the forelimbs. Males experience earlier onset, greater disease severity and shorter survival than females. However, the influence of sex on patterns of declining motor function between forelimbs and hindlimbs as well as among distinct, spinal-innervated muscle groups within each limb are not fully understood. Here, to provide a higher-resolution framework of degenerating motor function across the body, we conducted more comprehensive, limb-dependent and independent measures of motor decline over the course of disease. Subsequently, we compared the timing and intensity of these features between sexes, and we consider to what extent these patterns are conserved in clinical observations from human patients with ALS. We found that male mice experienced earlier and less localized onset than females. We also report distinct motor features decline at different rates between sexes. Finally, mice showed differences in correlation between the decline of left- and right-side measures of the hindlimb. Consequently, our findings reinforce and refine the utility of the SOD1G93A mouse in modeling more highly resolved, sex-specific differences in the motor behavior of patients with ALS. This may better guide preclinical studies in stratifying patients by sex and anatomical site of onset.",
-      "journal": "Lab animal",
-      "authors": [
-        "Shelest O",
-        "Tindel I",
-        "Lauzon M",
-        "Dawson A",
-        "Ho R"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43155290/"
-    },
-    {
-      "id": "pmid-43152665",
-      "pmid": "43152665",
-      "doi": "10.1093/brain/awag318",
-      "title": "Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers.",
-      "abstract": "Treatment combining Riluzole and IFB-088 in bulbar Amyotrophic Lateral Sclerosis ((TRIALS); NCT05508074) was an international randomized, double-blind, placebo-controlled phase 2 study in patients with probable or definite bulbar-onset ALS on riluzole (100 mg/day) to test the safety and tolerability of icerguastat, a molecule targeting stress and proteostasis pathways implicated in ALS. Participants were randomized 2:1 to icerguastat (50 mg/day) or placebo for 6 months. Main inclusion criteria were symptom onset ≤18 months, slow vital capacity (sVC) >60%, and Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) score ≥36. Main exclusion criteria were non-progressing (<0.1) or fast-progressing (>1.2 point/month) disease and non-invasive ventilation or tracheotomy. Secondary outcomes included pharmacokinetics, plasma and urine biomarkers, and efficacy. Fifty-one patients were enrolled between December 2022 and January 2024, and 41 were available for 6-month analysis. At baseline, patients assigned to icerguastat showed lower ALSFRS-R scores, higher progression rate and higher plasma neurofilament light chain (NfL) levels, suggesting a less favourable disease profile. Seven deaths occurred during the study observation period, 5 among 34 patients assigned to icerguastat (14.7%) and 2 among 17 assigned to placebo (11.8%). Five deaths were attributed to ALS progression with respiratory failure or complication. Two icerguastat-treated patients experienced unexplained sudden deaths. No definitive cause of death was established. In one patient, concomitant amphotericin B, tramadol and escitalopram shortly before death represented a potential contributor to arrhythmic risk. These events remain an unresolved safety signal. Following the second death, additional cardiac monitoring was introduced, because a treatment-related risk could not be excluded. At least one adverse event was reported in 25/34 patients receiving icerguastat (73.5%) and 10/17 receiving placebo (58.8%), whereas the proportion of patients experiencing at least one serious adverse event was identical in both groups (23.5%; 8/34 versus 4/17). Gastrointestinal disorders were reported in 12/34 patients receiving icerguastat (35.3%) and 2/17 receiving placebo (11.8%), while the proportion of patients experiencing infections was slightly lower in the icerguastat arm (8/34; 23.5%) than in the placebo arm (5/17; 29.4%). As this trial was not powered to demonstrate clinical efficacy, analyses of secondary clinical outcomes were exploratory. The pre-specified intention-to-treat analysis of ALSFRS-R did not show statistically significant differences between groups. Post hoc analyses, prompted by baseline imbalance showed an isolated difference in respiratory subscore in the per-protocol population, which remains a hypothesis-generating observation that cannot establish a definite functional benefit. Exploratory biomarker analyses identified between-arm relative change of plasma TGF-β1, urinary p75 extracelllular domain (p75ECD)/creatinine and extracellular vesicle-associated DNAJC7. These findings provide a coherent exploratory pharmacodynamic profile that warrant confirmation in larger, adequately powered and prospectively monitored trials.",
-      "journal": "Brain : a journal of neurology",
-      "authors": [
-        "Attarian S",
-        "Bernard E",
-        "Corcia P",
-        "Boutoleau-Bretonnière C",
-        "Mandrioli J",
-        "Filosto M",
-        "Cintas P",
-        "Morino S",
-        "Dalla Bella E",
-        "Vizziello M",
-        "Grapperon AM",
-        "Padovani A",
-        "Tomè S",
-        "Salvi E",
-        "Cattaneo M",
-        "Marcuzzo S",
-        "Perico D",
-        "de Palma A",
-        "Mauri P",
-        "Leoni V",
-        "Guédat P",
-        "Miniou P",
-        "Abgueguen E",
-        "Lejeune B",
-        "Grouin JM",
-        "Visbecq A",
-        "Lauria G"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152665/"
-    },
-    {
-      "id": "pmid-42789481",
-      "pmid": "42789481",
-      "doi": "10.1093/brain/awag326",
-      "title": "Identity-by-descent to resolve reduced penetrance and advance gene discovery in neurodegenerative disease.",
-      "abstract": "Advances in sequencing technologies have transformed human genetics and accelerated disease gene discovery. Yet a causal mutation remains to be identified for many families with an inherited disease. Incomplete penetrance, genetic heterogeneity and limited family history can complicate the binary classification of familial and sporadic disease. These challenges are amplified in late-onset diseases such as amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), where obscured inheritance patterns limit gene discovery opportunities and can confound clinical risk assessment. We evaluated whether identity-by-descent (IBD) analysis can uncover cryptic relatedness and mitigate the impact of incomplete penetrance on disease gene mapping and clinical interpretation. Genome-wide IBD inference was performed in an integrated cross-continent cohort of 3524 individuals of European ancestry spanning the ALS-FTD neurodegenerative spectrum. IBD identified 793 pairs of 1st-6th degree relatives (siblings to second cousins once removed), of which 31.5% were previously unrecognized and 15.8% had differing clinical diagnoses. Among individuals recorded as 'sporadic', 5.5% of ALS and 15.9% of FTD were genetically related to another affected individual in the cohort, demonstrating that reduced penetrance masks a substantial proportion of heritable disease. Affected individuals with known ALS/FTD-associated genetic variants had balanced male-to-female ratios, irrespective of reported family history or IBD-inferred relatedness, whereas those without an identified disease-linked genetic variant retained the expected male predominance in ALS/FTD cohorts. IBD analysis identified multiple cross-continent founder networks for known ALS disease genes, including SOD1 and C9orf72, and created 73 new IBD-defined pedigrees from apparently unrelated probands, providing a framework for disease variant discovery in otherwise underpowered families. Using SOD1 mutation-positive families as a positive-control framework, we demonstrated that IBD-based pedigree expansion retained the known disease locus in distant relatives while reducing genome-wide candidate regions, supporting its application to unresolved ALS/FTD pedigrees. In an IBD-identified extended pedigree comprising five affected individuals, genome-wide variant filtering identified three rare variants within a chromosome 13q21.33 candidate locus shared IBD by four individuals and supported by multipoint linkage analysis. IBD-based detection of cryptic relatedness reveals genetic links between familial and apparent sporadic neurodegenerative disease, helping to resolve penetrance-related inheritance misclassification. By reconstructing extended pedigrees using IBD, this approach strengthens gene discovery and supports variant pathogenicity while providing clinicians with clearer context for inherited risk and genetic counselling.",
-      "journal": "Brain : a journal of neurology",
-      "authors": [
-        "Henden L",
-        "Chan Moi Fat S",
-        "Smith A",
-        "Li I",
-        "Nicholas TJ",
-        "Mrkela M",
-        "O'Shaughnessy D",
-        "Zussa Z",
-        "Grima N",
-        "McCann EP",
-        "Fifita JA",
-        "Topp SD",
-        "Iacoangeli A",
-        "Rowe DB",
-        "Nicholson GA",
-        "Dobson-Stone C",
-        "Kwok JB",
-        "Piguet O",
-        "Halliday GM",
-        "Troakes C",
-        "Al-Chalabi A",
-        "Shaw CE",
-        "Roxburgh RH",
-        "Kiernan MC",
-        "Pamphlett R",
-        "Liquet B",
-        "McRae AF",
-        "Lin T",
-        "Laing NG",
-        "Needham M",
-        "Schultz D",
-        "Mathers S",
-        "Vucic S",
-        "Henderson R",
-        "McCombe P",
-        "Henders A",
-        "Quinlan AR",
-        "Scotter EL",
-        "Smith BN",
-        "Blair IP",
-        "Williams KL",
-        "SALSA-SGC consortium"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42789481/"
-    },
-    {
-      "id": "pmid-43154077",
-      "pmid": "43154077",
-      "doi": "10.1016/j.biopha.2026.120087",
-      "title": "Investigation in the effects of the phytocannabinoid Δ 9 -THC in the form of a botanical drug extract against inflammatory events and protein aggregation in SOD1 G93A transgenic mice, an experimental model of amyotrophic lateral sclerosis.",
-      "abstract": "Cannabinoids afford neuroprotection in SOD1 G93A mice, an experimental model of ALS. Here, we used these mice to further explore such neuroprotective effects paying emphasis on the control of protein aggregation and neuroinflammation. SOD1 G93A mice developed a progressive motor deterioration associated with loss of Nissl-stained and ChAT-immunostained motor neurons, glial reactivity, pro-inflammatory signs, and protein aggregation in the spinal cord, and elevated expression of genes reflecting deterioration at muscle cells. The chronic treatment of these mice with Δ 9 -tetrahydrocannabinol (Δ 9 -THC) in the form of botanical drug substance (Δ 9 -THC-BDS) was strongly active against such neurological deterioration. In the spinal cord, this benefit was associated with a preservation of Nissl-stained and ChAT-immunostained spinal motor neurons, elimination of protein aggregates (presumably involving the autophagy flux) in these neurons, and attenuation in glial reactivity and proinflammatory markers, as well as with recovery towards basal values in the elevated expression of certain muscle genes. By contrast, a similar treatment with cannabidiol botanical drug substance (CBD-BDS) was not efficacious, whereas the mitochondria-targeted compound olesoxime exhibited lower activity than Δ 9 -THC-BDS, whereas their combination produced limited additional benefits. In conclusion, our results demonstrated that Δ 9 -THC-BDS was active against the progression of the pathological phenotype in SOD1 G93A mice displaying only few superior effects when combined with olesoxime. Δ 9 -THC-BDS effects for protein aggregate elimination may derive from the activation of CB 1 receptors, whereas its anti-inflammatory effects may involve the activation of CB 2 receptors whose expression has been found to be strongly elevated in activated astrocytes in the spinal cord of SOD1 G93A mice.",
-      "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
-      "authors": [
-        "Santos-García I",
-        "Rodríguez-Cueto C",
-        "Espejo-Porras F",
-        "Bassetti G",
-        "Hind W",
-        "de Lago E",
-        "Fernández-Ruiz J"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154077/"
-    },
-    {
-      "id": "pmid-43150867",
-      "pmid": "43150867",
-      "doi": "10.1093/brain/awag414",
-      "title": "Primary cilia in motor neuron diseases: amyotrophic lateral sclerosis and spinal muscular atrophy.",
-      "abstract": "Primary cilia are antenna-shaped, microtubule-built sensory projections that operate as critical signalling platforms throughout embryonic development and the maintenance of adult tissues. Pathogenic variants in a growing catalogue of ciliary genes give rise to more than thirty distinct conditions, collectively termed primary ciliopathies. Within the central nervous system, primary cilia orchestrate neuronal differentiation, migration, axonal outgrowth, synaptic and glial signalling, and adult neurogenesis. Here we focus on primary cilia in motor neuron diseases, with particular emphasis on amyotrophic lateral sclerosis (ALS) and spinal muscular atrophy (SMA), in which ciliary dysfunction has emerged as a converging cellular mechanism. In ALS, several risk genes (NEK1, C21ORF2/CFAP410 and C9ORF72) encode or influence basal-body or basal-body-associated proteins, and cultured patient motor neurons together with autopsy motor cortex specimens display reduced cilium frequency and length, with impaired Sonic Hedgehog signalling. In SMA, prenatal SMN deficiency drives translational dysregulation of ciliary transcripts, decreasing cilium density in vivo and cilium length in vitro, with downstream perturbations in Wnt signalling; these ciliary defects are reversed by risdiplam in vitro and, via transplacental delivery, in vivo. Spinocerebellar ataxia type 11, caused by frameshift mutations in TTBK2, provides an instructive parallel by linking a basal-body kinase essential for ciliogenesis to adult-onset cerebellar Purkinje cell degeneration. We frame these findings within an updated overview of ciliary architecture and signalling, briefly summarize the classical neurodevelopmental ciliopathies that have shaped the field, and discuss therapeutic perspectives for motor neuron diseases, including Sonic Hedgehog pathway modulation, HDAC6 inhibition, antisense oligonucleotide approaches directed at ciliary regulators, and modulation of the cilium-autophagy axis.",
-      "journal": "Brain : a journal of neurology",
-      "authors": [
-        "Corti S",
-        "Ottoboni L",
-        "Magni G",
-        "Rizzo F",
-        "Sironi F",
-        "Gagliardi D",
-        "Ratti A",
-        "Verde F",
-        "Ticozzi N",
-        "Comi G"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43150867/"
-    },
-    {
-      "id": "pmid-42698276",
-      "pmid": "42698276",
-      "doi": "10.1093/brain/awag297",
-      "title": "Progress towards a biotypic biomarker profile for amyotrophic lateral sclerosis-frontotemporal spectrum disorders.",
-      "abstract": "Determining the optimal timing of disease-modifying therapies for neurodegenerative disorders will necessitate identification of when the underlying pathobiological process becomes active, well in advance of the point at which clinical manifestations appear. Phenoconversion, the emergence of clinically manifest syndromes, may be preceded by years to decades of silent pathobiological activity that can only be mapped by an array of biomarkers. Amyotrophic lateral sclerosis (ALS) and frontotemporal dementias (FTD), traditionally identified as distinct clinical syndromes, are increasingly recognized to exist along a spectrum of clinical syndromes with shared genetic risk and underlying pathology. This clinicopathological spectrum is underpinned by cytoplasmic aggregation of TAR DNA-binding protein 43 (TDP-43) as the common neuropathological hallmark. In contrast, the majority of neuropathologically-defined frontotemporal lobar degeneration (FTLD) is associated with alterations in either TDP-43 metabolism (FTLD-TDP) or of the microtubule associated protein tau (FTLD-tau), with a smaller percentage associated with either autosomal dominant genetic mutations or impairments in the ubiquitin proteasome system. As the field of neurodegenerative disorders increasingly shifts towards the frameworks of a pathobiological definition of disease, there is a growing imperative to develop biomarkers that reflect the varied pathobiologies that underly these disorders, and to determine the sensitivity of such biomarkers to detect the presence of these pathobiologies before phenoconversion. To that end, an international workshop was convened in London, Canada in 2025 to review the evidence for existing or evolving biomarkers suitable for (i) the detection of either ALS or FTD pathobiology prior to phenoconversion and/or (ii) predict phenoconversion in at-risk individuals. Such biomarkers might be conceptualized as 'biotypic biomarkers', capturing their ability to describe an underlying pathophysiology whilst being agnostic to the emergent clinical manifestations. While currently no single biotypic marker can predict the emergence of ALS, FTD or their intersection, a multimodal approach to developing a biotypic biomarker profile holds promise for the detection of relevant pathobiological processes. The strength of such an approach would be augmented by also addressing issues of resiliency/susceptibility both in terms of genetic risk susceptibility profiles and developing sensitive biomarkers of genomic and cellular ageing. By including such non-traditional markers of disease, a more robust picture of not only the degenerative process but also of those factors that might potentially mitigate or drive a heightened probability of disease can be derived.",
-      "journal": "Brain : a journal of neurology",
-      "authors": [
-        "Strong MJ",
-        "Donison N",
-        "Al-Chalabi A",
-        "Boeve B",
-        "Finger EC",
-        "Holstege H",
-        "Huey ED",
-        "Lee EB",
-        "Marzi SJ",
-        "McHutchison C",
-        "McMillan CT",
-        "Otto M",
-        "Petrucelli L",
-        "Prudencio M",
-        "Simuni T",
-        "Tartaglia MC",
-        "Turner MR",
-        "Van Damme P",
-        "Wolk DA"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42698276/"
-    },
-    {
-      "id": "pmid-43021426",
-      "pmid": "43021426",
-      "doi": "10.1093/brain/awag400",
-      "title": "Reconciling cryptic relatedness to drive gene discovery in amyotrophic lateral sclerosis/frontotemporal dementia.",
-      "abstract": "This scientific commentary refers to ‘Identity-by-descent to resolve reduced penetrance and advance gene discovery in neurodegenerative disease’, by Henden et al . (https://doi.org/10.1093/brain/awag326).",
-      "journal": "Brain : a journal of neurology",
-      "authors": [
-        "Karra RD",
-        "Kaivola K"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43021426/"
-    },
-    {
-      "id": "pmid-43155131",
-      "pmid": "43155131",
-      "doi": "10.1038/s41593-026-02524-5",
-      "title": "Repeat-containing intron expression links R-loops to disease progression in amyotrophic lateral sclerosis.",
-      "abstract": "Microsatellite repeat expansion is an established cause of neurodegenerative disease, yet the role of repeat sequences embedded within introns remains unclear. Here we identify repeat-containing introns (RCIs) as a disease-relevant class of RNAs in amyotrophic lateral sclerosis (ALS). Integrating transcriptomic data from 828 human induced pluripotent stem cells differentiated into motor neurons (iPSC-MNs) and 1,256 postmortem brain and spinal cord samples from ALS cases and controls, we show that cumulative RCI burden associates with earlier symptom onset, whereas relative intronic output associates with faster disease progression. RCIs are enriched for R-loop-forming sequences in ALS, particularly at hexanucleotide repeats. We found that the RNA-binding protein SFPQ, but not TDP-43 or FUS, represses R-loop-containing RCIs in human motor neurons. We identify and validate SFPQ-responsive RCIs with prognostic relevance in peripheral blood mononuclear cell (PBMC) RNA sequencing data from patients with sporadic ALS and find that intron-derived plasma microRNAs originating from RCIs stratify patients with ALS by progression. Together, these findings define intronic repeat expression as a regulated and clinically informative layer of RNA dysregulation in ALS.",
-      "journal": "Nature neuroscience",
-      "authors": [
-        "Pal K",
-        "Tyzack G",
-        "Petrić Howe M",
-        "Abad-Yang N",
-        "Di Antonio M",
-        "Al-Chalabi A",
-        "Patani R"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43155131/"
-    },
-    {
-      "id": "pmid-43152635",
-      "pmid": "43152635",
-      "doi": "10.1128/jvi.01518-26",
-      "title": "TARDBP restricts PRRSV-2 replication by targeting the N protein for K63-linked ubiquitination and autophagic degradation.",
-      "abstract": "Porcine reproductive and respiratory syndrome virus 2 (PRRSV-2) is a major swine pathogen causing substantial economic losses worldwide. The PRRSV-2 N protein plays an essential role in viral replication, but the host restriction factors that regulate its stability and turnover remain poorly understood. Here, we identify TAR DNA-binding protein (TARDBP) as a host restriction factor that suppresses PRRSV-2 replication, as demonstrated by overexpression, knockdown, and CRISPR/Cas9-mediated knockout in the Marc-145 cell line, as well as knockdown in porcine alveolar macrophages, and this restriction extended across multiple PRRSV-2 lineages. Co-immunoprecipitation and in vitro binding assays demonstrated that TARDBP directly binds the viral N protein through its C-terminal domain, and truncation analysis mapped the binding interface to residues 61-63. TARDBP promotes K63-linked polyubiquitination of N in a membrane-associated RING-CH-type finger 8 (MARCHF8)-dependent manner, and systematic lysine mutagenesis identified K7 and K52 as the primary ubiquitination sites. The ubiquitinated N protein is then recognized by the autophagy receptor nuclear dot protein 52 kDa (NDP52) and targeted for autophagic degradation. Reverse genetics revealed that mutation of K7 and K52 in the viral genome abolishes TARDBP-mediated degradation of N and enhances viral replication. Together with the established role of TARDBP in degrading the porcine epidemic diarrhea virus (PEDV) N protein, our findings reveal the TARDBP-MARCHF8-NDP52 axis as a conserved antiviral mechanism that targets nucleocapsid proteins of both a coronavirus (PEDV) and an arterivirus (PRRSV-2) and identify the N protein as a potential target for antiviral intervention against PRRSV-2.IMPORTANCEPorcine reproductive and respiratory syndrome virus 2 (PRRSV-2) causes major economic losses to the global pig industry, and effective antiviral strategies remain limited. Here, we identify TARDBP, a protein best known for its role in amyotrophic lateral sclerosis, as a previously unrecognized host restriction factor that suppresses PRRSV-2 by promoting ubiquitination and NDP52-mediated selective autophagic degradation of the viral nucleocapsid (N) protein. Because TARDBP targets the N protein of a distantly related coronavirus (PEDV) through the same pathway, our findings reveal a conserved host defense strategy and identify the viral N protein as a potential target for developing new antiviral approaches against PRRSV-2.",
-      "journal": "Journal of virology",
-      "authors": [
-        "Niu H",
-        "Jia H",
-        "Hou C",
-        "Cao J",
-        "Zhao X",
-        "Ji P",
-        "Zhao J",
-        "Hiscox JA",
-        "Stewart JP",
-        "Zhao Q",
-        "Sun Y"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152635/"
-    },
-    {
-      "id": "pmid-42736600",
-      "pmid": "42736600",
-      "doi": "10.1093/brain/awag313",
-      "title": "The diagnostic biomarker problem in amyotrophic lateral sclerosis.",
-      "abstract": "In the effort to reduce the long diagnostic delay in amyotrophic lateral sclerosis, an often overlooked problem derives from confusion around the concept of diagnostic biomarkers and the type of data required to develop such tools. A useful diagnostic biomarker is one that can correctly differentiate individuals with, from those without, the disease of interest-and importantly, at a point in time when the diagnosis is otherwise uncertain. This requires a test with a high positive predictive value (the proportion of positive test results that are true positives), a high negative predictive value (the proportion of negative test results that are true negatives) or ideally both. Critically, positive and negative predictive values depend on the context of use for the diagnostic, which determines the prevalence of disease in the population in which the diagnostic test will be used. Almost all diagnostic biomarker studies in amyotrophic lateral sclerosis get this wrong-focusing on data and samples from patients for whom there is no diagnostic uncertainty. This update distinguishes disease state biomarkers from diagnostic biomarkers; highlights the data required to clinically validate a diagnostic biomarker; underscores the critical importance of understanding the clinical context in which the diagnostic biomarker will be used; and outlines potential strategies for developing diagnostic biomarkers that might be clinically useful.",
-      "journal": "Brain : a journal of neurology",
-      "authors": [
-        "Benatar M",
-        "Wuu J",
-        "Turner MR",
-        "Macklin EA"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42736600/"
-    },
-    {
-      "id": "pmid-43155762",
-      "pmid": "43155762",
-      "doi": "10.1002/advs.79185",
-      "title": "Top-Down Ion Mobility-Mass Spectrometry Ties Structural Signatures to Oligomerization Pathways of ALS-Associated SOD1 Variants.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS)-associated mutations in superoxide dismutase 1 (SOD1) promote misfolding and oligomerization through mutation-specific structural perturbations that remain poorly understood. Here, we combine temperature-controlled nanoelectrospray ionization (TC-nESI) with ion mobility-mass spectrometry (IM-MS) and top-down electron capture dissociation (ECD) to resolve dimer stability, monomer conformations, and oligomerization pathways across SOD1 variants. Many mutations generate conformationally diverse monomer ensembles, with increased plasticity observed for loop V/VI mutants, while the variant H46R remains compact. Moreover, demetallation and disulfide reduction reveal mutation-dependent structural rearrangements in monomers. N-terminal exposure is observed in G93A, I113T, and V148G, while increased C-terminal lability across all variants follows disulfide bond reduction. H46R and L144F show exposure of the electrostatic loop and C-terminal regions, whereas L38V exhibits β-barrel core destabilization. In addition, misfolded states of mutants display increased exposure of loops V and VI, rendering them key motifs in early aggregation. Thermal denaturation experiments uncover mutation-specific oligomerization pathways, with monomers acting as key intermediates in both assembly and dissociation processes. Collision cross-section (CCS) analysis shows that apo-reduced oligomers are more compact and that apo-reduced oligomer size correlates with disease duration. These findings connect mutation-specific structural changes to oligomerization and highlight misfolding-prone regions as targets for therapeutic development.",
-      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "authors": [
-        "Svingou D",
-        "Moreau I",
-        "McAlary L",
-        "Molina JL",
-        "Harrison JA",
-        "Zenobi R"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43155762/"
-    },
-    {
-      "id": "pmid-43154922",
-      "pmid": "43154922",
-      "doi": "10.1016/j.tins.2026.11.004",
-      "title": "When axonal stress fails to resolve: a distal-to-proximal model of ALS.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) features early neuromuscular junction dysfunction, motor neuron degeneration, and TDP-43 pathology, yet how these events are connected remains incompletely understood. We propose that a critical early event is the failure of the distal motor unit to resolve adaptive stress responses. Motor neuron geometry, metabolic demands, and disease-associated vulnerabilities may promote persistent TDP-43-containing ribonucleoprotein assemblies that disrupt local RNA regulation, axonal protein synthesis, and regeneration capacity. Failing to restore distal homeostasis may push the motor unit past a tipping point from reversible dysfunction to self-sustaining degeneration. Unresolved distal stress may then engage retrograde distress signaling that contributes to somatic TDP-43 pathology. This distal-to-proximal framework identifies distal stress resolution and the preservation of homeostasis as potential therapeutic opportunities.",
-      "journal": "Trends in neurosciences",
-      "authors": [
-        "Bar Avi O",
-        "Gradus-Pery T",
-        "Perlson E"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154922/"
     }
   ]
 }
