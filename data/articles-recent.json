@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T01:14:17.595Z",
+  "updatedAt": "2026-12-20T00:53:41.989Z",
   "period": {
     "days": 10,
-    "from": "2026-12-10",
-    "to": "2026-12-19"
+    "from": "2026-12-11",
+    "to": "2026-12-20"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 29,
+  "count": 25,
   "articles": [
     {
       "id": "pmid-43205769",
@@ -210,6 +210,25 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43191359/"
     },
     {
+      "id": "pmid-43186989",
+      "pmid": "43186989",
+      "doi": "10.1016/j.bbadis.2026.168562",
+      "title": "Ile35 residue of SOD1 plays a key role in aggregate formation and eye degeneration in a Drosophila model of ALS.",
+      "abstract": "",
+      "journal": "Biochimica et biophysica acta. Molecular basis of disease",
+      "authors": [
+        "Yano K",
+        "Fujino Y",
+        "Nagai Y",
+        "Fujiwara N"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186989/"
+    },
+    {
       "id": "pmid-43122568",
       "pmid": "43122568",
       "doi": "10.1096/fj.202601879RR",
@@ -319,25 +338,6 @@
       ],
       "publishedAt": "2026-12-14",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43183117/"
-    },
-    {
-      "id": "pmid-43186989",
-      "pmid": "43186989",
-      "doi": "10.1016/j.bbadis.2026.168562",
-      "title": "Ile35 residue of SOD1 plays a key role in aggregate formation and eye degeneration in a Drosophila model of ALS.",
-      "abstract": "",
-      "journal": "Biochimica et biophysica acta. Molecular basis of disease",
-      "authors": [
-        "Yano K",
-        "Fujino Y",
-        "Nagai Y",
-        "Fujiwara N"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186989/"
     },
     {
       "id": "pmid-43186638",
@@ -595,89 +595,6 @@
       ],
       "publishedAt": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170924/"
-    },
-    {
-      "id": "pmid-43166555",
-      "pmid": "43166555",
-      "doi": "10.1016/j.nbd.2026.107703",
-      "title": "A TDP-43 perturbation-derived splicing score discriminates ALS from controls and correlates with survival and TDP-43 pathology in postmortem spinal cord.",
-      "abstract": "Loss of nuclear TDP-43 function and consequent RNA splicing disruption are hallmarks of amyotrophic lateral sclerosis (ALS). However, a unified tissue-level readout of TDP-43 loss-of-function (LOF) splicing alterations in the spinal cord has been lacking. Here, we integrate TDP-43-dependent splicing alterations from iPSC-derived neurons with nonlinear machine learning to construct a composite TDP-43 perturbation-derived splicing score across human postmortem spinal cord transcriptomes. This score robustly separates sporadic ALS from controls across independent cohorts and spinal cord regions, recapitulates genetic subtype differences, and correlates with disease duration and TDP-43 pathology burden, outperforming single-event metrics. Interpretability analyses reveal that comparable scores arise through distinct splicing event combinations, with patient stratification identifying exploratory separable subgroups driven by STMN2-, RBM26-, or NCKAP1-associated splicing linked to divergent molecular programs. These findings demonstrate the utility of TDP-43 perturbation-derived splicing features for characterizing ALS-associated splicing patterns and molecular heterogeneity at the individual level.",
-      "journal": "Neurobiology of disease",
-      "authors": [
-        "Kanagawa T",
-        "Takegawa-Araki T",
-        "Tamura M"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43166555/"
-    },
-    {
-      "id": "pmid-43166828",
-      "pmid": "43166828",
-      "doi": "10.1016/j.molmet.2026.102489",
-      "title": "Hexokinase 1: A metabolic gatekeeper with multifaceted roles in disease pathogenesis and therapy.",
-      "abstract": "Hexokinase 1 (HK1), which catalyses the first step of glycolysis, is conventionally regarded as a housekeeping glycolytic protein. Accumulating evidence indicates otherwise: through its N-terminal mitochondrial-binding domain, HK1 behaves as a bifunctional protein whose activities differ markedly between its mitochondrial-bound and cytosolic states, a model in which subcellular localization, rather than expression level alone, shapes HK1 output. Docked on VDAC1 of the outer mitochondrial membrane, HK1 couples glycolysis to oxidative phosphorylation, supports the tricarboxylic-acid cycle, protects against apoptosis mainly through mitochondrial binding, and preserves mitochondrial quality control through Drp1 displacement and Parkin-dependent mitophagy. Detachment can reverse these outputs and, in a cell-type-dependent manner, divert glucose flux towards the pentose phosphate and hexosamine pathways; HK1 has also been implicated in NLRP3 inflammasome activation and pyroptosis. However, these findings are context-dependent, being governed by cell type, HK2 isoform and metabolic state, rather than constituting an obligate universal effect following dissociation. This Review integrates the structural basis of this dichotomy with the transcriptional, epigenetic, post-transcriptional and post-translational layers that set localization, examines how opposite perturbations of the same switch drive cancer, Alzheimer's disease, amyotrophic lateral sclerosis and inflammatory disease, and evaluates preclinical strategies directed at the HK1-VDAC1 interface. We argue that isoform selectivity against HK2, functional redundancy between the isoforms and the absence of biomarkers reporting localization rather than expression are the decisive barriers to clinical translation.",
-      "journal": "Molecular metabolism",
-      "authors": [
-        "Zhao J",
-        "Wang Z",
-        "Cao Y",
-        "Xin Y",
-        "Jiang X"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43166828/"
-    },
-    {
-      "id": "pmid-43172712",
-      "pmid": "43172712",
-      "doi": "10.1136/bcr-2026-276087",
-      "title": "Progressive spastic tetraplegia and axial hypotonia in a child with a novel homozygous SOD1 missense variant.",
-      "abstract": "Progressive spastic tetraplegia and axial hypotonia (STAHP) is a neurodevelopmental disorder distinct from amyotrophic lateral sclerosis. All previously reported biallelic superoxide dismutase 1 ( SOD1 ) variants associated with STAHP have been truncating or in-frame deletion variants, with documented absence of enzyme activity. Here we report the first case of STAHP described from South Asia, in a boy born to consanguineous parents who developed severe neurodevelopmental regression at 14 months after normal early milestones. Clinical examination demonstrated progressive spastic tetraplegia, axial hypotonia and macrocephaly, with cognitive and communicative function age-appropriate on formal assessment at 26 months. Neuroimaging demonstrated mild cortical atrophy with ventriculomegaly. Exome sequencing identified a novel homozygous missense variant, SOD1 c.152T>G, p (Phe51Cys) and supportive physiotherapy was initiated. Because enzymatic, protein and transcript-level studies could not be performed, the mechanism of this allele remains undetermined, and a toxic gain-of-function mechanism cannot be excluded. The case highlights the developing motor system's vulnerability to SOD1 impairment.",
-      "journal": "BMJ case reports",
-      "authors": [
-        "Nasir M",
-        "Abdullah K",
-        "Abbas A",
-        "Kirmani S"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Case Reports"
-      ],
-      "publishedAt": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172712/"
-    },
-    {
-      "id": "pmid-43166386",
-      "pmid": "43166386",
-      "doi": "10.1016/j.ebiom.2026.106604",
-      "title": "Tear fluid biomarkers for ALS: a cross-biofluid NULISA study.",
-      "abstract": "Reliable biomarkers reflecting central nervous system (CNS) pathology are critically needed in Amyotrophic lateral sclerosis (ALS). While cerebrospinal fluid (CSF) frequently serves as a reference biofluid, its invasive collection limits routine use, whereas blood-based markers often lack CNS specificity. Tear fluid (TF) has emerged as a promising, minimally invasive alternative. Characterisation of neurological biomarkers in TF, however, remains limited, and systematic comparisons with established biofluids are lacking. We applied the highly sensitive Nucleic Acid-Linked ImmunoSandwich Assay (NULISA) to profile 124 CNS-related proteins in matched TF, CSF, serum, and plasma samples from 58 individuals with ALS and controls. Detectability and protein abundance were compared across biofluids, and disease-associated differences in TF were assessed using linear models. NULISA enabled the detection of a broad range of CNS-related proteins across all biofluids, including low-abundance targets in TF. Protein abundance in TF varied with tear composition, consistent with differences between basal and reflex tears. Multiple proteins displayed nominal differences in abundance between ALS and controls in TF, including both concordant alterations across biofluids and TF-specific changes. While overlap in detectable proteins was observed, protein abundance and distribution differed between biofluids. Notably, TF showed greater concordance with CSF than with blood-derived matrices, while retaining distinct expression characteristics. This study provides a systematic cross-biofluid comparison of CNS-related proteins, including TF, using a highly sensitive multiplex platform. Our findings position TF as a complementary and accessible biofluid for biomarker research in neurological diseases and provide a reference framework for selecting candidate biomarkers for further validation. P.L. received funding from the Deutsche Forschungsgemeinschaft (EXC 2145 SyNergy-ID 390857198). A.F.D. was supported by the Kommission für Klinische Forschung of the TUM School for Medicine and Health (project H-13).",
-      "journal": "EBioMedicine",
-      "authors": [
-        "Demleitner AF",
-        "Denkinger MN",
-        "Galhoz A",
-        "Tzeplaeff L",
-        "Wolff AW",
-        "Feneberg E",
-        "Menden MP",
-        "Ashton NJ",
-        "Lingor P"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43166386/"
     }
   ]
 }

@@ -2,18 +2,24 @@
 
 - [ ] [高优先级] A 2-Step Blood Neurofilament Algorithm for 生物标志物-Supported Diagnosis of 肌萎缩侧索硬化症. (pmid-43138521)
   - https://pubmed.ncbi.nlm.nih.gov/43138521/
+- [ ] [疑似误收] 待复核翻译：Blood and immune profiles in adults with 5q-associated spinal muscular atrophy receiving SMN2-splicing modifiers. (pmid-43131836)
+  - https://pubmed.ncbi.nlm.nih.gov/43131836/
 - [ ] Expanding Access to Genetic Diagnosis in 肌萎缩侧索硬化症 in the Age of Gene-Targeted Therapy. (pmid-43131498)
   - https://pubmed.ncbi.nlm.nih.gov/43131498/
 - [ ] Effects of Hormone Replacement Therapy on the Risk and Prognosis of 肌萎缩侧索硬化症. (pmid-43138533)
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
+- [ ] Cellular senescence in ageing and neurodegenerative disorders: Molecular mechanisms, 生物标志物s, and therapeutic strategies. (pmid-42918387)
+  - https://pubmed.ncbi.nlm.nih.gov/42918387/
 - [ ] [疑似误收] Antifouling Nanointerface Engineering for Stable Faradaic EIS Detection of 神经丝轻链 (epmc-PMC-PMC13879485)
   - https://europepmc.org/article/PMC/PMC13879485
 - [ ] Case Report: FUS-associated 肌萎缩侧索硬化症 with anti-neurofascin-186 seropositivity: a diagnostic pitfall (epmc-PMC-PMC13877351)
   - https://europepmc.org/article/PMC/PMC13877351
 - [ ] [高优先级] Bioenergetics as a central regulator in 肌萎缩侧索硬化症: Insights from central, peripheral, and 线粒体l dynamics. (pmid-43205769)
   - https://pubmed.ncbi.nlm.nih.gov/43205769/
+- [ ] [疑似误收] 待复核翻译：Does the effect of GPX3 rs3828599 vary across disease phenotypes and population contexts? (epmc-MED-43206952)
+  - https://doi.org/10.1186/s12967-026-09091-0
 - [ ] [疑似误收] 待复核翻译：Carbon dots from charcoal drugs: A bridge between Chinese herbal and advanced nanotheranostics (epmc-PMC-PMC13879725)
   - https://europepmc.org/article/PMC/PMC13879725
 - [ ] 待复核翻译：Autophagic clearance of SOD1 aggregates by CCT6 alleviates ALS pathology (epmc-PPR-PPR1397223)
@@ -38,14 +44,8 @@
   - https://europepmc.org/article/PMC/PMC13870856
 - [ ] [疑似误收] 待复核翻译：Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State‐of‐the‐Art, Challenges, and Perspectives (epmc-PMC-PMC13878254)
   - https://europepmc.org/article/PMC/PMC13878254
-- [ ] 待复核翻译：ALS-associated mutations in the TDP-43 C-terminal domain alter in vitro aggregation kinetics but not prion-like seeding in a cell model (epmc-PPR-PPR1396014)
-  - https://doi.org/10.64898/2026.12.14.773743
 - [ ] [疑似误收] 待复核翻译：From preclinical promise to clinical benefit: Rethinking cell therapy trials for spinal cord injury. (pmid-43192546)
   - https://pubmed.ncbi.nlm.nih.gov/43192546/
-- [ ] Can we change the natural history of 肌萎缩侧索硬化症? (pmid-43191359)
-  - https://pubmed.ncbi.nlm.nih.gov/43191359/
-- [ ] 待复核翻译：Shouting into the Void? Lessons from Public Comments on a Challenging ALS Drug Review. (pmid-43190489)
-  - https://pubmed.ncbi.nlm.nih.gov/43190489/
 - [ ] [高优先级] Measurement and Impact of Physical Impairment in 肌萎缩侧索硬化症: Use of Digital Technologies - A Precision ALS Project (trial-NCT06820008)
   - https://clinicaltrials.gov/study/NCT06820008
 - [ ] [高优先级] The BANYAN Trial, an ALS MyMatch Trial Evaluating Safety, 生物标志物 Activity, and 小胶质细胞l Activation of Nasal Foralumab (trial-NCT07688239)

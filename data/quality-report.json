@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T01:14:22.749Z",
+  "updatedAt": "2026-12-20T00:53:47.389Z",
   "summary": {
     "totalItems": 39,
-    "issueCount": 44
+    "issueCount": 45
   },
   "sources": [
     {
@@ -23,6 +23,17 @@
   ],
   "lowRelevance": [
     {
+      "id": "pmid-43131836",
+      "title": "Blood and immune profiles in adults with 5q-associated spinal muscular atrophy receiving SMN2-splicing modifiers.",
+      "titleZh": "待复核翻译：Blood and immune profiles in adults with 5q-associated spinal muscular atrophy receiving SMN2-splicing modifiers.",
+      "category": "治疗",
+      "evidenceLevel": "待人工判定",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "medium",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131836/"
+    },
+    {
       "id": "epmc-PMC-PMC13879485",
       "title": "Antifouling Nanointerface Engineering for Stable Faradaic EIS Detection of Neurofilament Light Chain",
       "titleZh": "Antifouling Nanointerface Engineering for Stable Faradaic EIS Detection of 神经丝轻链",
@@ -32,6 +43,17 @@
       "relevanceFlag": "low",
       "priority": "medium",
       "url": "https://europepmc.org/article/PMC/PMC13879485"
+    },
+    {
+      "id": "epmc-MED-43206952",
+      "title": "Does the effect of GPX3 rs3828599 vary across disease phenotypes and population contexts?",
+      "titleZh": "待复核翻译：Does the effect of GPX3 rs3828599 vary across disease phenotypes and population contexts?",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.1186/s12967-026-09091-0"
     },
     {
       "id": "epmc-PMC-PMC13879725",
@@ -192,6 +214,17 @@
       "url": "https://europepmc.org/article/PMC/PMC13877351"
     },
     {
+      "id": "epmc-MED-43206952",
+      "title": "Does the effect of GPX3 rs3828599 vary across disease phenotypes and population contexts?",
+      "titleZh": "待复核翻译：Does the effect of GPX3 rs3828599 vary across disease phenotypes and population contexts?",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.1186/s12967-026-09091-0"
+    },
+    {
       "id": "epmc-PMC-PMC13879725",
       "title": "Carbon dots from charcoal drugs: A bridge between Chinese herbal and advanced nanotheranostics",
       "titleZh": "待复核翻译：Carbon dots from charcoal drugs: A bridge between Chinese herbal and advanced nanotheranostics",
@@ -267,28 +300,6 @@
       "relevanceFlag": "low",
       "priority": "medium",
       "url": "https://europepmc.org/article/PMC/PMC13878254"
-    },
-    {
-      "id": "epmc-PPR-PPR1396014",
-      "title": "ALS-associated mutations in the TDP-43 C-terminal domain alter in vitro aggregation kinetics but not prion-like seeding in a cell model",
-      "titleZh": "待复核翻译：ALS-associated mutations in the TDP-43 C-terminal domain alter in vitro aggregation kinetics but not prion-like seeding in a cell model",
-      "category": "遗传",
-      "evidenceLevel": "动物/细胞实验",
-      "relevanceScore": 4,
-      "relevanceFlag": "medium",
-      "priority": "medium",
-      "url": "https://doi.org/10.64898/2026.12.14.773743"
-    },
-    {
-      "id": "pmid-43191359",
-      "title": "Can we change the natural history of amyotrophic lateral sclerosis?",
-      "titleZh": "Can we change the natural history of 肌萎缩侧索硬化症?",
-      "category": "机制",
-      "evidenceLevel": "机制研究",
-      "relevanceScore": 5,
-      "relevanceFlag": "medium",
-      "priority": "low",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43191359/"
     }
   ],
   "highPriorityNeedsReview": [
@@ -515,9 +526,9 @@
   ],
   "failedSources": [],
   "issueCounts": {
-    "疑似误收": 7,
+    "疑似误收": 9,
     "缺标识符": 5,
-    "缺摘要": 12,
+    "缺摘要": 11,
     "高优先级待复核": 20,
     "来源失败": 0
   },
@@ -525,8 +536,8 @@
     "待复核": 39
   },
   "relevanceCounts": {
-    "high": 25,
-    "medium": 7,
-    "low": 7
+    "high": 24,
+    "low": 9,
+    "medium": 6
   }
 }

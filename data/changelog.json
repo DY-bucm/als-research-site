@@ -1,343 +1,56 @@
 {
-  "updatedAt": "2026-12-19T01:14:22.786Z",
-  "previousSnapshot": "data/archive/2026-12-18.json",
+  "updatedAt": "2026-12-20T00:53:47.427Z",
+  "previousSnapshot": "data/archive/2026-12-19.json",
   "current": "data/items.json",
   "summary": {
-    "added": 23,
-    "removed": 24,
+    "added": 3,
+    "removed": 3,
     "changed": 0
   },
   "added": [
     {
-      "id": "epmc-PMC-PMC13879485",
-      "titleZh": "Antifouling Nanointerface Engineering for Stable Faradaic EIS Detection of 神经丝轻链",
-      "category": "生物标志物",
+      "id": "pmid-43131836",
+      "titleZh": "待复核翻译：Blood and immune profiles in adults with 5q-associated spinal muscular atrophy receiving SMN2-splicing modifiers.",
+      "category": "治疗",
       "priority": "medium",
-      "url": "https://europepmc.org/article/PMC/PMC13879485"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131836/"
     },
     {
-      "id": "epmc-PMC-PMC13877351",
-      "titleZh": "Case Report: FUS-associated 肌萎缩侧索硬化症 with anti-neurofascin-186 seropositivity: a diagnostic pitfall",
-      "category": "生物标志物",
+      "id": "pmid-42918387",
+      "titleZh": "Cellular senescence in ageing and neurodegenerative disorders: Molecular mechanisms, 生物标志物s, and therapeutic strategies.",
+      "category": "临床试验",
+      "priority": "medium",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42918387/"
+    },
+    {
+      "id": "epmc-MED-43206952",
+      "titleZh": "待复核翻译：Does the effect of GPX3 rs3828599 vary across disease phenotypes and population contexts?",
+      "category": "机制",
       "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13877351"
-    },
-    {
-      "id": "pmid-43205769",
-      "titleZh": "Bioenergetics as a central regulator in 肌萎缩侧索硬化症: Insights from central, peripheral, and 线粒体l dynamics.",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205769/"
-    },
-    {
-      "id": "epmc-PMC-PMC13879725",
-      "titleZh": "待复核翻译：Carbon dots from charcoal drugs: A bridge between Chinese herbal and advanced nanotheranostics",
-      "category": "治疗",
-      "priority": "medium",
-      "url": "https://europepmc.org/article/PMC/PMC13879725"
-    },
-    {
-      "id": "epmc-PPR-PPR1397223",
-      "titleZh": "待复核翻译：Autophagic clearance of SOD1 aggregates by CCT6 alleviates ALS pathology",
-      "category": "遗传",
-      "priority": "medium",
-      "url": "https://doi.org/10.64898/2026.12.11.773445"
-    },
-    {
-      "id": "epmc-PPR-PPR1397212",
-      "titleZh": "待复核翻译：Genotype-phenotype analysis of TARDBP variants",
-      "category": "遗传",
-      "priority": "low",
-      "url": "https://doi.org/10.64898/2026.12.16.26369319"
-    },
-    {
-      "id": "epmc-MED-43200180",
-      "titleZh": "待复核翻译：Liquid-liquid phase separation in Parkinson's disease: from pathological mechanisms to drug development.",
-      "category": "治疗",
-      "priority": "medium",
-      "url": "https://doi.org/10.1186/s40035-026-00606-9"
-    },
-    {
-      "id": "epmc-PMC-PMC13878254",
-      "titleZh": "待复核翻译：Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State‐of‐the‐Art, Challenges, and Perspectives",
-      "category": "治疗",
-      "priority": "medium",
-      "url": "https://europepmc.org/article/PMC/PMC13878254"
-    },
-    {
-      "id": "trial-NCT06820008",
-      "titleZh": "Measurement and Impact of Physical Impairment in 肌萎缩侧索硬化症: Use of Digital Technologies - A Precision ALS Project",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06820008"
-    },
-    {
-      "id": "trial-NCT07688239",
-      "titleZh": "The BANYAN Trial, an ALS MyMatch Trial Evaluating Safety, 生物标志物 Activity, and 小胶质细胞l Activation of Nasal Foralumab",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07688239"
-    },
-    {
-      "id": "trial-NCT07334743",
-      "titleZh": "Identifying 生物标志物s in ALS Patients Using Neuronal Derived Extracellular Vesicles",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07334743"
-    },
-    {
-      "id": "trial-NCT03488524",
-      "titleZh": "待复核翻译：Open Label Extension Study of AMX0035 in Patients With ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03488524"
-    },
-    {
-      "id": "trial-NCT03548311",
-      "titleZh": "临床试验 of Ultra-high Dose Methylcobalamin for ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03548311"
-    },
-    {
-      "id": "trial-NCT02962050",
-      "titleZh": "待复核翻译：Delineating Swallowing Impairment and Decline in ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02962050"
-    },
-    {
-      "id": "trial-NCT03136809",
-      "titleZh": "待复核翻译：ALS Treatment Extension Study",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03136809"
-    },
-    {
-      "id": "trial-NCT03090932",
-      "titleZh": "待复核翻译：Longitudinal Study of Innate Lymphoid Cells in Peripheral Blood in ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03090932"
-    },
-    {
-      "id": "trial-NCT02315339",
-      "titleZh": "待复核翻译：European Home Mechanical Ventilation Registry",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02315339"
-    },
-    {
-      "id": "trial-NCT03604822",
-      "titleZh": "待复核翻译：Music Therapy Protocol to Support Bulbar and Respiratory Functions in ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03604822"
-    },
-    {
-      "id": "trial-NCT01811355",
-      "titleZh": "待复核翻译：Mexiletine for the Treatment of Muscle Cramps in ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01811355"
-    },
-    {
-      "id": "trial-NCT02969759",
-      "titleZh": "Bioenergetics and Protein Metabolism in Sporadic 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02969759"
-    },
-    {
-      "id": "trial-NCT01955369",
-      "titleZh": "肌萎缩侧索硬化症 Registry Rhineland-Palatinate",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01955369"
-    },
-    {
-      "id": "trial-NCT01257581",
-      "titleZh": "Safety and Efficacy Study of Creatine and Tamoxifen in Volunteers With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01257581"
-    },
-    {
-      "id": "trial-NCT01494480",
-      "titleZh": "The 临床试验 on the Use of Umbilical Cord Mesenchymal 干细胞s in 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01494480"
+      "url": "https://doi.org/10.1186/s12967-026-09091-0"
     }
   ],
   "removed": [
     {
-      "id": "epmc-PMC-PMC13875920",
-      "titleZh": "待复核翻译：Digital health technologies in the care of rare disease: a scoping review",
+      "id": "epmc-PPR-PPR1396014",
+      "titleZh": "待复核翻译：ALS-associated mutations in the TDP-43 C-terminal domain alter in vitro aggregation kinetics but not prion-like seeding in a cell model",
+      "category": "遗传",
+      "priority": "medium",
+      "url": "https://doi.org/10.64898/2026.12.14.773743"
+    },
+    {
+      "id": "pmid-43191359",
+      "titleZh": "Can we change the natural history of 肌萎缩侧索硬化症?",
       "category": "机制",
       "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13875920"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191359/"
     },
     {
-      "id": "epmc-PMC-PMC13874935",
-      "titleZh": "待复核翻译：Hide and seek: Privacy-preserving artificial intelligence with a feasibility study in rare disease diagnosis",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13874935"
-    },
-    {
-      "id": "epmc-PMC-PMC13874614",
-      "titleZh": "The VAPB–PTPIP51 complex at 线粒体-associated endoplasmic reticulum membranes: mechanisms and implications for cardiovascular disease",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13874614"
-    },
-    {
-      "id": "epmc-PMC-PMC13875345",
-      "titleZh": "待复核翻译：Beyond HLA-G: a proposed multi-layered immune tolerance framework for long-term allogeneic survival of MUSE cells without immunosuppression",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13875345"
-    },
-    {
-      "id": "epmc-PMC-PMC13874893",
-      "titleZh": "Assessing concordance and data quality of linked electronic health record and medicare data for 肌萎缩侧索硬化症 patients in a multistate research network",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://europepmc.org/article/PMC/PMC13874893"
-    },
-    {
-      "id": "epmc-MED-43194097",
-      "titleZh": "待复核翻译：Cross-platform reproducible plasma proteomic signals implicate early immune-axonal and lipid dysregulation in Parkinson's disease.",
-      "category": "生物标志物",
-      "priority": "low",
-      "url": "https://doi.org/10.1186/s13024-026-01019-y"
-    },
-    {
-      "id": "pmid-43146390",
-      "titleZh": "Structure and Function of Mitofusin 1 and Its Role in Neurodegenerative Diseases Through the Mediation of 线粒体-Associated Endoplasmic Reticulum Membranes.",
+      "id": "pmid-43190489",
+      "titleZh": "待复核翻译：Shouting into the Void? Lessons from Public Comments on a Challenging ALS Drug Review.",
       "category": "临床试验",
       "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146390/"
-    },
-    {
-      "id": "epmc-PMC-PMC13866037",
-      "titleZh": "待复核翻译：Molecular chaperones in α-synuclein proteostasis: from aggregation control to therapeutic targeting",
-      "category": "治疗",
-      "priority": "medium",
-      "url": "https://europepmc.org/article/PMC/PMC13866037"
-    },
-    {
-      "id": "epmc-PMC-PMC13865813",
-      "titleZh": "The TDP-43 pathological axis in 肌萎缩侧索硬化症 and age-related neurodegenerative proteinopathies: from protein modification to therapeutic targeting",
-      "category": "治疗",
-      "priority": "high",
-      "url": "https://europepmc.org/article/PMC/PMC13865813"
-    },
-    {
-      "id": "trial-NCT07838389",
-      "titleZh": "Evaluation of Donor-Derived B Cell Infusions in Patients With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07838389"
-    },
-    {
-      "id": "trial-NCT06551649",
-      "titleZh": "Human Amniotic Mesenchymal Cell Secretome for Neurodegeneration and 神经炎症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06551649"
-    },
-    {
-      "id": "trial-NCT06119087",
-      "titleZh": "Mechanical Insufflation in the Philadelphia 肌萎缩侧索硬化症 Cohort (MI-PALS) Study",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06119087"
-    },
-    {
-      "id": "trial-NCT04744532",
-      "titleZh": "待复核翻译：iPSC-based Drug Repurposing for ALS Medicine (iDReAM) Study",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04744532"
-    },
-    {
-      "id": "trial-NCT06735014",
-      "titleZh": "待复核翻译：Multicenter ALS Imaging Study",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06735014"
-    },
-    {
-      "id": "trial-NCT05966038",
-      "titleZh": "待复核翻译：ALS/MND Natural History Study Data Repository",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05966038"
-    },
-    {
-      "id": "trial-NCT03174938",
-      "titleZh": "待复核翻译：The Swedish BioFINDER 2 Study",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03174938"
-    },
-    {
-      "id": "trial-NCT04866771",
-      "titleZh": "待复核翻译：Remotely Supervised tDCS for Slowing ALS Disease Progression",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04866771"
-    },
-    {
-      "id": "trial-NCT05949294",
-      "titleZh": "Study of AROSOD-1 in Adult Participants With 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05949294"
-    },
-    {
-      "id": "trial-NCT06169696",
-      "titleZh": "待复核翻译：EMPOWER Early Feasibility Study: Non-invasive BCI to Control a Wheelchair for People With Paralysis",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06169696"
-    },
-    {
-      "id": "trial-NCT05880563",
-      "titleZh": "待复核翻译：Investigation of Cannabinoid 2-receptor Expression in the Brain and Spine of ALS-patients Compared to Healthy Controls With PET (18F-RoSMALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05880563"
-    },
-    {
-      "id": "trial-NCT04505358",
-      "titleZh": "Evaluate PU-AD in Subjects With 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04505358"
-    },
-    {
-      "id": "trial-NCT04952038",
-      "titleZh": "待复核翻译：Sleep Disorders and the Onset and Progression of ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04952038"
-    },
-    {
-      "id": "trial-NCT02872142",
-      "titleZh": "Efficacy and Safety of Plasma Exchange With Albutein® 5% in Participants With 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02872142"
-    },
-    {
-      "id": "trial-NCT03378375",
-      "titleZh": "Resting Energy Expenditure Equations in 肌萎缩侧索硬化症, Creation of a ALS-specific Equation",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03378375"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190489/"
     }
   ],
   "changed": []

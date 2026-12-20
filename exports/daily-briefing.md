@@ -1,6 +1,6 @@
 # ALS 每日简报
 
-更新时间：2026-12-19
+更新时间：2026-12-20
 
 1. **A 2-Step Blood Neurofilament Algorithm for 生物标志物-Supported Diagnosis of 肌萎缩侧索硬化症.**
    - 临床试验 / 观察性临床研究 / high
