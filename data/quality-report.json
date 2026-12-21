@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T00:53:47.389Z",
+  "updatedAt": "2026-12-21T01:13:19.866Z",
   "summary": {
-    "totalItems": 39,
-    "issueCount": 45
+    "totalItems": 41,
+    "issueCount": 47
   },
   "sources": [
     {
@@ -43,6 +43,17 @@
       "relevanceFlag": "low",
       "priority": "medium",
       "url": "https://europepmc.org/article/PMC/PMC13879485"
+    },
+    {
+      "id": "epmc-PPR-PPR1398331",
+      "title": "Brain age prediction in neurodegenerative disorders via autoencoder architectures",
+      "titleZh": "待复核翻译：Brain age prediction in neurodegenerative disorders via autoencoder architectures",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.64898/2026.12.14.26370482"
     },
     {
       "id": "epmc-MED-43206952",
@@ -109,17 +120,6 @@
       "relevanceFlag": "low",
       "priority": "medium",
       "url": "https://europepmc.org/article/PMC/PMC13878254"
-    },
-    {
-      "id": "pmid-43192546",
-      "title": "From preclinical promise to clinical benefit: Rethinking cell therapy trials for spinal cord injury.",
-      "titleZh": "待复核翻译：From preclinical promise to clinical benefit: Rethinking cell therapy trials for spinal cord injury.",
-      "category": "临床试验",
-      "evidenceLevel": "临床试验研究",
-      "relevanceScore": 0,
-      "relevanceFlag": "low",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192546/"
     }
   ],
   "missingIdentifiers": [
@@ -212,6 +212,28 @@
       "relevanceFlag": "high",
       "priority": "low",
       "url": "https://europepmc.org/article/PMC/PMC13877351"
+    },
+    {
+      "id": "epmc-PPR-PPR1398331",
+      "title": "Brain age prediction in neurodegenerative disorders via autoencoder architectures",
+      "titleZh": "待复核翻译：Brain age prediction in neurodegenerative disorders via autoencoder architectures",
+      "category": "机制",
+      "evidenceLevel": "机制研究",
+      "relevanceScore": 0,
+      "relevanceFlag": "low",
+      "priority": "low",
+      "url": "https://doi.org/10.64898/2026.12.14.26370482"
+    },
+    {
+      "id": "epmc-PPR-PPR1398273",
+      "title": "Cohort profile: demographic and clinical characteristics of the FINALSUM cohort study of a novel magnetic resonance imaging (MRI) technique in amyotrophic lateral sclerosis (ALS) in a multi-centre setting",
+      "titleZh": "Cohort profile: demographic and clinical characteristics of the FINALSUM cohort study of a novel magnetic resonance imaging (MRI) technique in 肌萎缩侧索硬化症 (ALS) in a multi-centre setting",
+      "category": "机制",
+      "evidenceLevel": "观察性临床研究",
+      "relevanceScore": 7,
+      "relevanceFlag": "high",
+      "priority": "low",
+      "url": "https://doi.org/10.64898/2026.12.17.26370734"
     },
     {
       "id": "epmc-MED-43206952",
@@ -528,16 +550,16 @@
   "issueCounts": {
     "疑似误收": 9,
     "缺标识符": 5,
-    "缺摘要": 11,
+    "缺摘要": 13,
     "高优先级待复核": 20,
     "来源失败": 0
   },
   "reviewCounts": {
-    "待复核": 39
+    "待复核": 41
   },
   "relevanceCounts": {
-    "high": 24,
+    "high": 28,
     "low": 9,
-    "medium": 6
+    "medium": 4
   }
 }

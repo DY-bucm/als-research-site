@@ -1,5 +1,9 @@
 # 复核任务清单
 
+- [ ] A protocol for stimulus presentation and EEG recording in an auditory ERP-based 脑机接口 using OpenBCI Cyton. (pmid-43217411)
+  - https://pubmed.ncbi.nlm.nih.gov/43217411/
+- [ ] 待复核翻译：β-methylamino-l-alanine (BMAA) induces a pre-senescent state in human neurons that is attenuated by Withanone. (pmid-43214514)
+  - https://pubmed.ncbi.nlm.nih.gov/43214514/
 - [ ] [高优先级] A 2-Step Blood Neurofilament Algorithm for 生物标志物-Supported Diagnosis of 肌萎缩侧索硬化症. (pmid-43138521)
   - https://pubmed.ncbi.nlm.nih.gov/43138521/
 - [ ] [疑似误收] 待复核翻译：Blood and immune profiles in adults with 5q-associated spinal muscular atrophy receiving SMN2-splicing modifiers. (pmid-43131836)
@@ -10,12 +14,20 @@
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
+- [ ] Perceptions and sentiments toward dietary patterns, supplement use, and feeding adaptations among users of the 肌萎缩侧索硬化症 subreddit: a mixed-methods study. (pmid-43217596)
+  - https://pubmed.ncbi.nlm.nih.gov/43217596/
 - [ ] Cellular senescence in ageing and neurodegenerative disorders: Molecular mechanisms, 生物标志物s, and therapeutic strategies. (pmid-42918387)
   - https://pubmed.ncbi.nlm.nih.gov/42918387/
+- [ ] 待复核翻译：Mutant FUS increases m 6 A levels through ALKBH5 repression, and their normalization alleviates ALS pathology in vivo. (pmid-43216903)
+  - https://pubmed.ncbi.nlm.nih.gov/43216903/
 - [ ] [疑似误收] Antifouling Nanointerface Engineering for Stable Faradaic EIS Detection of 神经丝轻链 (epmc-PMC-PMC13879485)
   - https://europepmc.org/article/PMC/PMC13879485
 - [ ] Case Report: FUS-associated 肌萎缩侧索硬化症 with anti-neurofascin-186 seropositivity: a diagnostic pitfall (epmc-PMC-PMC13877351)
   - https://europepmc.org/article/PMC/PMC13877351
+- [ ] [疑似误收] 待复核翻译：Brain age prediction in neurodegenerative disorders via autoencoder architectures (epmc-PPR-PPR1398331)
+  - https://doi.org/10.64898/2026.12.14.26370482
+- [ ] Cohort profile: demographic and clinical characteristics of the FINALSUM cohort study of a novel magnetic resonance imaging (MRI) technique in 肌萎缩侧索硬化症 (ALS) in a multi-centre setting (epmc-PPR-PPR1398273)
+  - https://doi.org/10.64898/2026.12.17.26370734
 - [ ] [高优先级] Bioenergetics as a central regulator in 肌萎缩侧索硬化症: Insights from central, peripheral, and 线粒体l dynamics. (pmid-43205769)
   - https://pubmed.ncbi.nlm.nih.gov/43205769/
 - [ ] [疑似误收] 待复核翻译：Does the effect of GPX3 rs3828599 vary across disease phenotypes and population contexts? (epmc-MED-43206952)
@@ -36,22 +48,14 @@
   - https://pubmed.ncbi.nlm.nih.gov/43199302/
 - [ ] Are you sure it is functional? Keep 运动神经元病 on your radar: lessons from 12 patients. (pmid-43199176)
   - https://pubmed.ncbi.nlm.nih.gov/43199176/
-- [ ] 待复核翻译：Interpretable subject-level classification of neurodegenerative diseases using sparse MODWT-based spectral entropy features. (pmid-43198098)
-  - https://pubmed.ncbi.nlm.nih.gov/43198098/
-- [ ] 待复核翻译：Role of Toll-like receptors and oral-gut-brain axis in neurodegenerative and neuropsychiatric disorders. (pmid-42383392)
-  - https://pubmed.ncbi.nlm.nih.gov/42383392/
 - [ ] [疑似误收] 待复核翻译：Anthony Stephen Zigmond MB ChB, FRCPsych, FRCPsych (Hon) (1953–2026) (epmc-PMC-PMC13870856)
   - https://europepmc.org/article/PMC/PMC13870856
 - [ ] [疑似误收] 待复核翻译：Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State‐of‐the‐Art, Challenges, and Perspectives (epmc-PMC-PMC13878254)
   - https://europepmc.org/article/PMC/PMC13878254
-- [ ] [疑似误收] 待复核翻译：From preclinical promise to clinical benefit: Rethinking cell therapy trials for spinal cord injury. (pmid-43192546)
-  - https://pubmed.ncbi.nlm.nih.gov/43192546/
 - [ ] [高优先级] Measurement and Impact of Physical Impairment in 肌萎缩侧索硬化症: Use of Digital Technologies - A Precision ALS Project (trial-NCT06820008)
   - https://clinicaltrials.gov/study/NCT06820008
 - [ ] [高优先级] The BANYAN Trial, an ALS MyMatch Trial Evaluating Safety, 生物标志物 Activity, and 小胶质细胞l Activation of Nasal Foralumab (trial-NCT07688239)
   - https://clinicaltrials.gov/study/NCT07688239
-- [ ] 待复核翻译：Sex differences in ventilatory support across acute and chronic settings: a scoping review. (pmid-43198980)
-  - https://pubmed.ncbi.nlm.nih.gov/43198980/
 - [ ] [高优先级] Identifying 生物标志物s in ALS Patients Using Neuronal Derived Extracellular Vesicles (trial-NCT07334743)
   - https://clinicaltrials.gov/study/NCT07334743
 - [ ] [高优先级] 待复核翻译：Open Label Extension Study of AMX0035 in Patients With ALS (trial-NCT03488524)

@@ -1,14 +1,61 @@
 {
-  "updatedAt": "2026-12-20T00:53:41.989Z",
+  "updatedAt": "2026-12-21T01:13:14.742Z",
   "period": {
     "days": 10,
-    "from": "2026-12-11",
-    "to": "2026-12-20"
+    "from": "2026-12-12",
+    "to": "2026-12-21"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 25,
+  "count": 26,
   "articles": [
+    {
+      "id": "pmid-43217596",
+      "pmid": "43217596",
+      "doi": "10.1080/17582024.2026.2775901",
+      "title": "Perceptions and sentiments toward dietary patterns, supplement use, and feeding adaptations among users of the Amyotrophic Lateral Sclerosis subreddit: a mixed-methods study.",
+      "abstract": "Nutritional management remains underaddressed in amyotrophic lateral sclerosis (ALS) care despite evidence linking malnutrition to poorer disease outcomes. This study examines the perceptions and emotions toward dietary patterns, supplement use, and feeding adaptations among users of the r/ALS subreddit. This mixed-methods study analyzed 85 English-language comments of 60 users from the r/ALS subreddit through September 2025. Quantitative sentiment analysis employed four lexicons, while reflexive thematic analysis generated themes through crystallization sessions. RStudio (v2025.05.0) along with R (v4.3.3) was used. Sentiment analysis indicated predominantly positive attitudes toward nutritional interventions for ALS, with the most frequent scores falling between 0.1 and 0.15. Five key themes were generated, including frustration with clinical dismissal of dietary concerns, widespread experimentation with ketogenic, plant-based, and personalized diets, supplement use ranging from cannabis-derived products with some clinical evidence to a variety of unproven compounds, progressive adoption of dysphagia-friendly strategies and eventual tube feeding, and reliance on peer support to navigate nutritional transitions and quality of life trade-offs. Users living with ALS and their caregivers consistently prioritized palatable whole foods over supplements. Users of the r/ALS subreddit demonstrate proactive nutritional self-management exceeding current evidence. Future research should develop patient-centered interventions and ethical frameworks for online community engagement. What is this article about? People living with amyotrophic lateral sclerosis (ALS) often face serious challenges with eating and nutrition, but their experiences are not well understood. This study looked at how users of the r/ALS subreddit talk about diets, supplements, and feeding changes by analyzing discussions. It aimed to understand their feelings, choices, and challenges in managing nutrition during the disease. What were the results? The study analyzed 85 included comments from users of the r/ALS subreddit. Overall, many felt hopeful about using diet and supplements, even though scientific evidence is limited. Users often tried various diets, such as ketogenic or plant-based diets, and used a broad range of supplements, sometimes based on personal research rather than medical advice. Many reported frustration that healthcare providers did not take nutrition concerns seriously. As the disease progressed, users living with ALS adapted by using soft foods, high-calorie drinks, and feeding tubes, with peer support playing an important role in sharing advice and emotional support. What do the results mean? The findings show that the analyzed ALS subreddit’s commenters are actively trying to manage their nutrition and want more support from healthcare professionals. Care should be more personalized, with clear and respectful discussions about diet, supplements, and feeding options. Healthcare providers should acknowledge patients’ efforts, provide evidence-based guidance, and support both physical and emotional needs.",
+      "journal": "Neurodegenerative disease management",
+      "authors": [
+        "Abbasi H",
+        "Taheri N",
+        "Allogmanny SM",
+        "Zahedi H",
+        "Taheri Tanjani P",
+        "Doaei S"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217596/"
+    },
+    {
+      "id": "pmid-43216903",
+      "pmid": "43216903",
+      "doi": "10.1038/s44319-026-01056-0",
+      "title": "Mutant FUS increases m 6 A levels through ALKBH5 repression, and their normalization alleviates ALS pathology in vivo.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disease characterized by progressive motor neuron loss. Alterations in stress granule (SG) dynamics are observed in ALS models involving the RNA-binding proteins FUS and reflect mutant FUS toxicity. We previously showed that m 6 A levels are elevated in FUS-associated ALS cellular models and that METTL3 inhibition restores physiological m⁶A levels and rescues aberrant SG phenotypes. We now extend these findings in vivo, showing that partial reduction of Drosophila Mettl3 ameliorates locomotor deficits and neuromuscular junction abnormalities in flies expressing human FUS P525L . In human cellular models, we identify reduced expression of the m⁶A eraser ALKBH5 as a contributor to m⁶A accumulation. Our data support a model in which cytoplasmic mutant FUS binds the ALKBH5 transcript and impairs ALKBH5 protein production, altering m 6 A homeostasis. We further show that ALKBH5 downregulation contributes to RNA and protein alterations in FUS-associated ALS and identify ALKBH5-responsive targets, including ACSL3, that contribute to abnormal SG phenotypes.",
+      "journal": "EMBO reports",
+      "authors": [
+        "Di Timoteo G",
+        "Setti A",
+        "Margarita F",
+        "D'Angelo A",
+        "Giuliani A",
+        "Biagi MC",
+        "Di Salvio M",
+        "Santini T",
+        "Garraffo R",
+        "Cestra G",
+        "Bozzoni I"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216903/"
+    },
     {
       "id": "pmid-43205769",
       "pmid": "43205769",
@@ -572,29 +619,6 @@
       ],
       "publishedAt": "2026-12-12",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180131/"
-    },
-    {
-      "id": "pmid-43170924",
-      "pmid": "43170924",
-      "doi": "10.1007/s12015-026-11298-z",
-      "title": "Mesenchymal Stem Cell-Based Therapies for Amyotrophic Lateral Sclerosis: Molecular Mechanisms to Clinical Translation.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder characterized by progressive motor neuron degeneration arising from genetic, molecular, metabolic, and cellular abnormalities. Protein aggregation, mitochondrial dysfunction, oxidative and endoplasmic reticulum stress, excitotoxicity, neuroinflammation, impaired axonal transport, and neuromuscular junction disruption collectively contribute to ALS disease progression, creating formidable challenges for effective therapies. Mesenchymal stem cells (MSCs) offer a multifaceted therapeutic strategy capable of targeting several components of this pathological network. Rather than acting primarily through cell replacement, MSCs function as bioactive therapeutic factories that provide neurotrophic support, modulate inflammatory and immune responses, attenuate oxidative stress, promote tissue repair, and potentially preserve motor neurons and neuromuscular junctions. MSC-derived extracellular vesicles and secretomes may further provide cell-free approaches that retain key paracrine benefits while enabling repeated administration. Preclinical studies in various animal models of ALS have demonstrated delayed disease progression, preservation of motor function, and prolonged survival with MSC therapy, while early clinical studies have generally established feasibility and safety but have not demonstrated consistent efficacy. Major translational barriers include heterogeneity in MSC source and potency, dosing, administration route and frequency, limited cell persistence, difficulty to achieve effective delivery to the central nervous system, patient and disease heterogeneity, and the absence of validated biomarkers and standardized potency assays. This review integrates the current understanding of ALS pathogenesis with the underlying molecular mechanisms, preclinical evidence, clinical experience, and translational limitations of MSC-based therapies, and discusses emerging opportunities involving engineered MSCs, extracellular vesicles, biomarker-guided patient stratification, and combinatorial therapeutic strategies.Clinical trial number - not applicable.",
-      "journal": "Stem cell reviews and reports",
-      "authors": [
-        "Sikder MM",
-        "Ali D",
-        "Kim S",
-        "Cheng G",
-        "Kaushal S",
-        "Nih LR",
-        "Dawn B"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170924/"
     }
   ]
 }
