@@ -1,14 +1,83 @@
 {
-  "updatedAt": "2026-12-21T01:13:14.742Z",
+  "updatedAt": "2026-12-22T03:17:54.009Z",
   "period": {
     "days": 10,
-    "from": "2026-12-12",
-    "to": "2026-12-21"
+    "from": "2026-12-13",
+    "to": "2026-12-22"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 26,
+  "count": 29,
   "articles": [
+    {
+      "id": "pmid-43219803",
+      "pmid": "43219803",
+      "doi": "10.1017/S147895152610457X",
+      "title": "Theories, mechanisms of action, and behavior change techniques targeting the psychological well-being of motor neuron disease carers: A systematic review.",
+      "abstract": "The primary aims of this research were to evaluate the level of theory application and to identify and map the links between behavior change techniques (BCTs) and mechanisms of action (MoAs) in studies targeting the psychological well-being (PWB) of motor neurone disease (MND) caregivers. A mixed-methods systematic review was conducted based on Joanna Briggs Institute methodology and Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. The level of theory application was evaluated and classified, and the intervention content was coded to identify BCTs, which were subsequently mapped to their corresponding MoAs. Twenty-five manuscripts, describing 20 unique studies, were included. Only 2 of these 20 studies explicitly stated and tested a theory, while most (55%) used constructs that were not embedded within a theoretical framework. Less than half of the possible 93 BCTs were identified and mapped to their corresponding MoAs. Limited theoretical integration was evident, and most BCTs remained unexplored. Mapping revealed recurring MoAs, highlighting the narrow scope of tested strategies and the need for more systematic, theory-driven development to optimize the coherence, transparency, and effectiveness of interventions targeting the PWB of MND caregivers.",
+      "journal": "Palliative & supportive care",
+      "authors": [
+        "Cafarella P",
+        "Chur-Hansen A",
+        "Nicmanis M",
+        "Effing T"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "publishedAt": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219803/"
+    },
+    {
+      "id": "pmid-43080154",
+      "pmid": "43080154",
+      "doi": "10.1242/jcs.265127",
+      "title": "TIP60-mediated acetylation remodels pathological FUS condensates and promotes lysosome-dependent clearance.",
+      "abstract": "Phase separation and pathological cytoplasmic accumulation of FUS mutants are central features of FUS-associated amyotrophic lateral sclerosis (ALS); yet, the mechanisms that regulate FUS mutant condensate dynamics and efficient clearance remain largely unclear. Here, we identify the lysine acetyltransferase TIP60 (also known as KAT5) as a selective modifier of FUS mutant condensates in human cell lines. TIP60 preferentially associated with FUS R495X mutant condensates and reduced the condensate formation but had minimal effects on wild-type FUS. TIP60 activation promoted FUS R495X degradation predominantly through the lysosome-dependent pathway. Acetylation proteomics identified FUS K312 as the major site acetylated by TIP60. Acetylation mimicry at K312 suppressed aberrant FUS R495X phase separation, accelerated lysosome-dependent clearance of aggregated FUS R495X, and attenuated FUS R495X-induced cytotoxicity. These findings suggest that TIP60 activation is a potential therapeutic strategy for FUS-associated ALS.",
+      "journal": "Journal of cell science",
+      "authors": [
+        "Wei P",
+        "Liu M",
+        "Shang Z",
+        "Zhou C",
+        "Wang Q",
+        "Niu S",
+        "Zheng Y",
+        "Jia D",
+        "Zhao L"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43080154/"
+    },
+    {
+      "id": "pmid-43217959",
+      "pmid": "43217959",
+      "doi": "10.1016/j.pnpbp.2026.112066",
+      "title": "From dysbiosis to disease modification: Triangulating causal evidence for the gut microbiome in Alzheimer's disease, Parkinson's disease, and amyotrophic lateral sclerosis.",
+      "abstract": "Although gut microbiome alterations are increasingly implicated in neurodegenerative disorders, distinguishing causal microbial contributions from downstream disease-associated changes remains a major challenge. This critical narrative review aims to evaluate the strength of causal evidence linking the gut microbiome to Parkinson's disease (PD), Alzheimer's disease (AD), and amyotrophic lateral sclerosis (ALS), while distinguishing potential disease drivers, context-dependent modifiers, and secondary correlates. Unlike reviews primarily organized around microbial associations or gut-brain signaling pathways, we apply a cross-disease evidence-triangulation framework encompassing eight domains: reproducible association, temporal precedence, mechanistic specificity, experimental transfer, rescue or reversibility, human genetic inference, biological target engagement, and randomized neurological outcomes. Particular emphasis is placed on identifying discordance between experimental findings, human observational evidence, and clinical intervention results. PD demonstrates the most extensive convergence of evidence, including prodromal microbial alterations, experimental modulation of α-synuclein-related phenotypes, and defined microbial effects on levodopa metabolism; however, clinical intervention outcomes remain inconsistent. In AD, reproducible microbial and metabolic associations are supported by mechanistic plausibility, but temporal and interventional evidence remains insufficient to establish disease modification. ALS presents compelling preclinical microbial-metabolic mechanisms despite limited human evidence and no demonstrated functional benefit in a randomized trial of fecal microbiota transplantation. Collectively, these findings support a disease- and stage-dependent modifier model rather than a universal microbiome-driven origin of neurodegeneration. Future investigations should integrate longitudinal functional multi-omics, mechanistically informed patient stratification, and trials that connect microbial target engagement to sustained neurological benefit.",
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "authors": [
+        "Abuhassan Q",
+        "Oriquat G",
+        "Ali WM",
+        "Baamer RF",
+        "Muglan JA",
+        "Salih RM",
+        "Eiada AA",
+        "Akhmedov A"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "publishedAt": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217959/"
+    },
     {
       "id": "pmid-43217596",
       "pmid": "43217596",
@@ -55,6 +124,47 @@
       ],
       "publishedAt": "2026-12-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43216903/"
+    },
+    {
+      "id": "pmid-43217889",
+      "pmid": "43217889",
+      "doi": "10.1016/j.jns.2026.126285",
+      "title": "Long-term outcomes of ultra-high-dose methylcobalamin in amyotrophic lateral sclerosis by disease duration: An exploratory post-hoc integrated analysis of a randomized phase 2/3 trial and open-label extension.",
+      "abstract": "Ultra-high-dose methylcobalamin has shown short-term efficacy in early amyotrophic lateral sclerosis (ALS). However, its long-term impact and the influence of disease duration on treatment response remain unclear. We explored the relationship between disease duration and long-term outcomes associated with ultra-high-dose methylcobalamin. This was an exploratory post-hoc integrated analysis of data from a 182-week randomized, double-blind (DB), placebo-controlled phase 2/3 trial and its open-label extension (OLE). In total, 373 patients with disease duration ≤3 years were randomized to receive placebo (PBO) or methylcobalamin (25 mg [MBL25] or 50 mg [MBL50], intramuscularly twice weekly) during the DB period; those entering the OLE received MBL50. The event, defined as death or full ventilation support, Revised ALS Functional Rating Scale (ALSFRS-R), and ALS Milano-Torino stage (ALS-MITOS), were evaluated. Event hazard ratios (HRs) through Week 254 were estimated across cumulative, nested disease-duration thresholds defined at 1-month intervals. No significant differences were observed in the overall population. Event HRs were < 1, with nominal significance observed up to 14 months (MBL50-initiated group [MBL50-50] vs. PBO-initiated group [PBO-MBL50]: HR 0.55 [95% confidence interval (CI) 0.32, 0.92], p < 0.05). Among patients with disease duration ≤14 months, the decline in ALSFRS-R score was smaller with MBL50-50 vs. PBO-MBL50 at DB Week 182 (least squares mean difference [95% CI]: 10.35 [4.46, 16.23], p < 0.001), and progression to ALS-MITOS stage 2 was delayed in MBL50-50 (HR [95% CI]: 0.66 [0.43, 1.03]). Early ultra-high-dose methylcobalamin initiation was associated with longer time to event and more favorable functional outcomes.",
+      "journal": "Journal of the neurological sciences",
+      "authors": [
+        "Izumi Y",
+        "Kogo Y",
+        "Ishida T",
+        "Tsuruda T",
+        "Takase T",
+        "Ueda T",
+        "Maeda T",
+        "Ogawa T",
+        "Oki R",
+        "Kaji R"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217889/"
+    },
+    {
+      "id": "pmid-43219186",
+      "pmid": "43219186",
+      "doi": "10.2174/0115680266525811261211051128",
+      "title": "Bioactive Neuroprotectants and PROTAC-Based Therapeutics in ALS: Advancing Precision CNS Therapy.",
+      "abstract": "Amyotrophic Lateral Sclerosis (ALS) is a fatal, heterogeneous motor neuron disease driven by convergent disturbances in proteostasis, RNA metabolism, mitochondrial function, oxidative balance, excitotoxicity, and neuroinflammation. Current therapies offer limited disease-modifying benefits, creating a need for mechanistically targeted strategies. This review evaluates neuroprotective bioactive compounds and Proteolysis-Targeting Chimeras (PROTACs) as complementary approaches to precision ALS treatment, with an emphasis on the strength of evidence, central nervous system delivery, target selection, and translational feasibility. Recent literature was critically evaluated across human studies, animal models, cellular systems, and mechanistic reports, while distinguishing canonical small-molecule PROTACs from BioPROTACs, oligonucleotide-based degraders, AUTOTACs, and other targeted-degradation modalities. Bioactive compounds, including polyphenols, flavonoids, terpenoids, and related natural products, can modulate oxidative stress, neuroinflammation, mitochondrial dysfunction, autophagy, and protein homeostasis. However, clinical evidence remains limited by variable exposure and bioavailability. Targeted protein degradation offers a distinct strategy for removing pathogenic proteins. TDP-43, misfolded SOD1, FUS, and selected proteostasis regulators are biologically relevant candidates, but the evidence remains predominantly preclinical. Recent BioPROTAC studies provide proof of concept for conformer- selective SOD1 degradation, whereas blood-brain barrier penetration, neuronal E3-ligase selection, off-target degradation, pharmacokinetics, and manufacturability remain major challenges. Integrating validated neuroprotective mechanisms with carefully selected targeted-degradation platforms may support biomarker-guided, genotype- and proteinopathy-informed ALS therapy. Translation will require rigorous target-engagement biomarkers, disease-relevant models, brainpenetrant chemistry or delivery systems, and prospective clinical validation. Combination approaches should be prioritized only when pharmacological compatibility, exposure, target engagement, and additive or synergistic biological benefit are demonstrated experimentally rather than inferred from mechanistic plausibility alone.",
+      "journal": "Current topics in medicinal chemistry",
+      "authors": [
+        "Singh DD"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219186/"
     },
     {
       "id": "pmid-43205769",
@@ -181,8 +291,7 @@
       ],
       "publicationTypes": [
         "Journal Article",
-        "Scoping Review",
-        "Comment"
+        "Scoping Review"
       ],
       "publishedAt": "2026-12-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198980/"
@@ -569,56 +678,6 @@
       ],
       "publishedAt": "2026-12-13",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43189719/"
-    },
-    {
-      "id": "pmid-43205240",
-      "pmid": "43205240",
-      "doi": "10.1016/j.jns.2026.126282",
-      "title": "Association of pre-diagnostic cervical decompression surgery with survival and diagnostic delay in upper limb-onset amyotrophic lateral sclerosis: A retrospective cohort study using time-dependent cox regression.",
-      "abstract": "Upper limb-onset amyotrophic lateral sclerosis (ALS) often presents as asymmetric upper limb weakness without sensory deficits and may be misdiagnosed as cervical spondylotic disease. And cervical decompression may precede ALS diagnosis. This retrospective cohort study investigated whether such cervical decompression surgery was associated with delayed ALS diagnosis and patient survival. We retrospectively analyzed 110 patients with upper limb-onset ALS from four institutions, including 10 who underwent cervical decompression surgery before ALS diagnosis. Diagnostic delay was compared using the Mann-Whitney U test. Survival from symptom onset to death or tracheostomy positive-pressure ventilation (TPPV) was analyzed using Cox proportional hazards models treating surgery as a time-dependent exposure. Sensitivity analyses used cluster-robust variance, Firth penalization, and inverse probability of censoring weighting (IPCW). During 265.6 person-years of follow-up, 53 patients reached the endpoint. All surgeries preceded ALS diagnosis. The median time from symptom onset to diagnosis was significantly longer in the surgical group (22.0 vs. 10.0 months; p < 0.001). In the primary time-dependent Cox model, post-operative status was not significantly associated with the endpoint (adjusted hazard ratio [HR] 1.85, 95% confidence interval [CI] 0.91-3.73; p = 0.087). Sensitivity analyses showed a similar direction of association, with HRs ranging from 1.85 to 2.01. Pre-diagnostic cervical decompression surgery was associated with a longer symptom-to-diagnosis interval, but causality cannot be inferred. The primary analysis found no significant survival association; residual confounding precludes causal conclusions. ALS should remain in the differential diagnosis before decompression, particularly when cervical findings do not fully explain symptoms.",
-      "journal": "Journal of the neurological sciences",
-      "authors": [
-        "Oginezawa S",
-        "Igarashi T",
-        "Otsu Y",
-        "Hatano Y",
-        "Igarashi S",
-        "Kuroha Y",
-        "Takahashi T",
-        "Sanpei K",
-        "Ohashi M",
-        "Tashi H",
-        "Shibuya Y",
-        "Makino T",
-        "Watanabe K",
-        "Kawashima H",
-        "Onodera O",
-        "Ishihara T"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205240/"
-    },
-    {
-      "id": "pmid-43180131",
-      "pmid": "43180131",
-      "doi": "10.1016/j.neuroscience.2026.12.018",
-      "title": "Stage-dependent AQP4 alterations in the perineuronal compartment in amyotrophic lateral sclerosis and spinal muscular atrophy mouse models.",
-      "abstract": "The glymphatic system is a fluid transport and waste clearance pathway in the central nervous system in which aquaporin-4 (AQP4)plays a key role. Although AQP4 has been extensively studied invascular compartment, its potential involvement around motor neurons (MNs) in motor neuron diseases (MNDs) remains poorly understood. We performed a morphological analysis of AQP4immunoreactivityand localization in the lumbar spinal cord of two experimental MND models: the adult-onset SOD1 G93A model of amyotrophic lateral sclerosis (ALS) and the early-onset delta7 SMA model of spinal muscular atrophy (SMA). AQP4 immunofluorescence was assessed at three disease stages, quantifying total signal intensity, spatial distribution in relation to MNs, and perineuronal localization.Compared withwild-type (WT) controls, SOD1 G93A mice showeda significantincrease in total AQP4immunoreactivityat late symptomatic stage.Mean total AQP4 immunoreactivityin SOD1 G93A micewas higher at the early symptomatic than at pre-symptomatic stageand then partially decreased at the late symptomatic stage. In SMA model, AQP4 showeda similar but less pronounced descriptive profile of group means, with a higher mean at early symptomatic stageandlower AQP4 immunoreactivity than WT at pre-symptomatic and late symptomatic stages. In both models, AQP4 signal was enriched proximal to MNs compared with more distal regions. Additional analyses in ALS revealedperineuronal AQP4 signal enrichment relative to WT at early and late symptomatic stages.These findings highlight the perineuronal compartment as a site of AQP4 alterations in ALS and SMA mouse models, where localized enrichment can occur without significant increase in whole-field immunoreactivity.",
-      "journal": "Neuroscience",
-      "authors": [
-        "Pacca P",
-        "Tuninetti A",
-        "Vercelli A",
-        "Boido M"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43180131/"
     }
   ]
 }
