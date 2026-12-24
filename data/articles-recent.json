@@ -1,14 +1,99 @@
 {
-  "updatedAt": "2026-12-23T02:15:29.139Z",
+  "updatedAt": "2026-12-24T02:32:57.597Z",
   "period": {
     "days": 10,
-    "from": "2026-12-14",
-    "to": "2026-12-23"
+    "from": "2026-12-15",
+    "to": "2026-12-24"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 31,
+  "count": 26,
   "articles": [
+    {
+      "id": "pmid-43231355",
+      "pmid": "43231355",
+      "doi": "10.1007/s40120-026-01113-9",
+      "title": "Goal Attainment Scale Light Captures Clinically Meaningful Changes in Adolescents and Adults with Spinal Muscular Atrophy Treated with Risdiplam.",
+      "abstract": "This study aimed to evaluate the usefulness of the Goal Attainment Scale (GAS) light for assessing response to risdiplam in adolescents and adults with spinal muscular atrophy (SMA). In this population-based, longitudinal, ambispective study, patients with SMA aged ≥ 15 years were evaluated before and at 12 and 24 months after risdiplam initiation. Outcome measures included motor scales (SMA Functional Composite Score Revised [SMA-FCR]), pinch strength (MyoPinch), functional scales (Egen Klassifikation 2 [EK2], Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised [ALSFRS-R]), patient and clinician global impression of change (PGIC and CGIC), and GAS light. Longitudinal changes were assessed using linear mixed-effects models adjusted for age and sex. The minimal detectable change (MDC) and anchor-based minimal clinically important change (MCIC; CGIC as anchor) of GAS light were calculated. Forty-four patients (median age 32 years; 56.8% female) were included: 31.8% non-sitters, 56.8% sitters, and 11.4% walkers. GAS light priorities were consistent with functional status. After 24 months of risdiplam treatment, motor outcomes showed non-significant improvements only in walkers, while functional scales improved significantly only in non-sitters. In contrast, GAS light improved significantly in all functional subgroups. According to the CGIC, 58.1% of patients were minimally improved, 29.0% unchanged, and 12.9% minimally worse at 24 months. The MCIC and MDC for GAS light were 6.5 and 10.65 points, respectively. Twenty of 31 evaluable patients (64.5%) exceeded the cohort-derived MCIC. GAS light is a feasible, patient-centred tool that complements standardised outcome measures in adult SMA by capturing meaningful changes across the functional spectrum where conventional scales lack sensitivity. Clinically meaningful improvements were observed in approximately two thirds of evaluable patients; however, as this was an observational, single-arm study, these improvements should not be directly attributed to risdiplam. Considering these limitations and the potential for bias, these findings require external validation in larger independent cohorts, ideally with blinded outcome assessment and an appropriate comparator. ClinicalTrials.gov NCT07231549, retrospectively registered on 17 November 2025.",
+      "journal": "Neurology and therapy",
+      "authors": [
+        "Ñungo Garzón NC",
+        "Aragon-Gawinska K",
+        "Pitarch Castellano I",
+        "Sevilla T",
+        "Hervás D",
+        "Vázquez Costa JF"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231355/"
+    },
+    {
+      "id": "pmid-43233480",
+      "pmid": "43233480",
+      "doi": "10.2196/93953",
+      "title": "Modeling Time to Gastrostomy Intervention in Amyotrophic Lateral Sclerosis: Multicohort Longitudinal Trajectory and Survival Analysis.",
+      "abstract": "Harnessing longitudinal data for time-to-event analysis can provide valuable insights into disease progression and help plan clinical interventions for individual patients, with the goal of improving clinical outcomes and quality of life. However, real-world clinical data are characterized by missingness, inconsistencies, and heterogeneity, especially when datasets are aggregated from different sources. To address the challenges of missingness, inconsistency, and heterogeneity in multisource data of degenerative disease, we propose a framework for explaining time-to-event predictions using multivariate longitudinal trajectories and apply it to time to gastrostomy in patients with amyotrophic lateral sclerosis (ALS). We analyzed data from 8586 patients with ALS using a 2-stage analytical approach. Joint latent class growth-discrete-time survival analysis was used to identify data-driven reference trajectories of functional decline. New patient markers were mapped to these clusters using Fréchet distances. Two survival models (Cox-PH and Cox XGBoost) and a regression model (XGBoost MAE-margin), using baseline demographics and functional decline features, were used to predict time to gastrostomy. Distinct classes of functional decline revealed that rapid deterioration in bulbar and swallowing functions is the most critical indicator for intervention, reaching a 50% probability of gastrostomy within 16 to 18 months. Bulbar, swallow, and ALSFRS-R (Revised ALS Functional Rating Scale) onset slopes were the primary predictors of time to gastrostomy. First, we fitted models using only 1 feature, determining that bulbar and swallow early \"onset slopes\" outperformed any model trained on baseline demographics alone, increasing the concordance index by 0.116 to 0.133 and decreasing the median absolute error by 38 to 73 days. The XGBoost MAE-margin regression model using onset slope was the best overall classifier, achieving a concordance index of 0.847 (IQR 0.835-0.860) and a median absolute error of 381 (IQR 361-401) days, which outperformed the clinical standard of identifying patients with more than 10% weight loss from baseline. Our framework addresses clinical data heterogeneity through principled feature extraction and unsupervised trajectory mapping, translating individual predictions into interpretable clinical narratives that support timely gastrostomy decisions and, more generally, time to intervention in degenerative diseases.",
+      "journal": "JMIR medical informatics",
+      "authors": [
+        "Delgado-SanMartin JA",
+        "Gupta V",
+        "McDonough H",
+        "Ong SJ",
+        "McDermott C",
+        "Wang D"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233480/"
+    },
+    {
+      "id": "pmid-43098724",
+      "pmid": "43098724",
+      "doi": "10.1136/jnnp-2026-340162",
+      "title": "Biobank-scale associations of the AR CAG repeat.",
+      "abstract": "Spinal and bulbar muscular atrophy (SBMA), or Kennedy's disease, is an X-linked neuromuscular disorder caused by CAG trinucleotide repeat expansions exceeding 37 units in the androgen receptor ( AR ) gene. Epidemiological estimates suggest a male prevalence of approximately 1 in 30 000, yet recent genomic studies have uncovered a substantially higher frequency of the pathogenic allele in general populations. We used whole-genome sequencing data together with fluid, imaging and clinical markers from 214 226 male participants in the UK Biobank to estimate the frequency and characterise the biomarker and diagnostic associations of the AR CAG repeat at scale. We identified 56 male carriers of expanded alleles (≥38 CAG repeats), corresponding to a frequency of approximately 1 in 3825 males (95% CI 2946 to 5064). Multivariable linear regression confirmed that increasing CAG repeat length was independently associated with higher serum testosterone and sex hormone-binding globulin, consistent with the binary analysis, and additionally revealed associations with lower creatinine, calcium, phosphate, vitamin D, liver proton density fat fraction, albumin, urate and apolipoprotein B. Carriers received neurological diagnoses earlier (adjusted HR 1.89, 95% CI 1.09 to 3.25). These findings suggest that AR CAG expansion carriers in the general population have a multisystem biomarker profile of androgen insensitivity and earlier neurological diagnoses, supporting a reassessment of SBMA prevalence and penetrance.",
+      "journal": "Journal of neurology, neurosurgery, and psychiatry",
+      "authors": [
+        "Zanovello M",
+        "Choy CH",
+        "Clarkson C",
+        "Chiara Pioli M",
+        "Rizza N",
+        "Ibanez K",
+        "Rinaldi C",
+        "Sorarù G",
+        "Fratta P",
+        "Tucci A"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098724/"
+    },
+    {
+      "id": "pmid-43139656",
+      "pmid": "43139656",
+      "doi": "10.1136/pn-2026-005501",
+      "title": "Camptocormia as the presenting motor manifestation of amyotrophic lateral sclerosis-frontotemporal dementia overlap syndrome.",
+      "abstract": "Camptocormia is characterised by marked anterior flexion of the thoracolumbar spine that resolves in the supine position. It is usually associated with idiopathic Parkinson's disease, axial myopathy and degenerative spinal disease. Although recognised in established amyotrophic lateral sclerosis (ALS), it is rarely the presenting motor manifestation. We describe a patient with ALS-frontotemporal dementia overlap syndrome who developed camptocormia as the first recognisable motor feature following several years of behaviour and cognitive change. This case highlights two important clinical lessons: first, that camptocormia should prompt consideration of ALS; and second, that behavioural and cognitive decline may precede the motor syndrome by several years and be obscured by plausible alternative explanations. From the family's perspective, we also illustrate the burden of diagnostic delay and the importance of timely multidisciplinary support.",
+      "journal": "Practical neurology",
+      "authors": [
+        "White LM",
+        "Athersmith J",
+        "Chhetri SK"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139656/"
+    },
     {
       "id": "pmid-43227373",
       "pmid": "43227373",
@@ -516,214 +601,6 @@
       ],
       "publishedAt": "2026-12-15",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146390/"
-    },
-    {
-      "id": "pmid-43186979",
-      "pmid": "43186979",
-      "doi": "10.1016/j.nbd.2026.107724",
-      "title": "Amyotrophic lateral sclerosis at the intersection of genetics, environment, and infection.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a heterogeneous neurodegenerative disease characterized by progressive motor neuron degeneration. Although pathogenic variants in a limited number of genes have established an important genetic basis for ALS, most cases are sporadic, and genetic susceptibility alone does not fully explain variability in disease occurrence, onset, or progression. ALS-associated genes and experimental models have converged on common pathological processes, including mitochondrial dysfunction, oxidative stress, and neuroinflammation. Increasing evidence supports a multistep model, also known as the exposome paradigm of ALS, in which genetic background, aging, and acquired environmental or infectious insults collectively influence motor neuron vulnerability. These multiple \"hits\" include factors such as environmental exposures and infections, including viral infection and endogenous retroviral activation. Experimental studies in animal models show that the neurological consequences of infection can depend strongly on host susceptibility. Here, we review models of ALS in which genetic and environmental factors converge on shared pathways of cellular stress and neuroinflammation, ultimately culminating in ALS-like disease. Understanding how the nature, timing, and combination of these insults influence motor neuron resilience may help inform the development of more representative experimental models, biomarkers of susceptibility, and therapeutic strategies.",
-      "journal": "Neurobiology of disease",
-      "authors": [
-        "Kang TW",
-        "Ramakrishnan K",
-        "Ramakrishna A",
-        "Maredia Z",
-        "Novotny R",
-        "Wynn L",
-        "Zuberi F",
-        "Rehan Z",
-        "Welsh CJ",
-        "Brinkmeyer-Langford C"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186979/"
-    },
-    {
-      "id": "pmid-43183117",
-      "pmid": "43183117",
-      "doi": "10.1080/21678421.2026.2769753",
-      "title": "Efficacy and safety of pegcetacoplan, a complement C3 inhibitor, in adults with amyotrophic lateral sclerosis (MERIDIAN): a randomised, double-blind, placebo-controlled phase 2 clinical trial.",
-      "abstract": "Objective : To assess the efficacy and safety of pegcetacoplan, a self-administered, targeted, complement C3 and C3b inhibitor, in adults with sporadic amyotrophic lateral sclerosis (ALS). Methods : MERIDIAN, a multinational, randomised, double-blind, placebo-controlled phase 2 trial, enrolled patients (≥18 years of age) with sporadic ALS (El Escorial criteria), a slow vital capacity ≥60% of the predicted value, onset of ALS symptoms within 72 weeks before screening, and a total ALS Functional Rating Scale-Revised score of ≥30 at screening. Participants were randomised 2:1 to receive subcutaneous pegcetacoplan 1080 mg twice weekly or placebo for up to 52 weeks. The primary efficacy endpoint was the difference in the Combined Assessment of Function and Survival (CAFS) rank score (joint-rank score) at week 52. Safety was assessed mainly based on the incidence of treatment-emergent adverse events (TEAEs). ClinicalTrials.gov, NCT04579666. Results : Between September 30, 2020, and July 13, 2023, 249 participants were randomised to receive pegcetacoplan ( n = 169) or placebo ( n = 80). The primary endpoint analysis showed no significant difference between the pegcetacoplan and placebo groups (least squares mean [standard error] CAFS rank score: pegcetacoplan group, 123.0 [4.17] points; placebo group, 126.0 [6.89] points). Incidences of TEAEs, serious TEAEs, and infections were similar in both groups. There were no cases of meningococcal infections or TEAEs of sepsis. Conclusions : Pegcetacoplan did not slow disease progression or improve survival. The safety profiles of pegcetacoplan and placebo were similar. There is a continued medical need for therapies that slow functional decline and extend survival in patients with ALS.",
-      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
-      "authors": [
-        "Maragakis NJ",
-        "Estol CJ",
-        "Mandrioli J",
-        "Zhang Y",
-        "Van Den Berg LH"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43183117/"
-    },
-    {
-      "id": "pmid-43186638",
-      "pmid": "43186638",
-      "doi": "10.1021/acs.biochem.6c00633",
-      "title": "Polyol and Sugar Osmolytes Modulate the Aggregation of the Intrinsically Disordered TDP43 Low-Complexity Domain.",
-      "abstract": "Osmolytes produced under different stress conditions are known to stabilize globular proteins and prevent their aggregation. However, their effect on intrinsically disordered proteins has largely remained unexplored. Aggregates of TDP43 low-complexity domain (LCD), which is an intrinsically disordered protein, deposit in neurological diseases such as amyotrophic lateral sclerosis (ALS) and frontotemporal dementia. In the present study, we have used a series of polyols with an increasing number of hydroxyl groups and sugar osmolytes to understand their effect on the aggregation of TDP43-LCD. No detectable fibrils were observed under the experimental conditions at the highest concentrations of ethylene glycol, glycerol, xylitol, and sucrose using ThT fluorescence and atomic force microscopy (AFM). We monitored the osmolyte-induced conformational changes in TDP43-LCD fibrillation using intrinsic fluorescence, circular dichroism (CD), and Fourier transform infrared (FT-IR) spectroscopy, which showed varying effects. The net positive free energy of transfer of TDP43-LCD from water to polyols is higher in sorbitol than in glycerol, suggesting higher preferential hydration in the presence of sorbitol. However, increased viscosity of ethylene glycol and glycerol at higher concentrations also plays an important role in the prevention of TDP43-LCD fibrillation by increasing the lag time and decreasing the rate of aggregation. Interestingly, at an equimolar (2 M) concentration of polyols with increasing numbers of -OH, it has been observed that along with viscosity, the complex nature of preferential interactions also plays a decisive role. Our findings have broader implications for understanding the properties of disordered proteins under stress conditions in the presence of osmolytes and could have applications for the prevention of aggregation of disordered and unstable proteins.",
-      "journal": "Biochemistry",
-      "authors": [
-        "Neha",
-        "Mishra R"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186638/"
-    },
-    {
-      "id": "pmid-43185958",
-      "pmid": "43185958",
-      "doi": "10.1093/jnen/nlag128",
-      "title": "Putaminal dopaminergic dysfunction in amyotrophic lateral sclerosis shown by immunohistochemistry.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is increasingly recognized as a multisystem disorder extending beyond motor neurons. However, the neuropathological basis of dopaminergic dysfunction in ALS remains unclear. We investigated dopaminergic alterations in 29 autopsy-confirmed sporadic ALS-TDP cases by assessing putaminal dopamine transporter (DAT) and tyrosine hydroxylase (TH) immunoreactivity and examining their relationships with substantia nigra (SN) degeneration, trans-activation response DNA-binding protein 43 (TDP-43) pathology, Brettschneider and Nishihira stages, and antemortem DAT-SPECT and 99mTc-ECD-SPECT findings. Hierarchical cluster analysis was also performed. Moderate to severe reductions in putaminal DAT and TH were observed in 72% and 69% of cases, respectively; these reductions were associated with advanced pathological stages and frontotemporal lobar degeneration-TDP type B. Compared with 4 non-ALS controls, ALS cases showed significantly greater reductions in putaminal DAT and TH immunoreactivity, whereas SN degeneration did not differ significantly between groups. Cluster analysis identified 3 pathological patterns based on reductions in putaminal DAT and TH immunoreactivity and SN degeneration grades. These findings suggest that reduced putaminal DAT and TH immunoreactivity is a common pathological feature of ALS-TDP that may contribute to parkinsonian manifestations. Combined DAT-SPECT and neuromelanin-sensitive MRI may help characterize these alterations in vivo and provide potential biomarkers for future therapeutic studies.",
-      "journal": "Journal of neuropathology and experimental neurology",
-      "authors": [
-        "Honda H",
-        "Yamamoto A",
-        "Sakurada N",
-        "Yoshimura M",
-        "Watanabe A",
-        "Arahata H",
-        "Shijo M",
-        "Mori S",
-        "Irie KI",
-        "Terawaki K",
-        "Honda H",
-        "Fukui I",
-        "Kisu K",
-        "Miyamoto K",
-        "Kumazoe H",
-        "Sakae N",
-        "Sasagasako N"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43185958/"
-    },
-    {
-      "id": "pmid-43124613",
-      "pmid": "43124613",
-      "doi": "10.1021/acs.jcim.6c02386",
-      "title": "Structural Insights into the Coaggregation Mechanism of TTR and TDP.",
-      "abstract": "The self-aggregation of TTR and TDP proteins is closely associated with the treatment of TDP-43 proteinopathies. Recent experimental evidence suggests that TTR and TDP-43 can coaggregate in the cytoplasm of Amyotrophic lateral sclerosis (ALS) patients and disease models. However, their coaggregation molecular mechanisms are unknown. Herein, we investigated the conformational ensembles of TTR, TDP, and TTR-TDP systems, respectively, employing all-atom replica exchange molecular dynamics (REMD), molecular dynamics (MD), and coarse grain (CG) MD simulation methods. Analyses reveal that TTR-TDP heterohexamer can assemble into closed/open β-barrel structures, but TTR/TDP homohexamer can form bilayer structures, implying the distinct coaggregation property of the TTR-TDP heterohexamer. Compared to TTR/TDP systems, the TTR-TDP system has a higher β-sheet content, longer β-strands and larger β-sheets, suggesting the stronger coaggregation ability of the TTR-TDP heterohexamer. Further analyses reveal that the hydrophobic interactions play the pivotal role in driving the coaggregation of TTR and TDP. These findings may provide a deeper understanding of the pathogenesis of related amyloid diseases and prove the development of novel therapeutic strategies.",
-      "journal": "Journal of chemical information and modeling",
-      "authors": [
-        "Li X",
-        "Cao Y",
-        "Zhan K",
-        "Zhu Y",
-        "Zhao Q",
-        "Chen Y",
-        "Li H"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43124613/"
-    },
-    {
-      "id": "pmid-43188780",
-      "pmid": "43188780",
-      "doi": "10.1002/mus.70487",
-      "title": "Surface EMG Form-Factor Analysis as a Complementary Biomarker in Amyotrophic Lateral Sclerosis.",
-      "abstract": "Form-factor analysis characterizes the morphology of the voluntary surface electromyographic interference pattern. We assessed whether form-factor parameters recorded from the abductor pollicis brevis reflect lower motor neuron dysfunction and distinguish amyotrophic lateral sclerosis (ALS) from ALS mimics. Bilateral recordings were obtained from 65 participants with ALS and 54 ALS mimics. The power-law scaling coefficient (K) and exponent (λ) were calculated. Mixed-effects models tested associations with weakness, Spearman correlations assessed relationships with compound muscle action potential amplitude, motor unit number index, and clinical measures, and receiver operating characteristic analysis assessed discrimination. In ALS, muscle weakness was associated with a more negative λ (adjusted difference. -0.064, p = 0.002) and higher log2(K) (β = 0.525, p = 0.002), corresponding to 44% higher K. Comparable associations were not demonstrated in ALS mimics. More negative λ and higher K correlated with lower compound muscle action potential (CMAP) amplitude and motor unit number index (MUNIX), greater total and upper-limb weakness, and poorer fine-motor function. λ and log2(K) demonstrated moderate discrimination between ALS and ALS mimics (AUC = 0.699 and 0.698, respectively). Adding either parameter to a model containing CMAP amplitude and MUNIX did not significantly improve discrimination. Form-factor parameters reflect clinically relevant lower motor neuron dysfunction and may aid ALS diagnosis. This non-invasive measure is readily derived from surface electromyography; multicentre studies should establish its diagnostic and longitudinal utility.",
-      "journal": "Muscle & nerve",
-      "authors": [
-        "Ianigro M",
-        "Calma AD",
-        "Menon P",
-        "Pavey N",
-        "Vucic S"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43188780/"
-    },
-    {
-      "id": "pmid-43181567",
-      "pmid": "43181567",
-      "doi": "10.1038/s41418-026-01945-w",
-      "title": "TGF-β inhibition ameliorates reactive ALS astrocyte sub-states at single-cell resolution.",
-      "abstract": "In amyotrophic lateral sclerosis (ALS), astrocytes become reactive, ultimately contributing to neuronal death. Upregulation of TGF-β signalling has been implicated in astrocyte-mediated neurodegeneration in ALS. However, whether TGF-β drives cell-autonomous astrocyte reactive transformation, potentially by altering astrocyte reactive sub-states, remains unknown. To address this, we inhibited TGF-β in hiPSC derived ALS astrocytes carrying VCP mutations, known to cause familial ALS, and performed single-cell RNA sequencing, single-cell proteomics and functional studies informed by our analyses. We identified changes in the proportion of transcriptomic reactive sub-states characterised by mitochondrial dysfunction and markers of reactive transformation. Importantly, these sub-states selectively upregulated an isoform-restricted TGF-β2-betaglycan axis and were ameliorated following TGF-β inhibition. Single-cell mass spectrometry-based proteomics validated these findings, revealing a VCP mutant subpopulation featuring increased translation and proinflammatory protein expression, which was similarly abrogated by TGF-β inhibition. Finally, secretome profiling revealed an upregulation of inflammatory mediators in VCP mutant astrocyte conditioned media, and increased motor neuron apoptosis was rescued when TGF-β was inhibited in VCP mutant astrocytes. Together, our findings reveal that human VCP mutant astrocytes feature dysregulated cell-autonomous reactive sub-states, driven by TGF-β activation, which partially recapitulate astrocyte dysregulation identified in patient postmortem single-cell studies. Inhibiting TGF-β rescues dysregulated VCP mutant sub-states and astrocyte-mediated neurotoxicity. These results collectively indicate that selective TGF-β pathway inhibition in astrocytes may be a potential therapeutic approach for ALS.",
-      "journal": "Cell death and differentiation",
-      "authors": [
-        "Majewski S",
-        "Lattke M",
-        "Auchynnikava T",
-        "Franklin H",
-        "Tuersley J",
-        "Wang Y",
-        "Kent L",
-        "Slawinski H",
-        "Ground E",
-        "Gomes BF",
-        "Heslegrave A",
-        "Howell M",
-        "Skehel M",
-        "Isaacs AM",
-        "Clarke BE",
-        "Patani R"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43181567/"
-    },
-    {
-      "id": "pmid-43186733",
-      "pmid": "43186733",
-      "doi": "10.1016/j.neuint.2026.106307",
-      "title": "The EIF4EBP1/eIF4E cap-dependent translation axis is associated with autophagic blockade and HIF-1α/STAT3 dysregulation in SOD1-G93A ALS.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disease characterized by progressive motor neuron loss, with no curative treatment available. Dysregulated cap-dependent translation and impaired autophagy are emerging as convergent pathological mechanisms in ALS, but how the EIF4EBP1/eIF4E translational axis contributes to motor neuron injury remains unclear. Here, we used SOD1-G93A transgenic mice and NSC34 motor neuron-like cells transiently transfected with hSOD1-G93A to investigate the role of this axis in ALS. In the spinal cord of SOD1-G93A mice, total EIF4EBP1, total eIF4E, and their phosphorylated forms (p-EIF4EBP1-Thr37/46 and p-eIF4E-Ser209) were all significantly elevated, along with the respective normalized ratios. In hSOD1-G93A NSC34 cells, these proteins were similarly upregulated, although the p-EIF4EBP1/EIF4EBP1 ratio showed only a non-significant increase. Bioinformatic analysis of GEO datasets combined with published literature identified HIF-1α and STAT3 as candidate downstream effectors. EIF4EBP1 knockdown reduced HIF-1α protein and the p-STAT3/STAT3 ratio, elevated the LC3-II/LC3-I ratio, attenuated P62 accumulation, improved cell viability, and reduced mutant SOD1 accumulation in hSOD1-G93A cells. These findings suggest that the EIF4EBP1/eIF4E axis may contribute to autophagic impairment and motor neuron injury in SOD1-G93A ALS, possibly through HIF-1α/STAT3-associated signaling, and may represent a potential target for further preclinical investigation.",
-      "journal": "Neurochemistry international",
-      "authors": [
-        "Zhang Y",
-        "Wei K",
-        "Xu M",
-        "Ma T"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186733/"
-    },
-    {
-      "id": "pmid-43187875",
-      "pmid": "43187875",
-      "doi": "10.1007/s12035-026-06359-w",
-      "title": "Upregulation of Damage-Associated Molecular Patterns (DAMP) Recognition Pathways in Amyotrophic Lateral Sclerosis Identified in the Cross-Study Transcriptomic Analysis.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disease affecting motor neurons, in which the underlying pathological cellular dysregulation remains incompletely understood. Multiple studies have employed transcriptomic techniques to explore ALS-specific alterations in cellular transcriptional activity and identify differentially expressed genes (DEGs). Due to the heterogeneous nature of the disease, functional redundancy of genes and the complexity of molecular pathways, it is difficult to discern key disease-associated genes, resulting in studies often disagreeing. By systematically comparing data from multiple independent transcriptomic studies, we aim to find robust gene or pathway changes that underlie disease development and progression, providing a broader perspective on the dysregulation of cellular processes contributing to ALS. Although no gene/functional term was identified to be shared by all datasets due to the high inter-study variability, the investigation of the most shared genes/functional terms highlighted a robust upregulation of immune response in sALS spinal cord, especially the pathways related to damage-associated molecular patterns (DAMP) recognition and disease-associated microglia (DAM) activation. This result further supported the prevalence of neuroinflammation in ALS, and identified specific disrupted genes and cells as potential therapeutic targets.",
-      "journal": "Molecular neurobiology",
-      "authors": [
-        "Ho AK",
-        "Connor JP",
-        "Ahmed S",
-        "Cassidy J",
-        "Droop AP",
-        "Chen HJ"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43187875/"
     }
   ]
 }

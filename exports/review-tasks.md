@@ -16,8 +16,18 @@
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
+- [ ] Modeling Time to Gastrostomy Intervention in 肌萎缩侧索硬化症: Multicohort Longitudinal Trajectory and Survival Analysis. (pmid-43233480)
+  - https://pubmed.ncbi.nlm.nih.gov/43233480/
+- [ ] 待复核翻译：Goal Attainment Scale Light Captures Clinically Meaningful Changes in Adolescents and Adults with Spinal Muscular Atrophy Treated with Risdiplam. (pmid-43231355)
+  - https://pubmed.ncbi.nlm.nih.gov/43231355/
+- [ ] [疑似误收] 待复核翻译：Selling Longevity: A Narrative Review of the Gap Between the Evidence of ‘Anti-ageing’ and Commercial Claims (epmc-PMC-PMC13895716)
+  - https://europepmc.org/article/PMC/PMC13895716
 - [ ] Join MND Research Online Platform Enabling Research Participation for People Living With 运动神经元病 in the United Kingdom: Development and Pilot Study. (pmid-43227373)
   - https://pubmed.ncbi.nlm.nih.gov/43227373/
+- [ ] Camptocormia as the presenting motor manifestation of 肌萎缩侧索硬化症-额颞叶痴呆 overlap syndrome. (pmid-43139656)
+  - https://pubmed.ncbi.nlm.nih.gov/43139656/
+- [ ] [疑似误收] 待复核翻译：Biobank-scale associations of the AR CAG repeat. (pmid-43098724)
+  - https://pubmed.ncbi.nlm.nih.gov/43098724/
 - [ ] [疑似误收] 待复核翻译：Molecular mimicry as a potential link between periodontal and neurodegenerative disease (epmc-PMC-PMC13890950)
   - https://europepmc.org/article/PMC/PMC13890950
 - [ ] [疑似误收] 待复核翻译：Beyond the gut–brain axis: neuroprotective roles of fermentation-derived bioactive peptides, postbiotics, and microbial metabolites (epmc-PMC-PMC13892717)
@@ -26,32 +36,22 @@
   - https://europepmc.org/article/PMC/PMC13893015
 - [ ] [疑似误收] 待复核翻译：The endocrine disrupting chemicals genistein and MEHP, alone or mixed, alter the functions and interactions of macrophages and spermatogonia in basal and inflammatory conditions (epmc-PMC-PMC13889809)
   - https://europepmc.org/article/PMC/PMC13889809
+- [ ] [疑似误收] 待复核翻译：Comment on 'A membrane-disruptive action of VBIT-4 challenges its role as a widely used VDAC1 oligomerization inhibitor'. (epmc-MED-43227022)
+  - https://doi.org/10.7554/elife.113529
+- [ ] [疑似误收] Communicating thoughts via machines: towards developing a general-purpose language 脑机接口. (epmc-MED-43118500)
+  - https://doi.org/10.1088/1741-2552/aec8af
 - [ ] Theories, mechanisms of action, and behavior change techniques targeting the psychological well-being of 运动神经元病 carers: A systematic review. (pmid-43219803)
   - https://pubmed.ncbi.nlm.nih.gov/43219803/
-- [ ] 待复核翻译：TIP60-mediated acetylation remodels pathological FUS condensates and promotes lysosome-dependent clearance. (pmid-43080154)
-  - https://pubmed.ncbi.nlm.nih.gov/43080154/
 - [ ] [疑似误收] 待复核翻译：Bypassing the Blood-Brain Barrier: A Dual-Axis Framework for Huntington's Disease Utilizing Glymphatic-Lymphatic Clearance and In Situ Chaperone Synthesis (epmc-PMC-PMC13889031)
   - https://europepmc.org/article/PMC/PMC13889031
+- [ ] [疑似误收] 待复核翻译：Mapping evidence on lifestyle and medical interventions for type 2 diabetes management in adults across the Gulf Cooperation Council (GCC): protocol for an evidence and gap map. (epmc-MED-43228428)
+  - https://doi.org/10.1136/bmjopen-2026-128340
+- [ ] [疑似误收] 待复核翻译：Enhanced legumain activity links progranulin deficiency to TDP-43 pathology in frontotemporal lobar degeneration. (epmc-MED-43223945)
+  - https://doi.org/10.1038/s41467-026-80518-4
+- [ ] [疑似误收] 待复核翻译：Protein kinase CK2 (casein kinase-2): structure, mechanism of action, biology, diseases and therapeutic targets. (epmc-MED-43222164)
+  - https://doi.org/10.1186/s43556-026-00705-z
 - [ ] [疑似误收] 线粒体l ROS and delayed autophagosome formation limit optineurin-mediated mitophagy in neurons. (epmc-MED-43221975)
   - https://doi.org/10.1083/jcb.202604109
-- [ ] [疑似误收] [小胶质细胞: guardians or contributors to neurodegenerative diseases?] (epmc-MED-43220947)
-  - https://doi.org/10.1051/medsci/2026207
-- [ ] Theories, mechanisms of action, and behavior change techniques targeting the psychological well-being of 运动神经元病 carers: A systematic review. (epmc-MED-43219803)
-  - https://doi.org/10.1017/s147895152610457x
-- [ ] [高优先级] From dysbiosis to disease modification: Triangulating causal evidence for the gut microbiome in Alzheimer's disease, Parkinson's disease, and 肌萎缩侧索硬化症. (pmid-43217959)
-  - https://pubmed.ncbi.nlm.nih.gov/43217959/
-- [ ] Perceptions and sentiments toward dietary patterns, supplement use, and feeding adaptations among users of the 肌萎缩侧索硬化症 subreddit: a mixed-methods study. (pmid-43217596)
-  - https://pubmed.ncbi.nlm.nih.gov/43217596/
-- [ ] Cellular senescence in ageing and neurodegenerative disorders: Molecular mechanisms, 生物标志物s, and therapeutic strategies. (pmid-42918387)
-  - https://pubmed.ncbi.nlm.nih.gov/42918387/
-- [ ] [疑似误收] 待复核翻译：Factors underlying differences in organ donation for transplantation among apparently homogeneous countries. (epmc-MED-43214301)
-  - https://doi.org/10.5662/wjm.125060
-- [ ] 待复核翻译：Mutant FUS increases m&lt;sup&gt;6&lt;/sup&gt;A levels through ALKBH5 repression, and their normalization alleviates ALS pathology in vivo. (epmc-MED-43216903)
-  - https://doi.org/10.1038/s44319-026-01056-0
-- [ ] [疑似误收] Antifouling Nanointerface Engineering for Stable Faradaic EIS Detection of 神经丝轻链 (epmc-PMC-PMC13879485)
-  - https://europepmc.org/article/PMC/PMC13879485
-- [ ] Case Report: FUS-associated 肌萎缩侧索硬化症 with anti-neurofascin-186 seropositivity: a diagnostic pitfall (epmc-PMC-PMC13877351)
-  - https://europepmc.org/article/PMC/PMC13877351
 - [ ] [高优先级] 肌萎缩侧索硬化症 (ALS), a Complex Interaction of Genes, Metabolism, and Environment: Precision Medicine Applied to ALS (trial-NCT07959003)
   - https://clinicaltrials.gov/study/NCT07959003
 - [ ] [高优先级] Evaluation of a Structurally Suitable Neck Exoskeleton in Patients With 肌萎缩侧索硬化症 (trial-NCT07491562)
