@@ -1,14 +1,135 @@
 {
-  "updatedAt": "2026-12-24T02:32:57.597Z",
+  "updatedAt": "2026-12-25T02:30:12.913Z",
   "period": {
     "days": 10,
-    "from": "2026-12-15",
-    "to": "2026-12-24"
+    "from": "2026-12-16",
+    "to": "2026-12-25"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 26,
+  "count": 30,
   "articles": [
+    {
+      "id": "pmid-43071990",
+      "pmid": "43071990",
+      "doi": "10.1088/1741-2552/aec594",
+      "title": "BCI-FIT: feasibility of a customization protocol for communication brain-computer interface systems.",
+      "abstract": "Objective. The BCI functional implementation toolkit is a flexible, user-centered, interdisciplinary customization protocol for non-implantable communication brain-computer interface (cBCI) systems. Here we describe the protocol and present results of a non-experimental exploratory study of the feasibility of this approach and its effects on accuracy, speed, and user experience. Approach. Five participants with speech and/or physical impairments resulting from amyotrophic lateral sclerosis completed calibration and copy-spelling tasks with both customized and non-customized versions of a non-implantable cBCI over multiple visits. System customization was adjusted after each visit based on typing performance, participant preferences, clinical observations, brain signal characteristics, and results of simulations and other offline exploration. Main results. Three participants demonstrated consistently high typing accuracy under both conditions, with better typing speed and/or user experience under the customized condition. Two participants had low typing accuracy that did not improve with system customization. The subset of parameters modified, and how they were modified, varied widely across participants due to their different needs and preferences. Participants with high typing accuracy reported that system customization led to improvements in comfort, workload, typing performance, and aesthetic appeal. Significance. Customization may improve cBCI typing performance and user experience for some individuals with disabilities, but additional investigation is needed. Participant preferences, clinical observations, brain-signal characteristics, simulation results, and typing performance all influenced customization decisions. Additional customization options could support successful cBCI use for a wider range of users.",
+      "journal": "Journal of neural engineering",
+      "authors": [
+        "Peters B",
+        "Klee D",
+        "Kinsella M",
+        "Hendin Y",
+        "Lawhead M",
+        "Memmott T",
+        "Oken B",
+        "Fried-Oken M"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071990/"
+    },
+    {
+      "id": "pmid-43234695",
+      "pmid": "43234695",
+      "doi": "10.1016/j.freeradbiomed.2026.12.024",
+      "title": "Corrigendum to \"Supplementation with conjugated linoleic acid ameliorates the level of some Nrf2-activated systemic markers in patients with amyotrophic lateral sclerosis: a proof-of-principle study\" [Free Radic. Biol. Med. 250 (2026) 312-320].",
+      "abstract": "",
+      "journal": "Free radical biology & medicine",
+      "authors": [
+        "Biscardi T",
+        "Pepe R",
+        "Cortini E",
+        "Luongo D",
+        "Notariale R",
+        "Sharbafshaaer M",
+        "Trojsi F",
+        "Bergamo P"
+      ],
+      "publicationTypes": [
+        "Published Erratum"
+      ],
+      "publishedAt": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234695/"
+    },
+    {
+      "id": "pmid-43239872",
+      "pmid": "43239872",
+      "doi": "10.1021/acs.jpcb.6c07311",
+      "title": "Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex.",
+      "abstract": "Intrinsically disordered proteins drive liquid-liquid phase separation (LLPS) through dynamic interactions with RNA, known as fuzzy interactions, yet the molecular mechanisms underlying fuzzy complex formation remain poorly understood. Here, we investigated the interactions between a fragment of the wild-type (WT) RGG1 region (Y239-G249) of Fused in Sarcoma (FUS) and a five-nucleotide oligouracil (U5), as well as the corresponding complexes containing the amyotrophic lateral sclerosis (ALS)-associated mutation R244C and functional mutations R244A and R244K, using conventional molecular dynamics, molecular docking, Parallel Cascade Selection Molecular Dynamics (PaCS-MD) simulations, and Markov state modeling. Analysis of the free energy landscapes suggested that the fuzzy interactions involve the dynamic rearrangement of residue-nucleotide contact patterns, which interconverted over low free energy barriers in all complexes. A quantitative measure of landscape interconnectivity based on total persistence did not differ significantly between the WT complex and any of the mutant complexes. Residue 244 formed hydrogen bonds with U5 nonspecifically with respect to atom pairs, and its substitution shortened the lifetime of the contacts at this position and, for R244A and R244C, reduced their number. These findings provide a molecular framework for understanding how dynamic intermolecular contacts generate fuzzy protein-RNA interactions in an isolated 1:1 fragment-U5 system. We propose that this fuzziness may contribute to the multivalent assembly of longer protein-RNA complexes and biomolecular condensates.",
+      "journal": "The journal of physical chemistry. B",
+      "authors": [
+        "Kijima S",
+        "Iijima Y",
+        "Kitao A"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239872/"
+    },
+    {
+      "id": "pmid-43124233",
+      "pmid": "43124233",
+      "doi": "10.1021/acs.jpcb.6c03685",
+      "title": "Protonation-Coupled Rewiring of the Hydrogen-Bond Network Underlies Allosteric Dysfunction in the ALS-Linked K76E Mutant of Cyclophilin A.",
+      "abstract": "The recently discovered K76E mutation in cyclophilin A (PPIA) is associated with amyotrophic lateral sclerosis (ALS), yet the atomic-level mechanism driving its dysfunction remains elusive. Using constant pH molecular dynamics (CpHMD) simulations, we find that the distal K76E substitution is accompanied by changes in the protonation states of key histidine residues and in their local conformational environment. Because these protonation populations derive from a single 100 ns CpHMD trajectory per system, they may be sensitive to limited conformational sampling, and we treat them as provisional assignments rather than as converged equilibrium properties. In microsecond-scale fixed-charge simulations with these assignments, the hydrogen-bonding network around the active site is reorganized and the occupancy of contacts near the catalytic site is altered. The catalytic gatekeeper loops become more flexible and the correlation-based communication pathway linking the mutation site to the catalytic center is altered, without large-scale structural change. Our results suggest that coupled protonation-conformational changes, rather than direct active-site disruption, may contribute to the reduced activity of the K76E variant, underscoring the often-overlooked role of variable protonation states in disease-associated mutations; establishing this mechanism will require more extensive CpHMD sampling.",
+      "journal": "The journal of physical chemistry. B",
+      "authors": [
+        "Mukhopadhyay S",
+        "Chakrabarty S"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124233/"
+    },
+    {
+      "id": "pmid-43239662",
+      "pmid": "43239662",
+      "doi": "10.3724/abbs.2026229",
+      "title": "SERF1A regulates FUS condensation and stress granule dynamics through RNA-dependent interactions.",
+      "abstract": "Reduced condensate dynamics are widely assumed to promote pathological aggregation, particularly in stress granules enriched with disease-associated RNA-binding proteins. However, whether this relationship is intrinsically coupled remains unclear. Here, we identify the mammalian small EDRK-rich factor 1A (SERF1A) as a stress granule component that modulates the condensation behavior of the amyotrophic lateral sclerosis-associated RNA-binding protein fused in sarcoma (FUS). Using cellular analyses and reconstituted systems, we show that SERF1A modulates FUS condensation through RNA-dependent interactions. SERF1A reduces the molecular mobility of FUS within condensates while decreasing insoluble FUS accumulation and cytotoxicity under stress conditions. In reconstituted systems, RNA availability strongly influences the interaction between SERF1A and FUS, and disruption of RNA binding impairs the ability of SERF1A to promote co-condensation with FUS. In primary rat spinal cord neurons, SERF1A alleviates FUS-induced neuronal damage and reduces cytoplasmic mislocalization of mutant FUS. Together, these findings identify SERF1A as an RNA-dependent regulator of stress granule organization and suggest that reduced condensate dynamics are not intrinsically coupled to pathological aggregation in stress granules.",
+      "journal": "Acta biochimica et biophysica Sinica",
+      "authors": [
+        "Wang T",
+        "Zhao Y",
+        "Chen F",
+        "Peng K",
+        "Fonin AV",
+        "Shi X",
+        "Luo SZ"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239662/"
+    },
+    {
+      "id": "pmid-43237217",
+      "pmid": "43237217",
+      "doi": "10.1177/09287329261516558",
+      "title": "Wavelet-enhanced deep learning for early differential diagnosis of ALS and myopathy from surface EMG: A subject-wise validated framework.",
+      "abstract": "BackgroundAccurate differential diagnosis of Amyotrophic Lateral Sclerosis (ALS) and myopathy remains challenging due to overlapping electromyographic (EMG) features, and conventional manual interpretation introduces subjectivity and potential diagnostic inaccuracies.ObjectiveThis study proposes a hybrid framework integrating Discrete Wavelet Transform (DWT) with a 1D Convolutional Neural Network (CNN) for automated, accurate three-class classification (healthy, ALS, myopathy) using surface EMG signals.MethodsData from 300 participants (100 per class) were collected at Baqiyatallah Hospital, Tehran. For each subject, 15-s isometric contractions from three muscles (first dorsal interosseous, biceps, tibialis anterior) were recorded at 2000 Hz. After preprocessing, Daubechies-4 (5-level) DWT coefficients and statistical features were extracted and fed into a custom 1D-CNN. The model was evaluated using a rigorous subject-wise 5-fold cross-validation protocol to prevent data leakage.ResultsThe proposed model achieved a mean classification accuracy of 97.8% ± 0.6%, with per-class recall of 99.0% (healthy), 97.0% (ALS), and 97.8% (myopathy). This significantly outperformed a baseline CNN (84.0%) and conventional machine learning models such as Random Forest (94.0%). Notably, only one ALS case was misclassified as healthy, underscoring clinical safety, and an inference time of 42 ms on CPU supports near real-time application.ConclusionDWT-enhanced deep learning significantly improves diagnostic robustness and accuracy, offering a highly promising, computationally efficient tool for computer-aided neuromuscular diagnosis in clinical settings.",
+      "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
+      "authors": [
+        "Hojjati Najafabadi A",
+        "Namdarian P",
+        "Vali M"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237217/"
+    },
     {
       "id": "pmid-43231355",
       "pmid": "43231355",
@@ -50,6 +171,46 @@
       ],
       "publishedAt": "2026-12-23",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43233480/"
+    },
+    {
+      "id": "pmid-43235607",
+      "pmid": "43235607",
+      "doi": "10.1080/14728222.2026.2784665",
+      "title": "Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers.",
+      "abstract": "Neurodegeneration combines proteostatic, mitochondrial, synaptic and inflammatory disturbances with altered gene regulation. MicroRNAs (miRNAs) function primarily as post-transcriptional regulators; their activity is also governed by intracellular retention, degradation and extracellular export. Whether selective extracellular mature-miRNA export is a therapeutic control point rather than a consequence of injury remains uncertain. We distinguish nuclear precursor-miRNA transport from extracellular release of mature miRNAs and review RNA-binding proteins, sequence motifs, organelle routing and neuron-glia extracellular-vesicle (EV) communication. Mechanisms involving HuR/ELAVL1, HuD/ELAVL4 and other sorting factors are critically assessed. We compare direct miRNA intervention, natural or engineered EVs, selective export modulation and synthetic lipid carriers, emphasizing evidence quality and translational limitations. Selective miRNA routing could act as a cell-state-dependent rheostat, influencing both donor-cell repression and signals reaching recipient cells. This hypothesis remains preclinical. Validation requires causal tests in disease-relevant central nervous system (CNS) models, quantification of functional cargo delivery and recipient-cell target engagement, comparison with synthetic carriers, and reproducible manufacture and safety assessment. Broad EV inhibition or ELAVL suppression is unlikely to provide the necessary selectivity without further mechanistic definition.",
+      "journal": "Expert opinion on therapeutic targets",
+      "authors": [
+        "Mukherjee K",
+        "Bhattacharyya SN"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "publishedAt": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235607/"
+    },
+    {
+      "id": "pmid-43234913",
+      "pmid": "43234913",
+      "doi": "10.1038/s41564-026-02561-7",
+      "title": "The gut microbiome modulates the progression of amyotrophic lateral sclerosis.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a devastating neurodegenerative disease that can progress at varying rates between and within patients. However, the factors that influence progression rates remain largely unknown. Here we report distinct microbiome and metabolomic signatures associated with ALS progression. Rapid progression rates were transferable to a genetic mouse model of ALS following a faecal microbiota transplant from patients with accelerated disease. Focusing on microbial and metabolic markers shared by faecal microbiota transplant donors and mouse recipients, we identified Phocaeicola vulgatus as a microbial biomarker of slow progression. We found strain-level differences in P. vulgatus among patients with ALS and isolated a strain that delayed the onset and reduced the severity of motor dysfunction in mice, partially recapitulating the serum metabolic profiles of slow progressors. These findings link the gut microbiota to ALS progression and provide a potential therapeutic route using P. vulgatus strains and associated metabolites.",
+      "journal": "Nature microbiology",
+      "authors": [
+        "Panzetta ME",
+        "Mueller KD",
+        "Arnold JW",
+        "Perry R",
+        "Liu Y",
+        "Bedlack R",
+        "Valdivia RH"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234913/"
     },
     {
       "id": "pmid-43098724",
@@ -318,6 +479,29 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205769/"
     },
     {
+      "id": "pmid-43236153",
+      "pmid": "43236153",
+      "doi": "10.1136/bmjno-2026-001768",
+      "title": "Symptoms viewed as priorities for future drug treatments by people with amyotrophic lateral sclerosis: findings from a 759-person cross-sectional survey.",
+      "abstract": "Patient-focused outcome measurement requires understanding what aspects of health and treatment impacts are meaningful to people with lived experience of disease. To inform patient-focused outcome measurement in amyotrophic lateral sclerosis (ALS), the ALS Association surveyed US-based people with ALS about the symptoms that they most want to see addressed by future treatments, and then mapped results to recently published conceptual models of ALS signs, symptoms and health impacts. Participants were asked, with closed-ended questions, to identify their top treatment priorities from a list of nine items: salivation, speaking, swallowing, shoulder and arm strength, hand and finger strength, lower body strength, breathing ability, digestion and cognitive function. All participants were also asked an open-ended question about other symptoms of ALS that they would like addressed by future drug treatments. Responses were collected from 2 April to 31 May 2024. Quantitative data were analysed to identify top treatment priorities and assess correlations with disease onset and affected domains. Free-text responses were analysed with hybrid coding. Treatment priorities identified in the closed-ended and open-ended questions were mapped to three recently published conceptual models. 759 people with ALS and proxies answered a treatment priorities question. Breathing ability was the most common top priority (51.5%). Priorities were associated with onset and affected domains (p<0.05). There was high consistency between signs and symptoms reported as treatment priorities in our research and concepts in models published by Curtis et al and Nowell et al , supporting their content validity with patient experience data from a large sample. This work expands understanding of the signs and symptoms that people with ALS view as priorities for drug treatments. It complements extant literature on meaningful aspects of health in ALS and, with existing conceptual models, can support patient-focused outcome measurement.",
+      "journal": "BMJ neurology open",
+      "authors": [
+        "Peterson I",
+        "Lee AA",
+        "Chitale R",
+        "Brady JK",
+        "Pierce K",
+        "van Eijk RPA",
+        "Dave KD",
+        "Parvanta S"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236153/"
+    },
+    {
       "id": "pmid-43199567",
       "pmid": "43199567",
       "doi": "10.1038/s41556-026-02150-0",
@@ -501,106 +685,6 @@
       ],
       "publishedAt": "2026-12-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43199574/"
-    },
-    {
-      "id": "pmid-43191359",
-      "pmid": "43191359",
-      "doi": "10.5603/pjnns.116059",
-      "title": "Can we change the natural history of amyotrophic lateral sclerosis?",
-      "abstract": "",
-      "journal": "Neurologia i neurochirurgia polska",
-      "authors": [
-        "Sarnowska A"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43191359/"
-    },
-    {
-      "id": "pmid-43186989",
-      "pmid": "43186989",
-      "doi": "10.1016/j.bbadis.2026.168562",
-      "title": "Ile35 residue of SOD1 plays a key role in aggregate formation and eye degeneration in a Drosophila model of ALS.",
-      "abstract": "",
-      "journal": "Biochimica et biophysica acta. Molecular basis of disease",
-      "authors": [
-        "Yano K",
-        "Fujino Y",
-        "Nagai Y",
-        "Fujiwara N"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186989/"
-    },
-    {
-      "id": "pmid-43122568",
-      "pmid": "43122568",
-      "doi": "10.1096/fj.202601879RR",
-      "title": "Mitochondrial Dysfunction Precedes Decline in Respiratory Muscle Contractile Function in Amyotrophic Lateral Sclerosis Mice.",
-      "abstract": "Amyotrophic Lateral Sclerosis (ALS) is a debilitating motor neuron degenerative disease characterized by progressive motor neuron loss and destruction of the neuromuscular junction (NMJ), eventually leading to muscle paralysis. As the majority of patients with ALS ultimately succumb to respiratory failure, it is essential to understand the mechanisms for the decline in respiratory function during disease. Here, we conducted a longitudinal study using a well characterized hSOD1 G93A ALS mouse model to identify early signs of defects and to shed light on potential mechanisms for diaphragm dysfunction. Oxygen consumption of mitochondria isolated from the diaphragm muscles of hSOD1 G93A mice was impaired at high energy demands at 12 weeks old, and a further decline in hSOD1 G93A diaphragm function was observed at advanced (18 weeks old) and close to end stages (22 weeks old), compared with age-matched littermate controls without ALS. A progressive decrease in mitochondrial content in the diaphragm muscle was also detected. This mitochondrial functional decline parallels the pattern of the dismantlement of NMJ structure and precedes the impairment of diaphragm ex vivo and in vivo contractile function. A decrease in muscle strength in ALS-resistant soleus muscles mirrored the timeline of diaphragm muscles, which did not occur until close to disease end stage. Collectively, these findings demonstrate that mitochondrial bioenergetic dysfunction and a decrease in mitochondrial abundance are early features of diaphragm pathology that precedes overt contractile dysfunction during ALS disease progression, establishing a framework for future mechanistic and therapeutic studies targeting respiratory muscle dysfunction.",
-      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-      "authors": [
-        "Rua MT",
-        "Kunz EM",
-        "Zhong R",
-        "Harris EN",
-        "Kim K",
-        "Kapur K",
-        "Lim J",
-        "Ryan TE",
-        "Seven YB",
-        "Wei-LaPierre L"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43122568/"
-    },
-    {
-      "id": "pmid-43190489",
-      "pmid": "43190489",
-      "doi": "10.1002/hast.70077",
-      "title": "Shouting into the Void? Lessons from Public Comments on a Challenging ALS Drug Review.",
-      "abstract": "The U.S. Food and Drug Administration accepts public comments during advisory committee meetings, including those held to address challenging drug approvals. However, the ethical and regulatory function of this public engagement remains poorly defined. We conducted a qualitative and quantitative content analysis of 1,755 written comments submitted in 2022 to an advisory committee considering AMX0035, an investigational drug for the treatment of amyotrophic lateral sclerosis (ALS). Most commenters identified as ALS patients or family members, and 98 percent urged approval. Commenters provided important context, including about unmet need, tolerance for uncertain benefits and risks, and the clinical meaningfulness of trial data. Yet commenters also challenged the FDA's gatekeeping role and raised issues beyond its statutory authority, such as hope, impact on future drug development, and access concerns. The near-universal support for a drug that later proved ineffective and was withdrawn from the market raises ethical questions about the role and function of public engagement when patient testimony diverges from clinical evidence and regulatory approval criteria. Our findings suggest that public comment should be structured to draw out what patients, families, and the public are most uniquely positioned to contribute, including perspectives on the normative trade-offs at hand, context for how quantitative evidence translates qualitatively into lived experience, and insight into what counts as meaningful benefit or acceptable risk. We propose reforms to address these gaps through structured guidance for commenters, greater transparency about how public input influences regulatory decisions, and greater integration of public comment across the FDA's Patient-Focused Drug Development (PFDD) initiatives.",
-      "journal": "The Hastings Center report",
-      "authors": [
-        "Agaronov A",
-        "Ahluwalia M",
-        "Lynch HF"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43190489/"
-    },
-    {
-      "id": "pmid-43146390",
-      "pmid": "43146390",
-      "doi": "10.1096/fj.202601671RR",
-      "title": "Structure and Function of Mitofusin 1 and Its Role in Neurodegenerative Diseases Through the Mediation of Mitochondria-Associated Endoplasmic Reticulum Membranes.",
-      "abstract": "Mitofusin 1 (MFN1), a guanosine triphosphatase (GTPase) located on the outer mitochondrial membrane, plays a central role in mitochondrial fusion and contributes to the formation and maintenance of mitochondria-associated endoplasmic reticulum membranes (MAMs). This review systematically summarizes the structural characteristics and biological functions of MFN1 and discusses its involvement in the pathogenesis of neurodegenerative diseases (NDDs) through MAM-dependent mechanisms, thereby providing a theoretical basis for the development of targeted therapeutic strategies. MFN1 contains a conserved GTPase domain, helical bundle regions, and a C-terminal membrane-anchoring region. Primary structural studies support nucleotide-dependent G-domain dimerization and helical-domain rearrangement during mitochondrial tethering; however, the full-length membrane topology remains debated. Functionally, MFN1 maintains mitochondrial network integrity, promotes mitochondrial quality control, stabilizes MAMs, regulates Ca 2+ transfer between the endoplasmic reticulum and mitochondria, modulates apoptosis, and influences cellular energy metabolism. Reduced MFN1 expression or MFN1 dysfunction has been reported in several NDD models and patient-derived samples; however, the disease-specific regulatory mechanisms remain incompletely understood. MFN1 deficiency disrupts MAM architecture, impairs Ca 2+ homeostasis, exacerbates mitochondrial fragmentation, increases oxidative stress, and promotes neuronal death. MFN1 dysfunction is closely associated with amyloid-β pathology in Alzheimer's disease and α-synuclein aggregation in Parkinson's disease. It may also contribute to Huntington's disease and amyotrophic lateral sclerosis by disturbing mitochondrial dynamics, MAM stability, Ca 2+ signaling, and neuronal energy metabolism. Potential therapeutic approaches include small-molecule MFN1 activators, such as S89, and adeno-associated virus serotype 9 (AAV9)-based gene delivery strategies. However, these approaches remain at an early preclinical or conceptual stage, and challenges related to blood-brain barrier penetration, target specificity, long-term safety, and disease-model validation must be addressed. Overall, MFN1 appears to function as a key regulatory hub in NDD pathophysiology by modulating MAM integrity and mitochondrial homeostasis. Pharmacological or genetic targeting of MFN1 may therefore represent a potential strategy for the prevention and treatment of NDDs. Future studies should integrate structural biology, spatial organelle proteomics, transgenic animal models, and translational research to determine whether MFN1 is merely a downstream marker of mitochondrial stress or an active driver of neurodegenerative pathology.",
-      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-      "authors": [
-        "Chen L",
-        "Cheng L",
-        "Cao J",
-        "Yan Z",
-        "Peng F",
-        "Lv Y"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146390/"
     }
   ]
 }
