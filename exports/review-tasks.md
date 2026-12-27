@@ -16,6 +16,12 @@
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
+- [ ] The cognitive-behavioural architecture of 肌萎缩侧索硬化症. (pmid-43242344)
+  - https://pubmed.ncbi.nlm.nih.gov/43242344/
+- [ ] Apparent QTc prolongation with Bazett correction in 肌萎缩侧索硬化症 largely reflects heart-rate-related formula bias: a case-control study. (pmid-43242235)
+  - https://pubmed.ncbi.nlm.nih.gov/43242235/
+- [ ] 待复核翻译：Enhanced Neuronal Ketone-Body Metabolism in the Brain of Lepr db/db Mice with Obesity and Type 2 Diabetes. (pmid-43240867)
+  - https://pubmed.ncbi.nlm.nih.gov/43240867/
 - [ ] 待复核翻译：Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex. (pmid-43239872)
   - https://pubmed.ncbi.nlm.nih.gov/43239872/
 - [ ] 待复核翻译：SERF1A regulates FUS condensation and stress granule dynamics through RNA-dependent interactions. (pmid-43239662)
@@ -24,34 +30,22 @@
   - https://pubmed.ncbi.nlm.nih.gov/43237217/
 - [ ] Corrigendum to "Supplementation with conjugated linoleic acid ameliorates the level of some Nrf2-activated systemic markers in patients with 肌萎缩侧索硬化症: a proof-of-principle study" [Free Radic. Biol. Med. 250 (2026) 312-320]. (pmid-43234695)
   - https://pubmed.ncbi.nlm.nih.gov/43234695/
-- [ ] 待复核翻译：Protonation-Coupled Rewiring of the Hydrogen-Bond Network Underlies Allosteric Dysfunction in the ALS-Linked K76E Mutant of Cyclophilin A. (pmid-43124233)
-  - https://pubmed.ncbi.nlm.nih.gov/43124233/
-- [ ] BCI-FIT: feasibility of a customization protocol for communication 脑机接口 systems. (pmid-43071990)
-  - https://pubmed.ncbi.nlm.nih.gov/43071990/
-- [ ] [疑似误收] 待复核翻译：Endolysosomal-autophagy dysfunction as a convergent mechanism across neurodegenerative diseases (epmc-PMC-PMC13896924)
-  - https://europepmc.org/article/PMC/PMC13896924
 - [ ] [疑似误收] 待复核翻译：Intrinsic stabilization of RNP complexes by PTBP1/2 restrains pathological phase transitions and neurodegeneration in ALS (epmc-PPR-PPR1402193)
   - https://doi.org/10.21203/rs.3.rs-11522932/v1
 - [ ] [疑似误收] 待复核翻译：Neurithm: a BCI-based Deep Learning Algorithm that Generates Speech from EEG Signals (epmc-PPR-PPR1401787)
   - https://doi.org/10.12688/f1000research.174573.1
-- [ ] [疑似误收] 待复核翻译：Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers. (pmid-43235607)
-  - https://pubmed.ncbi.nlm.nih.gov/43235607/
+- [ ] [疑似误收] BCI-FIT: feasibility of a customization protocol for communication 脑机接口 systems. (epmc-MED-43071990)
+  - https://doi.org/10.1088/1741-2552/aec594
+- [ ] [疑似误收] 待复核翻译：Sleep-related breathing disorders in SBMA: high prevalence and paradoxical association between lower BMI and obstructive sleep apnea severity. (epmc-MED-43241738)
+  - https://doi.org/10.1016/j.jns.2026.126291
 - [ ] [疑似误收] 待复核翻译：Skeletal Lead from the Leaded Petrol Era and Its Potential Role in Neurodegenerative Disease: Hypothesis and Research Agenda (epmc-PPR-PPR1401958)
   - https://doi.org/10.20944/preprints202611.0877.v6
 - [ ] [疑似误收] 待复核翻译：Same Grip, Different Reserve: What Strength Testing Cannot See (epmc-PPR-PPR1401942)
   - https://doi.org/10.20944/preprints202612.2465.v1
+- [ ] [疑似误收] 待复核翻译：Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers. (epmc-MED-43235607)
+  - https://doi.org/10.1080/14728222.2026.2784665
 - [ ] The gut microbiome modulates the progression of 肌萎缩侧索硬化症. (epmc-MED-43234913)
   - https://doi.org/10.1038/s41564-026-02561-7
-- [ ] Modeling Time to Gastrostomy Intervention in 肌萎缩侧索硬化症: Multicohort Longitudinal Trajectory and Survival Analysis. (epmc-MED-43233480)
-  - https://doi.org/10.2196/93953
-- [ ] [疑似误收] 待复核翻译：Goal Attainment Scale Light Captures Clinically Meaningful Changes in Adolescents and Adults with Spinal Muscular Atrophy Treated with Risdiplam. (epmc-MED-43231355)
-  - https://doi.org/10.1007/s40120-026-01113-9
-- [ ] [疑似误收] 待复核翻译：Gasdermin D: Molecular Mechanisms, Biological Functions, Diseases, and Therapeutic Targets (epmc-PMC-PMC13897469)
-  - https://europepmc.org/article/PMC/PMC13897469
-- [ ] [疑似误收] 待复核翻译：Organoid Transplantation: Potential Applications and Future Directions (epmc-PMC-PMC13897499)
-  - https://europepmc.org/article/PMC/PMC13897499
-- [ ] [疑似误收] 待复核翻译：Bile acid metabolism and homeostasis: from signaling to therapy. (epmc-MED-43228752)
-  - https://doi.org/10.1038/s41392-026-03144-y
 - [ ] [高优先级] 肌萎缩侧索硬化症 (ALS), a Complex Interaction of Genes, Metabolism, and Environment: Precision Medicine Applied to ALS (trial-NCT07959003)
   - https://clinicaltrials.gov/study/NCT07959003
 - [ ] [高优先级] Evaluation of a Structurally Suitable Neck Exoskeleton in Patients With 肌萎缩侧索硬化症 (trial-NCT07491562)

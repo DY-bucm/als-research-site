@@ -1,14 +1,66 @@
 {
-  "updatedAt": "2026-12-25T02:30:12.913Z",
+  "updatedAt": "2026-12-27T01:27:35.277Z",
   "period": {
     "days": 10,
-    "from": "2026-12-16",
-    "to": "2026-12-25"
+    "from": "2026-12-18",
+    "to": "2026-12-27"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 30,
+  "count": 25,
   "articles": [
+    {
+      "id": "pmid-43242344",
+      "pmid": "43242344",
+      "doi": "10.1093/brain/awag444",
+      "title": "The cognitive-behavioural architecture of amyotrophic lateral sclerosis.",
+      "abstract": "Cognitive and behavioural impairment affects a substantial proportion of patients with amyotrophic lateral sclerosis (ALS), and is currently described through the categorical Strong consensus criteria. Whether cognitive-behavioural impairment is more appropriately represented as discrete diagnostic categories or as a continuous multidimensional structure remains unresolved. We used a dimensional, person-centred approach to characterise its latent structure in a large population-based cohort. We studied 777 patients (453 men, 324 women; mean age at assessment 65.5 years, SD 11.0) from the Piemonte and Valle d'Aosta Register for ALS, each assessed with the Edinburgh Cognitive and Behavioural ALS Screen and the Frontal Systems Behavior Scale. Seven cognitive and behavioural indicators were entered into a mixed-mode latent class model. Phenotypes were validated against an independent neuropsychological battery, the Strong 2017 classification, and characterised in an exploratory longitudinal subgroup. The latent structure was organised along two weakly associated cognitive and behavioural dimensions (Spearman ρ=0.21, approximately 7% shared variance), giving rise to four reproducible phenotypes: Preserved (33.2%), Cognitive-only (29.5%), Behavioural-only (24.6%), and Severe/FTD (12.7%). Behavioural impairment emerged as an independent axis rather than the severe end of cognitive impairment. The phenotypes were only moderately concordant with the Strong categories (Cramér's V=0.479), the latent model being systematically more sensitive to sub-threshold impairment, and C9orf72 was enriched in the Severe/FTD phenotype (odds ratio 2.61, 95% confidence interval 1.08-6.31). In an exploratory longitudinal subgroup, the dimensional representation detected clinically relevant impairment before it became categorically manifest: patients classified as normal by Strong but dimensionally impaired were substantially more likely to convert to abnormal Strong categories during follow-up (odds ratio 6.97). Behaviour in ALS is not simply severe cognition: it varies along its own axis. The cognitive-behavioural phenotype is better represented as a position within two weakly associated dimensions than as a discrete diagnostic category, consistent with cognitive and behavioural change reflecting partly autonomous components of ALS-associated frontotemporal neurodegeneration rather than successive stages of a single process. The Strong criteria classify patients; the dimensional model locates them, revealing an autonomous behavioural axis that categorical thresholds obscure.",
+      "journal": "Brain : a journal of neurology",
+      "authors": [
+        "Palumbo F",
+        "Iazzolino B",
+        "Moglia C",
+        "Manera U",
+        "Matteoni E",
+        "Cabras S",
+        "Maccabeo A",
+        "Pellegrino G",
+        "Minerva E",
+        "Pascariu D",
+        "Passidomo V",
+        "Vasta R",
+        "Mora G",
+        "Callegaro S",
+        "D'Ovidio F",
+        "Canosa A",
+        "Calvo A",
+        "Chiò A"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242344/"
+    },
+    {
+      "id": "pmid-43242235",
+      "pmid": "43242235",
+      "doi": "10.1080/21678421.2026.2780575",
+      "title": "Apparent QTc prolongation with Bazett correction in amyotrophic lateral sclerosis largely reflects heart-rate-related formula bias: a case-control study.",
+      "abstract": "Objective : Resting heart rate (HR) is elevated in amyotrophic lateral sclerosis (ALS). The Bazett formula overestimates the corrected QT interval (QTc) at higher HRs; we assessed whether QTc prolongation in ALS reflects genuine repolarization abnormality or bias. Methods : In this case-control study, 317 ALS patients were compared with 317 age- and sex-matched controls. Patients were stratified by forced vital capacity. Multivariable linear regression used uncorrected QT as the dependent variable (model 1 adjusted for age, sex, body mass index, diabetes, and hypertension; model 2 additionally included HR). QT was corrected using the Bazett, Fridericia, and Framingham formulae. Results : HR was higher in ALS (79.5 vs. 71.3 bpm, p < 0.001). Uncorrected QT was shorter in ALS before HR adjustment ( β = -13.52 ms, p < 0.001) but no longer differed after adjustment ( β = -1.13 ms, p = 0.434); each 1-bpm increase shortened QT by 1.60 ms. Bazett-corrected QT (QTcB) was longer in ALS (425.2 vs. 417.6 ms, p < 0.001), but HR remained strongly associated with QTcB ( β = 0.91 ms/bpm, p < 0.001), whereas Fridericia and Framingham showed no significant residual association with HR (both p > 0.6). QTcB-Fridericia divergence increased with worsening FVC%pred strata ( p < 0.001), whereas Fridericia-corrected QT remained relatively stable. 85.2% of patients with prolonged QTcB were reclassified as normal using either formula. Conclusion : Bazett-corrected QTc prolongation in ALS may largely reflect HR-related bias rather than true prolongation of ventricular repolarization duration. Less HR-dependent formulae (e.g. Fridericia or Framingham) should be preferred.",
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "authors": [
+        "Gao J",
+        "Wu H",
+        "Chen Y",
+        "Ding X"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242235/"
+    },
     {
       "id": "pmid-43071990",
       "pmid": "43071990",
@@ -72,6 +124,29 @@
       ],
       "publishedAt": "2026-12-24",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43239872/"
+    },
+    {
+      "id": "pmid-43240867",
+      "pmid": "43240867",
+      "doi": "10.1016/j.neuint.2026.106312",
+      "title": "Enhanced Neuronal Ketone-Body Metabolism in the Brain of Lepr db/db Mice with Obesity and Type 2 Diabetes.",
+      "abstract": "Type 2 diabetes is associated with cognitive impairment, anxiety, and mood disorders. However, the impact of chronic hyperglycemia on cell type-specific cerebral energy metabolism remains poorly understood. Lepr db/db mice, a well-established model of severe obesity and type 2 diabetes, at 6 months of age, with age-matched controls, were evaluated for locomotor activity, anxiety-like behavior, and cerebral neurometabolism. Neuronal and astrocytic oxidative metabolism was evaluated in the cerebral cortex, hippocampus, and hypothalamus following administration of [2,4- 13 C 2 ]β-hydroxybutyrate (BHB) and [2- 13 C]acetate, respectively, using state-of-the-art ex vivo 1 H-[ 13 C]-nuclear magnetic resonance spectroscopy. The Lepr db/db mice exhibited reduced locomotor activity and an anxiety-like phenotype in the open field and elevated plus maze tests. Incorporation of 13 C from [2,4- 13 C 2 ]BHB into Glu C4 and GABA C2 was significantly increased (p≤0.0177) in the hippocampus and hypothalamus of Lepr db/db mice compared with age-matched controls. This led to enhanced BHB oxidation in both glutamatergic and GABAergic neurons across the brain, with the greatest increase observed in the hypothalamus (glutamatergic: 0.136±0.045 vs 0.069±0.010 μmol/g/min, p=0.0028; GABAergic: 0.022±0.009 vs 0.009±0.001 μmol/g/min, p=0.0036). In contrast, 13 C labeling of brain amino acids from [2- 13 C]acetate was unchanged, suggesting that astrocytic oxidative metabolism was not altered (p≥0.5805) in Lepr db/db mice. These metabolic changes were accompanied by increased hypothalamic expression of the neuronal glutamine transporter Snat2, Snat7 as well as Asct2, and reduced Snat5 expression. Additionally, hypothalamic Pomc transcript levels were reduced in these mice. These findings indicate enhanced neuronal oxidative metabolism and region-specific metabolic remodeling in the diabetic brain, a pattern that resembles early metabolic alterations reported in several neurodegenerative disorders, including Alzheimer's disease and amyotrophic lateral sclerosis.",
+      "journal": "Neurochemistry international",
+      "authors": [
+        "Vidyadharan S",
+        "Sreemantula AK",
+        "Akella A",
+        "Varadarajan KS",
+        "Singh S",
+        "Kumar JM",
+        "Kumar A",
+        "Patel AB"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240867/"
     },
     {
       "id": "pmid-43124233",
@@ -171,6 +246,25 @@
       ],
       "publishedAt": "2026-12-23",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43233480/"
+    },
+    {
+      "id": "pmid-43241738",
+      "pmid": "43241738",
+      "doi": "10.1016/j.jns.2026.126291",
+      "title": "Sleep-related breathing disorders in SBMA: high prevalence and paradoxical association between lower BMI and obstructive sleep apnea severity.",
+      "abstract": "Sleep-disordered breathing is an underrecognized complication of spinal and bulbar muscular atrophy (SBMA), but its clinical determinants remain poorly understood. We aimed to characterize sleep-disordered breathing in SBMA and identify clinical factors associated with obstructive sleep apnea (OSA) severity. Thirty-five adults with genetically confirmed SBMA were prospectively enrolled at a tertiary motor neuron disease center in South Korea and underwent full-night polysomnography. Clinical characteristics, pulmonary function, and polysomnographic parameters were evaluated according to the presence and severity of OSA. Sleep apnea was identified in 82.8% of patients, including OSA in 68.6% and central sleep apnea in 14.3%. Moderate-to-severe OSA was present in 31.4%. Among patients with OSA, those with moderate-to-severe OSA had significantly lower body mass index (BMI) than those with mild OSA (22.6 ± 1.6 vs. 25.7 ± 3.0 kg/m 2 , p = 0.008). BMI was inversely correlated with the apnea-hypopnea index (AHI) (r = -0.539, p = 0.010), whereas forced vital capacity (FVC) was not associated with AHI (r = -0.131, p = 0.562). Sleep apnea was common in SBMA, and greater OSA severity was associated with lower BMI, contrasting with the conventional obesity-related pattern of OSA. Conventional measures such as BMI and FVC may therefore not adequately reflect sleep-related respiratory involvement in SBMA.",
+      "journal": "Journal of the neurological sciences",
+      "authors": [
+        "Jeon JY",
+        "Han Y",
+        "Kang M",
+        "Park JS"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241738/"
     },
     {
       "id": "pmid-43235607",
@@ -277,6 +371,31 @@
       ],
       "publishedAt": "2026-12-22",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43227373/"
+    },
+    {
+      "id": "pmid-43241661",
+      "pmid": "43241661",
+      "doi": "10.1016/j.jmr.2026.108235",
+      "title": "Solid-state NMR studies of aggregated forms of the T-cell intracellular Antigen-1 (TIA-1).",
+      "abstract": "The T-cell intracellular antigen-1 (TIA-1) is a multifunctional RNA-binding protein that regulates alternative pre-mRNA splicing in the nucleus, is involved in apoptosis, controls mRNA translation and stability in the cytoplasm, and acts as a core nucleating factor for stress granule assembly during cellular adversity. Mutations in the glutamine-rich domain (QRD) of TIA-1 can lead to amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), promoting phase separation and altering stress granule (SG) dynamics. As model for full-length TIA-1, a construct containing the three RNA recognition motifs RRM1, RRM2 and RRM3, as well as the first 44 residues of the QRD, referred to as RRM123-Q44, is employed. We find that RRM123-Q44 aggregates in a concentration-independent manner, while the aggregation for the QRD peptide Q44 follows the expected concentration dependent primary nucleation behaviour. EM images of Q44 and RRM123-Q44 aggregates yield both droplet-like structures and amyloid fibrils. We employ MAS solid-state NMR to identify the rigid core of these TIA-1 aggregates. By comparison of NMR spectra obtained for RRM123-Q44 and Q44, we find that only very few additional side-chain resonances, in particular serine specific correlations, are observed for RRM123-Q44 in the PDSD experiment. We show by mutation that the linker connecting RRM1 and RRM2 is immobilized and rigid in the solid-state. We further demonstrate that this linker affects the aggregation kinetics of RRM123-Q44. INEPT based experiments suggest that the RRM domains remain folded in the aggregated state. Motivated by this observation, we employ a recently published cryo-EM structure of the QRD to investigate the spatial organization of the RRM domains around a TIA-1 fibril core. Our MD simulations show that the conformational flexibility of the connecting loops allows the folded RRM domains to be accommodated around the densely packed amyloid core. We employ a combination of MAS solid-state NMR, Differential Interference Contrast (DIC) microscopy, Electron Microscopy (EM), Thioflavin T (ThT) aggregation assays and Molecular Dynamics simulations to support our findings.",
+      "journal": "Journal of magnetic resonance (San Diego, Calif. : 1997)",
+      "authors": [
+        "Pradhan T",
+        "Sarkar R",
+        "Kachariya N",
+        "Meighen-Berger KM",
+        "Daripa P",
+        "Häupl M",
+        "Schwierz N",
+        "Feige MJ",
+        "Sattler M",
+        "Reif B"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241661/"
     },
     {
       "id": "pmid-43219803",
@@ -439,252 +558,6 @@
       ],
       "publishedAt": "2026-12-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43217889/"
-    },
-    {
-      "id": "pmid-43219186",
-      "pmid": "43219186",
-      "doi": "10.2174/0115680266525811261211051128",
-      "title": "Bioactive Neuroprotectants and PROTAC-Based Therapeutics in ALS: Advancing Precision CNS Therapy.",
-      "abstract": "Amyotrophic Lateral Sclerosis (ALS) is a fatal, heterogeneous motor neuron disease driven by convergent disturbances in proteostasis, RNA metabolism, mitochondrial function, oxidative balance, excitotoxicity, and neuroinflammation. Current therapies offer limited disease-modifying benefits, creating a need for mechanistically targeted strategies. This review evaluates neuroprotective bioactive compounds and Proteolysis-Targeting Chimeras (PROTACs) as complementary approaches to precision ALS treatment, with an emphasis on the strength of evidence, central nervous system delivery, target selection, and translational feasibility. Recent literature was critically evaluated across human studies, animal models, cellular systems, and mechanistic reports, while distinguishing canonical small-molecule PROTACs from BioPROTACs, oligonucleotide-based degraders, AUTOTACs, and other targeted-degradation modalities. Bioactive compounds, including polyphenols, flavonoids, terpenoids, and related natural products, can modulate oxidative stress, neuroinflammation, mitochondrial dysfunction, autophagy, and protein homeostasis. However, clinical evidence remains limited by variable exposure and bioavailability. Targeted protein degradation offers a distinct strategy for removing pathogenic proteins. TDP-43, misfolded SOD1, FUS, and selected proteostasis regulators are biologically relevant candidates, but the evidence remains predominantly preclinical. Recent BioPROTAC studies provide proof of concept for conformer- selective SOD1 degradation, whereas blood-brain barrier penetration, neuronal E3-ligase selection, off-target degradation, pharmacokinetics, and manufacturability remain major challenges. Integrating validated neuroprotective mechanisms with carefully selected targeted-degradation platforms may support biomarker-guided, genotype- and proteinopathy-informed ALS therapy. Translation will require rigorous target-engagement biomarkers, disease-relevant models, brainpenetrant chemistry or delivery systems, and prospective clinical validation. Combination approaches should be prioritized only when pharmacological compatibility, exposure, target engagement, and additive or synergistic biological benefit are demonstrated experimentally rather than inferred from mechanistic plausibility alone.",
-      "journal": "Current topics in medicinal chemistry",
-      "authors": [
-        "Singh DD"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219186/"
-    },
-    {
-      "id": "pmid-43205769",
-      "pmid": "43205769",
-      "doi": "10.1016/j.lfs.2026.124848",
-      "title": "Bioenergetics as a central regulator in amyotrophic lateral sclerosis: Insights from central, peripheral, and mitochondrial dynamics.",
-      "abstract": "To assess whether disturbance of energy metabolism contributes causally to Amyotrophic Lateral Sclerosis (ALS) or merely follows from it, and to identify where the energetic constraint acts within the motor unit. Narrative synthesis of primary human cohort, neuroimaging, metabolomic, genetic and experimental evidence. Quantitative findings were verified against their primary reports. Reviews were not used to support mechanistic or quantitative claims. Body mass index differences precede diagnosis by decades, whereas raised total cholesterol and triglycerides emerge mainly in the final six to seven years, a pattern more consistent with an early consequence of disease than with a long-term causal exposure. Hypermetabolism affects 41-55% of patients and predicts faster decline. Hypothalamic atrophy, peripheral metabolic remodelling and mitochondrial lesions in motor neurons together narrow the margin between the ATP a motor neuron requires and the ATP it can produce. ALS genes reach this endpoint by distinct routes: TDP-43 disassembles complex I, SOD1 impairs mitochondrial protein import and inhibits VDAC1, and C9orf72 poly(GR) degrades ATP5A1. Mitochondrial DNA released through the permeability transition pore activates cGAS-STING inflammatory signalling. The resulting microglial and astrocytic response withdraws metabolic support and helps convert a static deficit into a progressive one. Several of these lesions are experimentally reversible. Characterising ALS as a disorder of the energetic margin of the motor unit identifies measurable stratification variables and explains why trials of metabolic agents have largely been negative, while indicating that patient selection alone is unlikely to be sufficient.",
-      "journal": "Life sciences",
-      "authors": [
-        "Gunanathan K",
-        "Joshy EV",
-        "Venkataramana NK",
-        "Ramya EM",
-        "Rajaratnam S",
-        "Sivaramakrishnan V"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205769/"
-    },
-    {
-      "id": "pmid-43236153",
-      "pmid": "43236153",
-      "doi": "10.1136/bmjno-2026-001768",
-      "title": "Symptoms viewed as priorities for future drug treatments by people with amyotrophic lateral sclerosis: findings from a 759-person cross-sectional survey.",
-      "abstract": "Patient-focused outcome measurement requires understanding what aspects of health and treatment impacts are meaningful to people with lived experience of disease. To inform patient-focused outcome measurement in amyotrophic lateral sclerosis (ALS), the ALS Association surveyed US-based people with ALS about the symptoms that they most want to see addressed by future treatments, and then mapped results to recently published conceptual models of ALS signs, symptoms and health impacts. Participants were asked, with closed-ended questions, to identify their top treatment priorities from a list of nine items: salivation, speaking, swallowing, shoulder and arm strength, hand and finger strength, lower body strength, breathing ability, digestion and cognitive function. All participants were also asked an open-ended question about other symptoms of ALS that they would like addressed by future drug treatments. Responses were collected from 2 April to 31 May 2024. Quantitative data were analysed to identify top treatment priorities and assess correlations with disease onset and affected domains. Free-text responses were analysed with hybrid coding. Treatment priorities identified in the closed-ended and open-ended questions were mapped to three recently published conceptual models. 759 people with ALS and proxies answered a treatment priorities question. Breathing ability was the most common top priority (51.5%). Priorities were associated with onset and affected domains (p<0.05). There was high consistency between signs and symptoms reported as treatment priorities in our research and concepts in models published by Curtis et al and Nowell et al , supporting their content validity with patient experience data from a large sample. This work expands understanding of the signs and symptoms that people with ALS view as priorities for drug treatments. It complements extant literature on meaningful aspects of health in ALS and, with existing conceptual models, can support patient-focused outcome measurement.",
-      "journal": "BMJ neurology open",
-      "authors": [
-        "Peterson I",
-        "Lee AA",
-        "Chitale R",
-        "Brady JK",
-        "Pierce K",
-        "van Eijk RPA",
-        "Dave KD",
-        "Parvanta S"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43236153/"
-    },
-    {
-      "id": "pmid-43199567",
-      "pmid": "43199567",
-      "doi": "10.1038/s41556-026-02150-0",
-      "title": "ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling.",
-      "abstract": "T-cell-restricted intracellular antigen 1 (TIA1) is a stress granule-associated RNA-binding protein genetically linked to the neurodegenerative diseases amyotrophic lateral sclerosis and frontotemporal dementia but how TIA1 dysfunction promotes disease remains unclear. Here we identify cyclic GMP-AMP synthase (cGAS) as a translational target of TIA1 and uncover a stress granule-independent mechanism linking RNA dysregulation to innate immune activation. TIA1 binds the 3' untranslated region of cGAS mRNA and represses its translation. The amyotrophic lateral sclerosis- and frontotemporal dementia-associated TIA1 P362L mutation disrupts this interaction, resulting in elevated cGAS translation and enhanced cGAS-STING signalling in macrophages and microglia. In the setting of TDP-43 proteinopathy, TIA1 P362L potentiates cGAS-STING activation, promotes microglial responses, increases TDP-43 pathology and accelerates neurodegeneration in vivo. These findings establish TIA1 as a post-transcriptional regulator of cGAS and identify defective translational control of innate immune signalling as a mechanism linking RNA-binding protein dysfunction to neurodegeneration.",
-      "journal": "Nature cell biology",
-      "authors": [
-        "Zhao XF",
-        "Tian X",
-        "Liu M",
-        "Chen H",
-        "Lu YN",
-        "Xiang Q",
-        "Guo J",
-        "Wang H",
-        "Wang H",
-        "Chen P",
-        "Wu S",
-        "Feng B",
-        "Mackenzie IRA",
-        "Wang J"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199567/"
-    },
-    {
-      "id": "pmid-43199176",
-      "pmid": "43199176",
-      "doi": "10.1136/jnnp-2026-340251",
-      "title": "Are you sure it is functional? Keep motor neuron disease on your radar: lessons from 12 patients.",
-      "abstract": "",
-      "journal": "Journal of neurology, neurosurgery, and psychiatry",
-      "authors": [
-        "Kurtis MM",
-        "Almarcha-Menargues ML",
-        "Horga A",
-        "Casajus A",
-        "Esteban-Perez J",
-        "Pareés I"
-      ],
-      "publicationTypes": [
-        "Letter"
-      ],
-      "publishedAt": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199176/"
-    },
-    {
-      "id": "pmid-43198098",
-      "pmid": "43198098",
-      "doi": "10.1088/1873-4030/aecf83",
-      "title": "Interpretable subject-level classification of neurodegenerative diseases using sparse MODWT-based spectral entropy features.",
-      "abstract": "We evaluated whether temporal variation in plantar force spectral entropy could distinguish each of three patient groups from healthy controls in separate binary comparisons. We analyzed bilateral vertical ground reaction force recordings from 64 participants in the PhysioNet GaitNDD database, including 13 with amyotrophic lateral sclerosis (ALS), 20 with Huntington's disease (HD), 15 with Parkinson's disease (PD) and 16 healthy controls. We extracted 16 spectral entropy descriptors from four subbands of the maximal overlap discrete wavelet transform. Within each outer leave-one-subject-out fold, inner subject-wise validation selected the neighborhood component analysis regularization parameter and the number of descriptors. We averaged linear support vector machine scores across segments to classify each held-out participant. The median numbers of descriptors retained per outer fold were two for ALS, three for HD and two for PD. Accuracy was 93.1% for ALS (27/29, 95% confidence interval [CI] 78.0-98.1%), 91.7% for HD (33/36, 95% CI 78.2-97.1%) and 90.3% for PD (28/31, 95% CI 75.1-96.7%). The corresponding areas under the receiver operating characteristic curve (AUCs) were 0.942 (95% CI 0.813-1.000), 0.975 (95% CI 0.909-1.000) and 0.967 (95% CI 0.888-1.000). In every fold that retained the within-segment standard deviation of spectral entropy in the 1.56-3.13 Hz subband, higher values of this descriptor increased the score for the patient class, holding the other descriptors constant. For HD, the entropy model achieved a higher AUC than both the stride-timing model and the model based on age, sex and gait speed. For PD, only the stride-timing comparison favored the entropy model. For ALS, both paired AUC differences were inconclusive. These findings support independent evaluation of plantar force spectral entropy, particularly in HD.",
-      "journal": "Medical engineering & physics",
-      "authors": [
-        "Yildiz A",
-        "Zan H"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43198098/"
-    },
-    {
-      "id": "pmid-43223099",
-      "pmid": "43223099",
-      "doi": "10.1016/j.jns.2026.126281",
-      "title": "Population-based analysis of ALS mortality and geographic variation in Virginia.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease of uncertain etiology. Geographic variation in ALS mortality may generate hypotheses regarding environmental and population-level determinants. We evaluated ALS mortality patterns and geographic variation and spatial patterns in Virginia. Virginia ALS mortality data for 2000-2024 were analyzed. Age-adjusted mortality rates were calculated using the 2000 U.S. standard population. County- and independent-city-level rates were compared with the statewide rate using rate ratios and 95% confidence intervals, with false discovery rate (FDR) correction. Primary spatial analysis used hierarchical Bayesian BYM2 disease mapping; Global Moran's I and LISA were used as secondary exploratory analyses. Among 4253 eligible ALS-associated deaths, nine localities had nominally elevated conventional mortality rate ratios; only Roanoke County remained significant after FDR correction (RR = 1.88; 95% CI, 1.57-2.26). Bayesian disease mapping identified six localities with posterior probability ≥0.95 of relative mortality exceeding the statewide age-specific expectation: Roanoke County, Chesterfield, Botetourt, Accomack, Hanover, and Fauquier. Global Moran's I showed weak, nonsignificant positive spatial autocorrelation (I = 0.020; one-sided permutation p = 0.331). Virginia demonstrated geographic variation in ALS-associated mortality, including six localities with posterior evidence of elevated relative mortality. Global spatial autocorrelation was not statistically significant. These findings do not establish spatial clustering or increased ALS incidence and warrant further investigation.",
-      "journal": "Journal of the neurological sciences",
-      "authors": [
-        "Raymond J",
-        "Kurkjian K",
-        "Gwathmey K",
-        "Mohidul S",
-        "Hunt P",
-        "Larson T",
-        "Forlano L",
-        "Horton DK",
-        "Mehta P"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43223099/"
-    },
-    {
-      "id": "pmid-43199302",
-      "pmid": "43199302",
-      "doi": "10.1016/j.molmed.2026.11.008",
-      "title": "Roles for TDP-43 oxidation and PP1-GADD34 in ALS/FTD.",
-      "abstract": "Recent research has highlighted TAR DNA-binding protein 43 (TDP-43)'s oxidation by mitochondrial oxidative phosphorylation and its dynamic crosstalk with protein phosphatase 1 (PP1) and its cofactor GADD34. Importantly, this pathway may become misregulated in TDP-43-associated diseases such as amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD). In this forum, we discuss this mechanistic crosstalk and potential therapeutic angles for neurodegeneration.",
-      "journal": "Trends in molecular medicine",
-      "authors": [
-        "Ball HE",
-        "Wong YC"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199302/"
-    },
-    {
-      "id": "pmid-43198980",
-      "pmid": "43198980",
-      "doi": "10.1183/16000617.0235-2026",
-      "title": "Sex differences in ventilatory support across acute and chronic settings: a scoping review.",
-      "abstract": "Sex-related differences in the delivery and outcomes of ventilatory support and positive airway pressure (PAP) have been increasingly recognised, but evidence remains limited across acute and chronic settings. This scoping review mapped the available evidence on sex differences in acute ventilatory support, home mechanical ventilation (HMV) and PAP therapy for sleep disordered breathing (SDB). A scoping review was conducted following PRISMA-ScR guidelines. Three databases were searched on 29 April 2026. Eligible studies included adults receiving ventilatory support or PAP in acute or chronic settings that reported sex-stratified data or analyses of sex differences. Of 7936 records identified, 108 studies met the inclusion criteria, including 22 in acute respiratory failure, 14 in HMV and 72 in PAP for SDB. Evidence on prescription rates and ventilator settings was limited. In acute care, women were generally less likely to receive invasive mechanical ventilation and, in acute respiratory distress syndrome, received less lung-protective ventilation. In chronic HMV, men were more frequently prescribed ventilatory support, particularly for amyotrophic lateral sclerosis and obesity-hypoventilation syndrome. Findings regarding adherence, treatment effectiveness and mortality were inconsistent across HMV and PAP studies. Although PAP improved symptoms and clinical outcomes in both sexes, sex-specific differences in adherence and long-term outcomes varied substantially between studies. Sex appears to influence access to ventilatory support, ventilatory management and clinical outcomes. However, the evidence is heterogeneous and rarely reports prespecified sex-specific outcomes, limiting firm conclusions. Prospective studies designed to evaluate sex differences are needed to support equitable respiratory care.",
-      "journal": "European respiratory review : an official journal of the European Respiratory Society",
-      "authors": [
-        "Machado A",
-        "Jiménez-Gómez M",
-        "Cai J",
-        "Cysneiros A",
-        "Testelmans D",
-        "Schwarz EI",
-        "Duiverman M",
-        "Ribeiro C"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Scoping Review"
-      ],
-      "publishedAt": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43198980/"
-    },
-    {
-      "id": "pmid-43199574",
-      "pmid": "43199574",
-      "doi": "10.1038/s41586-026-11394-7",
-      "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing.",
-      "abstract": "TDP-43 proteinopathy is a hallmark of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) 1 . It is also common in Alzheimer's disease (AD) and limbic-predominant age-related TDP-43 encephalopathy (LATE) 2,3 , but its functional consequences are unclear. Here we show that TDP-43 pathology in AD is broadly associated with splicing abnormalities. We define a conserved TDP-43-dependent splicing signature in AD that includes AD-relevant mis-spliced mRNAs such as amyloid precursor protein (APP). TDP-43 drives the formation of elongated APP isoforms across ALS and FTD with TDP-43 proteinopathy (ALS/FTD-TDP) and AD, providing a mechanism for the long-standing observation of APP isoform dysregulation 4 . APP isoform imbalance correlates with and partially mediates the association between TDP-43 pathology and amyloid-β burden and is spatially associated with phosphorylated TDP-43 (pTDP-43) and mis-spliced STMN2 in LATE hippocampus. Our findings argue against a purely nuclear loss-of-function mechanism 5,6 and indicate that mis-splicing is driven also by cytoplasmic TDP-43 gain of function that co-sequesters splicing-regulatory RNA-binding proteins. Accordingly, knockdown of TDP-43-associated RNA-binding proteins recapitulates disease-relevant splicing changes in AD, ALS/FTD-TDP, and some of these proteins colocalize with cytoplasmic pTDP-43 in neuropathological samples. Our findings establish cytoplasmic TDP-43-driven splicing dysfunction as a key component of neurodegeneration, define disease-relevant mis-spliced mRNAs in AD, and unite AD, ALS and FTD-TDP through a shared mechanism of splicing factor sequestration.",
-      "journal": "Nature",
-      "authors": [
-        "van Zuiden W",
-        "Meimoun T",
-        "Bar C",
-        "Siany A",
-        "Abarbanel B",
-        "Moshe L",
-        "Yacovzada NS",
-        "Amzallag E",
-        "Rajkovic A",
-        "Alyagor L",
-        "Weizman E",
-        "Neumann M",
-        "Smith C",
-        "McDade K",
-        "Strange A",
-        "Kazu RS",
-        "Weinreich M",
-        "Buchman AS",
-        "Wang Y",
-        "Bennett DA",
-        "Zhao B",
-        "Jiang L",
-        "Bi J",
-        "Snyder MP",
-        "Morderer D",
-        "Garcia Morato J",
-        "Rossoll W",
-        "Reeves MM",
-        "Dickson DW",
-        "Prudencio M",
-        "Nelson PT",
-        "Glass JD",
-        "Trautwig AN",
-        "Chung M",
-        "McEachin ZT",
-        "Seyfried NT",
-        "Cooper-Knock J",
-        "Hornstein E"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199574/"
     }
   ]
 }
