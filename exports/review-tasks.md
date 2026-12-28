@@ -16,6 +16,8 @@
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
+- [ ] [高优先级] 反义寡核苷酸 delivery to the brain using low intensity pulsed ultrasound-mediated blood-brain barrier opening: a preclinical study. (pmid-43243099)
+  - https://pubmed.ncbi.nlm.nih.gov/43243099/
 - [ ] The cognitive-behavioural architecture of 肌萎缩侧索硬化症. (pmid-43242344)
   - https://pubmed.ncbi.nlm.nih.gov/43242344/
 - [ ] Apparent QTc prolongation with Bazett correction in 肌萎缩侧索硬化症 largely reflects heart-rate-related formula bias: a case-control study. (pmid-43242235)
@@ -28,12 +30,12 @@
   - https://pubmed.ncbi.nlm.nih.gov/43239662/
 - [ ] 待复核翻译：Wavelet-enhanced deep learning for early differential diagnosis of ALS and myopathy from surface EMG: A subject-wise validated framework. (pmid-43237217)
   - https://pubmed.ncbi.nlm.nih.gov/43237217/
-- [ ] Corrigendum to "Supplementation with conjugated linoleic acid ameliorates the level of some Nrf2-activated systemic markers in patients with 肌萎缩侧索硬化症: a proof-of-principle study" [Free Radic. Biol. Med. 250 (2026) 312-320]. (pmid-43234695)
-  - https://pubmed.ncbi.nlm.nih.gov/43234695/
 - [ ] [疑似误收] 待复核翻译：Intrinsic stabilization of RNP complexes by PTBP1/2 restrains pathological phase transitions and neurodegeneration in ALS (epmc-PPR-PPR1402193)
   - https://doi.org/10.21203/rs.3.rs-11522932/v1
 - [ ] [疑似误收] 待复核翻译：Neurithm: a BCI-based Deep Learning Algorithm that Generates Speech from EEG Signals (epmc-PPR-PPR1401787)
   - https://doi.org/10.12688/f1000research.174573.1
+- [ ] Corrigendum to "Supplementation with conjugated linoleic acid ameliorates the level of some Nrf2-activated systemic markers in patients with 肌萎缩侧索硬化症: a proof-of-principle study" [Free Radic. Biol. Med. 250 (2026) 312-320]. (epmc-MED-43234695)
+  - https://doi.org/10.1016/j.freeradbiomed.2026.12.024
 - [ ] [疑似误收] BCI-FIT: feasibility of a customization protocol for communication 脑机接口 systems. (epmc-MED-43071990)
   - https://doi.org/10.1088/1741-2552/aec594
 - [ ] [疑似误收] 待复核翻译：Sleep-related breathing disorders in SBMA: high prevalence and paradoxical association between lower BMI and obstructive sleep apnea severity. (epmc-MED-43241738)
@@ -44,8 +46,6 @@
   - https://doi.org/10.20944/preprints202612.2465.v1
 - [ ] [疑似误收] 待复核翻译：Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers. (epmc-MED-43235607)
   - https://doi.org/10.1080/14728222.2026.2784665
-- [ ] The gut microbiome modulates the progression of 肌萎缩侧索硬化症. (epmc-MED-43234913)
-  - https://doi.org/10.1038/s41564-026-02561-7
 - [ ] [高优先级] 肌萎缩侧索硬化症 (ALS), a Complex Interaction of Genes, Metabolism, and Environment: Precision Medicine Applied to ALS (trial-NCT07959003)
   - https://clinicaltrials.gov/study/NCT07959003
 - [ ] [高优先级] Evaluation of a Structurally Suitable Neck Exoskeleton in Patients With 肌萎缩侧索硬化症 (trial-NCT07491562)

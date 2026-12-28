@@ -1,14 +1,41 @@
 {
-  "updatedAt": "2026-12-27T01:27:35.277Z",
+  "updatedAt": "2026-12-28T02:05:56.789Z",
   "period": {
     "days": 10,
-    "from": "2026-12-18",
-    "to": "2026-12-27"
+    "from": "2026-12-19",
+    "to": "2026-12-28"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 25,
+  "count": 24,
   "articles": [
+    {
+      "id": "pmid-43243099",
+      "pmid": "43243099",
+      "doi": "10.1016/j.jconrel.2026.115665",
+      "title": "Antisense oligonucleotide delivery to the brain using low intensity pulsed ultrasound-mediated blood-brain barrier opening: a preclinical study.",
+      "abstract": "Antisense oligonucleotides (ASOs) hold promises for treating severe brain diseases driven by genetic mutations or dysregulated gene expression. However, their clinical use is constrained by poor blood-brain barrier (BBB) permeability. To bypass the BBB, approved ASOs currently require repeated, invasive intrathecal injections into the cerebrospinal fluid (CSF); yet even then, only limited amounts of drug reach the brain parenchyma. In this work, we hypothesized that intravenous (IV) ASO administration combined with transient BBB opening via low-intensity pulsed ultrasound (LIPU) and microbubbles could deliver the ASO to the brain parenchyma. We then compared the resulting parenchymal exposure with that achieved by direct CSF injection. The SOD1-G93A transgenic mouse model of ALS was used to compare target gene product downregulation and ASO delivery by intracerebroventricular (ICV) versus IV + LIPU. Microscopy analyses confirmed ASO delivery to the motor cortex with uptake by cortical cells, including MAP2-positive neurons. Behavioral outcomes and neuroinflammation markers were assessed for tolerability. The ASO batch used was subsequently found to be pharmacologically inactive, so the present study addresses delivery and tolerability rather than efficacy. IV administration combined with LIPU increased the number of ASO-positive cells in the brain compared with IV injection alone (SHAM), although ICV injection labeled about 2 to 5 times more cells at a matched dose. Neuroinflammatory profiles were similar between the two approaches, showing no changes in microglial or astrocytic activation. Exploratory analyses of the spinal cord showed that LIPU-mediated BBB opening also increased the number of ASO-positive cells and the proportion of ASO-containing motoneurons relative to IV injection alone, suggesting that BBB opening in the brain could extend therapeutic delivery to broader regions of the central nervous system.",
+      "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+      "authors": [
+        "De Rossi P",
+        "Khedair N",
+        "Vogels T",
+        "Guillou-Duvoid A",
+        "Jesson B",
+        "Sylvain-Vidal V",
+        "Vidal V",
+        "Loos M",
+        "Boillée S",
+        "Carpentier A",
+        "Pascual O",
+        "Canney M"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243099/"
+    },
     {
       "id": "pmid-43242344",
       "pmid": "43242344",
@@ -512,52 +539,6 @@
       ],
       "publishedAt": "2026-12-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43216903/"
-    },
-    {
-      "id": "pmid-43223098",
-      "pmid": "43223098",
-      "doi": "10.1016/j.jns.2026.126286",
-      "title": "Functional status and prognostic predictors in the last six months of life in amyotrophic lateral sclerosis.",
-      "abstract": "In late-stage Amyotrophic Lateral Sclerosis (ALS), transition to palliative care often leads to formal neurological follow-up discontinuation. Revised ALS Functional Rating Scale (ALSFRS-R) data near the end of life are scarce. This study aimed to investigate ALSFRS-R and clinical features during the final six months of life as prognostic indicators of survival. We retrospectively enrolled patients who had ALSFRS-R assessment within six months of death. Multivariable linear regression analyses evaluated associations between functional scores, ALSFRS-R decay rate and remaining survival, adjusting for age at onset, sex, onset region, gastrostomy placement and non-invasive ventilation use. Cox proportional hazards models were performed as sensitivity analyses. We included 586 patients (54.9% male), mean age at onset of 64.4 ± 11.0 years. Total survival was 38.4 ± 28.0 months, with a remaining survival of 2.9 ± 1.7 months since the last ALSFRS-R assessment. Within the final six months of life, the mean ALSFRS-R total score was 19.7 ± 8.5, and did not differ according to onset region. Higher ALSFRS-R total score (p = 0.003), lower disease progression rate (p = 0.007) and younger age at onset were independently associated with longer remaining survival. In the Cox model, ALSFRS-R total score (HR 0.986, 95% CI 0.974-0.998; p = 0.022), decay rate (HR 15.909, 95% CI 1.794-141.06; p = 0.013) and age at onset remained independently associated with survival. Total functional status, disease progression rate, and age at onset are associated with remaining survival during the final six months of life, whereas individual ALSFRS-R subscores are not independently associated with survival.",
-      "journal": "Journal of the neurological sciences",
-      "authors": [
-        "Machado Antunes B",
-        "Oliveira Santos M",
-        "Barão de Sá V",
-        "Lopes D",
-        "Alves I",
-        "de Carvalho M"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43223098/"
-    },
-    {
-      "id": "pmid-43217889",
-      "pmid": "43217889",
-      "doi": "10.1016/j.jns.2026.126285",
-      "title": "Long-term outcomes of ultra-high-dose methylcobalamin in amyotrophic lateral sclerosis by disease duration: An exploratory post-hoc integrated analysis of a randomized phase 2/3 trial and open-label extension.",
-      "abstract": "Ultra-high-dose methylcobalamin has shown short-term efficacy in early amyotrophic lateral sclerosis (ALS). However, its long-term impact and the influence of disease duration on treatment response remain unclear. We explored the relationship between disease duration and long-term outcomes associated with ultra-high-dose methylcobalamin. This was an exploratory post-hoc integrated analysis of data from a 182-week randomized, double-blind (DB), placebo-controlled phase 2/3 trial and its open-label extension (OLE). In total, 373 patients with disease duration ≤3 years were randomized to receive placebo (PBO) or methylcobalamin (25 mg [MBL25] or 50 mg [MBL50], intramuscularly twice weekly) during the DB period; those entering the OLE received MBL50. The event, defined as death or full ventilation support, Revised ALS Functional Rating Scale (ALSFRS-R), and ALS Milano-Torino stage (ALS-MITOS), were evaluated. Event hazard ratios (HRs) through Week 254 were estimated across cumulative, nested disease-duration thresholds defined at 1-month intervals. No significant differences were observed in the overall population. Event HRs were < 1, with nominal significance observed up to 14 months (MBL50-initiated group [MBL50-50] vs. PBO-initiated group [PBO-MBL50]: HR 0.55 [95% confidence interval (CI) 0.32, 0.92], p < 0.05). Among patients with disease duration ≤14 months, the decline in ALSFRS-R score was smaller with MBL50-50 vs. PBO-MBL50 at DB Week 182 (least squares mean difference [95% CI]: 10.35 [4.46, 16.23], p < 0.001), and progression to ALS-MITOS stage 2 was delayed in MBL50-50 (HR [95% CI]: 0.66 [0.43, 1.03]). Early ultra-high-dose methylcobalamin initiation was associated with longer time to event and more favorable functional outcomes.",
-      "journal": "Journal of the neurological sciences",
-      "authors": [
-        "Izumi Y",
-        "Kogo Y",
-        "Ishida T",
-        "Tsuruda T",
-        "Takase T",
-        "Ueda T",
-        "Maeda T",
-        "Ogawa T",
-        "Oki R",
-        "Kaji R"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43217889/"
     }
   ]
 }
