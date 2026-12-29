@@ -46,33 +46,33 @@
   - https://doi.org/10.20944/preprints202612.2465.v1
 - [ ] [疑似误收] 待复核翻译：Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers. (epmc-MED-43235607)
   - https://doi.org/10.1080/14728222.2026.2784665
-- [ ] [高优先级] 肌萎缩侧索硬化症 (ALS), a Complex Interaction of Genes, Metabolism, and Environment: Precision Medicine Applied to ALS (trial-NCT07959003)
-  - https://clinicaltrials.gov/study/NCT07959003
-- [ ] [高优先级] Evaluation of a Structurally Suitable Neck Exoskeleton in Patients With 肌萎缩侧索硬化症 (trial-NCT07491562)
-  - https://clinicaltrials.gov/study/NCT07491562
-- [ ] [高优先级] Regulatory T Cells for 肌萎缩侧索硬化症 (trial-NCT05695521)
-  - https://clinicaltrials.gov/study/NCT05695521
-- [ ] [高优先级] 待复核翻译：Impact of Physical Functioning on Patient-Reported Outcomes in ALS Patients at TidalHealth (trial-NCT07491484)
-  - https://clinicaltrials.gov/study/NCT07491484
-- [ ] [高优先级] UAE-PRIME: A Feasibility Study of a Precise Robotically Implanted 脑机接口 for the Control of External Devices (trial-NCT06992596)
-  - https://clinicaltrials.gov/study/NCT06992596
-- [ ] [高优先级] 待复核翻译：Proteinopathies Expression in Skin of Neurodegenerative Disorders (trial-NCT06528964)
-  - https://clinicaltrials.gov/study/NCT06528964
-- [ ] [高优先级] 待复核翻译：Expanded Access Program for Tofersen in Participants With Superoxide Dismutase 1-Amyotropic Lateral Sclerosis (trial-NCT04972487)
-  - https://clinicaltrials.gov/study/NCT04972487
-- [ ] [高优先级] Safety and Preliminary Efficacy of Aleeto in 肌萎缩侧索硬化症 (trial-NCT06181526)
-  - https://clinicaltrials.gov/study/NCT06181526
-- [ ] [高优先级] Trial of Safety, Tolerability and Efficacy of Trametinib (SNR1611) in Patients With 肌萎缩侧索硬化症 (ALS) (trial-NCT04326283)
-  - https://clinicaltrials.gov/study/NCT04326283
-- [ ] [高优先级] NF-κB Inhibition in 肌萎缩侧索硬化症 (trial-NCT05031351)
-  - https://clinicaltrials.gov/study/NCT05031351
-- [ ] [高优先级] 待复核翻译：Treatment of FUS-Related ALS With Betamethasone - The TRANSLATE Study (trial-NCT03707795)
-  - https://clinicaltrials.gov/study/NCT03707795
-- [ ] [高优先级] 待复核翻译：Safety and Feasibility of the EyeControl Device (trial-NCT02891629)
-  - https://clinicaltrials.gov/study/NCT02891629
-- [ ] [高优先级] 干细胞 Therapy for 肌萎缩侧索硬化症 (trial-NCT01984814)
-  - https://clinicaltrials.gov/study/NCT01984814
-- [ ] [高优先级] 待复核翻译："New Perspectives of Adaptation to NIV in ALS" (trial-NCT02537132)
-  - https://clinicaltrials.gov/study/NCT02537132
-- [ ] [高优先级] Noninvasive Examination of the Work of Breathing in Patients With 肌萎缩侧索硬化症 (ALS). (trial-NCT00718003)
-  - https://clinicaltrials.gov/study/NCT00718003
+- [ ] [高优先级] Control of Assistive Devices Via 脑机接口 Technology (trial-NCT06710626)
+  - https://clinicaltrials.gov/study/NCT06710626
+- [ ] [高优先级] 脑机接口 Communication Device for People With ALS (trial-NCT07871071)
+  - https://clinicaltrials.gov/study/NCT07871071
+- [ ] [高优先级] First in Human (FIH) Study of ALN-SOD in Adult Participants With 肌萎缩侧索硬化症 Associated With Mutation in the SOD1 Gene (SOD1-ALS) (trial-NCT06351592)
+  - https://clinicaltrials.gov/study/NCT06351592
+- [ ] [高优先级] 待复核翻译：Tongue-strengthening Exercises in People With ALS. (trial-NCT07295990)
+  - https://clinicaltrials.gov/study/NCT07295990
+- [ ] [高优先级] 待复核翻译：Study of Structural and Functional Brain Connectivity Changes in ALS (CoALS-II) (trial-NCT05404867)
+  - https://clinicaltrials.gov/study/NCT05404867
+- [ ] [高优先级] 待复核翻译：Safety and Efficacy of TUDCA as add-on Treatment in Patients Affected by ALS (trial-NCT03800524)
+  - https://clinicaltrials.gov/study/NCT03800524
+- [ ] [高优先级] Breath Stacking Technique Associated With Expiratory Muscle Training in 肌萎缩侧索硬化症 Patients (trial-NCT04226144)
+  - https://clinicaltrials.gov/study/NCT04226144
+- [ ] [高优先级] 31P-MRS Imaging to Assess the Effects of CNM-Au8 on Impaired Neuronal Redox State in 肌萎缩侧索硬化症 (REPAIR-ALS) (trial-NCT03843710)
+  - https://clinicaltrials.gov/study/NCT03843710
+- [ ] [高优先级] Genomic Translation for 肌萎缩侧索硬化症 Care (trial-NCT02795897)
+  - https://clinicaltrials.gov/study/NCT02795897
+- [ ] [高优先级] 待复核翻译：A Trial of Tocilizumab in ALS Subjects (trial-NCT02469896)
+  - https://clinicaltrials.gov/study/NCT02469896
+- [ ] [高优先级] Involvement of Lymphocyte Type B in 肌萎缩侧索硬化症 (ALS) (trial-NCT00846560)
+  - https://clinicaltrials.gov/study/NCT00846560
+- [ ] [高优先级] First Time in Human Study of GSK1223249 in 肌萎缩侧索硬化症 (trial-NCT00875446)
+  - https://clinicaltrials.gov/study/NCT00875446
+- [ ] [高优先级] 肌萎缩侧索硬化症 (ALS) Tissue Donation Program (trial-NCT00716131)
+  - https://clinicaltrials.gov/study/NCT00716131
+- [ ] [高优先级] Quantitative Neuromuscular Ultrasonography in 肌萎缩侧索硬化症 (ALS) (trial-NCT02507713)
+  - https://clinicaltrials.gov/study/NCT02507713
+- [ ] [高优先级] Communication by Brain - Computer Interface in 肌萎缩侧索硬化症:Feasibility Study (trial-NCT01897818)
+  - https://clinicaltrials.gov/study/NCT01897818

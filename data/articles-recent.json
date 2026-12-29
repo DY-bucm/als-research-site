@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-28T02:05:56.789Z",
+  "updatedAt": "2026-12-29T04:12:17.018Z",
   "period": {
     "days": 10,
-    "from": "2026-12-19",
-    "to": "2026-12-28"
+    "from": "2026-12-20",
+    "to": "2026-12-29"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 24,
+  "count": 23,
   "articles": [
     {
       "id": "pmid-43243099",
@@ -513,32 +513,6 @@
       ],
       "publishedAt": "2026-12-20",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43217596/"
-    },
-    {
-      "id": "pmid-43216903",
-      "pmid": "43216903",
-      "doi": "10.1038/s44319-026-01056-0",
-      "title": "Mutant FUS increases m 6 A levels through ALKBH5 repression, and their normalization alleviates ALS pathology in vivo.",
-      "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disease characterized by progressive motor neuron loss. Alterations in stress granule (SG) dynamics are observed in ALS models involving the RNA-binding proteins FUS and reflect mutant FUS toxicity. We previously showed that m 6 A levels are elevated in FUS-associated ALS cellular models and that METTL3 inhibition restores physiological m⁶A levels and rescues aberrant SG phenotypes. We now extend these findings in vivo, showing that partial reduction of Drosophila Mettl3 ameliorates locomotor deficits and neuromuscular junction abnormalities in flies expressing human FUS P525L . In human cellular models, we identify reduced expression of the m⁶A eraser ALKBH5 as a contributor to m⁶A accumulation. Our data support a model in which cytoplasmic mutant FUS binds the ALKBH5 transcript and impairs ALKBH5 protein production, altering m 6 A homeostasis. We further show that ALKBH5 downregulation contributes to RNA and protein alterations in FUS-associated ALS and identify ALKBH5-responsive targets, including ACSL3, that contribute to abnormal SG phenotypes.",
-      "journal": "EMBO reports",
-      "authors": [
-        "Di Timoteo G",
-        "Setti A",
-        "Margarita F",
-        "D'Angelo A",
-        "Giuliani A",
-        "Biagi MC",
-        "Di Salvio M",
-        "Santini T",
-        "Garraffo R",
-        "Cestra G",
-        "Bozzoni I"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43216903/"
     }
   ]
 }
