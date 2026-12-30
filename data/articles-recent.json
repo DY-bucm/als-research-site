@@ -1,14 +1,144 @@
 {
-  "updatedAt": "2026-12-29T04:12:17.018Z",
+  "updatedAt": "2026-12-30T02:39:38.531Z",
   "period": {
     "days": 10,
-    "from": "2026-12-20",
-    "to": "2026-12-29"
+    "from": "2026-12-21",
+    "to": "2026-12-30"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 23,
+  "count": 27,
   "articles": [
+    {
+      "id": "pmid-43253546",
+      "pmid": "43253546",
+      "doi": "10.1080/17582024.2026.2783326",
+      "title": "A qualitative study exploring patient experiences and views on disease-modifying ALS therapies.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease with no cure. Disease-modifying drugs currently offer only modest benefits and vary in efficacy, route of administration, potential side effects, and costs. This study explores poorly understood patient perspectives to identify key treatment priorities. The study identified people with ALS across six centers across England and Wales. Qualitative semi-structured interviews were conducted, and a reflexive thematic analysis approach was undertaken to collate codes and develop themes. Demographic data was collected and analyzed to guide theoretical sampling and increase representation. Seventeen people with ALS were interviewed and five main themes were identified: 1) embracing realistic expectations for treatment outcomes, 2) optimizing treatment delivery and experience, 3) pressure and absence of true choice, 4) desire for self-sufficiency or equivalent control in drug administration, and 5) consideration of benefit and risk. Despite the heterogeneity of ALS, participant's shared fundamental preferences centered on a drug's effectiveness, ease of integration into their lives and their maintained autonomy and navigated complex trade-offs between clinical benefit and treatment burden. Healthcare professionals and drug developers should understand and be guided by these preferences to improve shared decision making and the design of future therapies. Amyotrophic lateral sclerosis (ALS) is a disease that causes fast-progressing muscle weakness. There is currently no cure, and existing medicines offer only small life extensions, though clinical trials for new drugs are ongoing. These drugs vary in many ways, including how they are taken and their side effects. What matters most to people with ALS when deciding whether to take these drugs is currently unknown. We interviewed 17 people with ALS across six sites in England and Wales, and the results revealed 5 key areas: 1. Being realistic about what a drug could do for them, 2. Preferring simple treatments that fit into their lives, 3. Often feeling pressured to take the limited options available to them, 4. Wanting control and independence when taking the drugs, and 5. Having to carefully consider a drug’s benefits against the risks of taking it. Understanding these perspectives from people with ALS is important to provide healthcare professionals with a deeper appreciation of the complex decisions people with ALS face.",
+      "journal": "Neurodegenerative disease management",
+      "authors": [
+        "Clift AML",
+        "Knox L",
+        "Rowen D",
+        "Chaouch A",
+        "Hanratty A",
+        "Bidder C",
+        "MacDonald E",
+        "Wood E",
+        "Copsey H",
+        "Slevin K",
+        "Fumat L",
+        "McDermott C",
+        "Griffiths A"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253546/"
+    },
+    {
+      "id": "pmid-43252825",
+      "pmid": "43252825",
+      "doi": "10.1080/07391102.2026.2781948",
+      "title": "Deciphering the role of intrinsically disordered regions of FUS RRM in recognizing U1 snRNA.",
+      "abstract": "Fused in sarcoma (FUS) is an RNA-binding protein associated with neurodegenerative disorders such as amyotrophic lateral sclerosis and frontotemporal dementia. Along with its structured RNA recognition motif, FUS contains two intrinsically disordered regions (IDRs) that play important roles in RNA recognition. However, structural mechanism and dynamics of these IDRs in recognizing RNA remain elusive. We have used molecular dynamics simulations to investigate the structure and dynamics of the two IDRs, flanking the RRM domain of human FUS, in both Apo and U1 snRNA-bound states. Comparison of structural parameters and molecular interactions reveals that RNA binding stabilizes the IDRs and reduces their conformational flexibility by reorganizing intra-protein contacts and correlated movements. RNA binding also rearranges backbone dihedral angles of the IDRs and limits secondary structure formation. Interestingly, the two IDRs exhibit distinct modes of RNA recognition. The N-terminal IDR interacts mainly with the nucleotides located near the terminal regions of the stem-loop snRNA. On the other hand, the C-terminal IDR preferentially associates with the central double-stranded region through extensive interactions with the minor groove of the snRNA. Even within IDRs, we identify specific residues that frequently interact with the snRNA by forming persistent hydrogen bonds. Truncation of these IDRs causes substantial loss of binding affinity of FUS RRM with snRNA. Overall, our findings suggest that the flanking IDRs of FUS RRM are not merely flexible linkers, but actively participate in RNA recognition through distinct interaction mechanisms. These results provide molecular-level insights into the functional roles of IDRs in recognizing stem-loop RNA.",
+      "journal": "Journal of biomolecular structure & dynamics",
+      "authors": [
+        "Mitra S",
+        "Mahto FK",
+        "Maity A",
+        "Bahadur RP"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252825/"
+    },
+    {
+      "id": "pmid-43198098",
+      "pmid": "43198098",
+      "doi": "10.1088/1873-4030/aecf83",
+      "title": "Interpretable subject-level classification of neurodegenerative diseases using sparse MODWT-based spectral entropy features.",
+      "abstract": "We evaluated whether temporal variation in plantar force spectral entropy could distinguish each of three patient groups from healthy controls (HCs) in separate binary comparisons. We analysed bilateral vertical ground reaction force recordings from 64 participants in the PhysioNet GaitNDD database, including 13 with amyotrophic lateral sclerosis (ALS), 20 with Huntington's disease (HD), 15 with Parkinson's disease (PD) and 16 HCs. We extracted 16 spectral entropy descriptors from four subbands of the maximal overlap discrete wavelet transform. Within each outer leave-one-subject-out fold, inner subject-wise validation selected the neighbourhood component analysis regularization parameter and the number of descriptors. We averaged linear support vector machine scores across segments to classify each held-out participant. The median numbers of descriptors retained per outer fold were two for ALS, three for HD and two for PD. Accuracy was 93.1% for ALS (27/29, 95% confidence interval (CI) 78.0%-98.1%), 91.7% for HD (33/36, 95% CI 78.2%-97.1%) and 90.3% for PD (28/31, 95% CI 75.1%-96.7%). The corresponding areas under the receiver operating characteristic curve (AUCs) were 0.942 (95% CI 0.813-1.000), 0.975 (95% CI 0.909-1.000) and 0.967 (95% CI 0.888-1.000). In every fold that retained the within-segment standard deviation of spectral entropy in the 1.56-3.13 Hz subband, higher values of this descriptor increased the score for the patient class, holding the other descriptors constant. For HD, the entropy model achieved a higher AUC than both the stride-timing model and the model based on age, sex and gait speed. For PD, only the stride-timing comparison favoured the entropy model. For ALS, both paired AUC differences were inconclusive. These findings support independent evaluation of plantar force spectral entropy, particularly in HD.",
+      "journal": "Medical engineering & physics",
+      "authors": [
+        "Yıldız A",
+        "Zan H"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198098/"
+    },
+    {
+      "id": "pmid-43250878",
+      "pmid": "43250878",
+      "doi": "10.1016/j.bmcl.2026.130857",
+      "title": "A small-molecule fluorescent probe for imaging putative pathological stress granules in ALS models.",
+      "abstract": "Stress granules (SGs) are dynamic RNA-protein assemblies implicated in neurodegeneration. Small-molecule probes that function in disease-related models could broaden SG imaging beyond conventional stress experiments. Here we report NATA-5, a red-emitting styryl hemicyanine that labels SGs in living and fixed HeLa cells. It stained SGs formed after treatment with sodium arsenite, thapsigargin, or sodium selenite, as well as after nutrient deprivation. We then tested NATA-5 in models expressing FUS P525L, a mutant linked to amyotrophic lateral sclerosis (ALS) that can be recruited to SGs. The probe labeled putative pathological SGs associated with FUS P525L in HeLa cells and dissected tissues from an ALS-related Drosophila model. Compared with control flies, tissues from the ALS-related model showed more prominent NATA-5 staining. RNA-binding and nuclease experiments suggested that RNA contributes to the cellular staining of NATA-5. These findings extend small-molecule SG imaging to ALS-related models and offer a new tool for studying SG changes relevant to neurodegenerative disease.",
+      "journal": "Bioorganic & medicinal chemistry letters",
+      "authors": [
+        "Zhou YC",
+        "Liu YF",
+        "Wang J",
+        "Chen SB",
+        "Tan JH",
+        "Zhou C"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250878/"
+    },
+    {
+      "id": "pmid-43250687",
+      "pmid": "43250687",
+      "doi": "10.1016/j.neuron.2026.12.007",
+      "title": "Brain-body interactions in Alzheimer's disease: Pathogenesis, blood biomarkers, and therapy.",
+      "abstract": "Alzheimer's disease (AD) unfolds within an aging body whose peripheral systems continuously communicate with the brain. We outline a brain-body perspective that extends beyond brain-centric models to recognize interactions between central and peripheral mechanisms. We propose an aging-genetics-environment (AGE) framework, in which interactions among these domains may help explain heterogeneity in AD onset and progression, positioning systemic factors as modifiers of disease trajectory rather than established initiators. We evaluate evidence linking peripheral immune, metabolic, vascular, barrier, and lymphatic pathways to neuroinflammation and amyloid-β (Aβ) and tau pathology, distinguishing clinical, longitudinal/epidemiological, biomarker-based, preclinical, and speculative support. We introduce a three-module net-balance model of blood biomarkers that incorporates central production and processing, brain-to-blood transport, and peripheral production and clearance. Finally, we discuss stage-matched therapeutic strategies that may complement brain-directed treatments and compare systemic influences across Parkinson's disease, amyotrophic lateral sclerosis, and frontotemporal dementia, highlighting both shared and disease-specific mechanisms.",
+      "journal": "Neuron",
+      "authors": [
+        "Fan DY",
+        "Huang S",
+        "Jiang Q",
+        "Wang XY",
+        "Song W",
+        "Masters CL",
+        "Wang YJ"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "publishedAt": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250687/"
+    },
+    {
+      "id": "pmid-43250917",
+      "pmid": "43250917",
+      "doi": "10.1016/j.nbd.2026.107739",
+      "title": "Motor cortical inhibition and facilitation in amyotrophic lateral sclerosis: a threshold-tracking TMS study.",
+      "abstract": "Cortical hyperexcitability is an important pathophysiological feature of amyotrophic lateral sclerosis (ALS), but the contribution of long-latency inhibitory circuits and their relationship to short-latency inhibitory and facilitatory mechanisms remain incompletely defined. Threshold-tracking transcranial magnetic stimulation was used to assess short-interval intracortical inhibition (SICI), short-interval intracortical facilitation (SICF), long-interval intracortical inhibition (LICI), cortical silent period (CSP) duration, and motor-evoked potential (MEP) amplitude in 28 patients with ALS and 17 neuromuscular disease controls. The temporal profile of LICI differed significantly between ALS and neuromuscular disease controls (diagnosis × ISI interaction, F₅,₂₁₅ = 2.756, P = 0.020), without a significant main effect of diagnosis (F₁,₄₃ = 3.192, P = 0.081). . SICI was markedly reduced across interstimulus intervals of 1-7 ms (P < 0.001), with maximal separation at 3 ms (P < 0.001). CSP duration was shortened and SICF enhanced (both P < 0.001), while MEP/CMAP ratio was increased (P = 0.021). SICI correlated with SICF and CSP duration but not with LICI. A composite model incorporating SICI, LICI, and CSP showed excellent discriminatory performance, driven principally by SICI. Cortical hyperexcitability in ALS reflects is characterised by a non-uniform disturbance of of intracortical inhibitory and facilitatory circuits, with predominant impairment of short-latency inhibition, an altered temporal profile of long-latency inhibition and enhanced facilitation.",
+      "journal": "Neurobiology of disease",
+      "authors": [
+        "Ghapar AA",
+        "Pavey N",
+        "Tsuji Y",
+        "Calma AD",
+        "Kiernan MC",
+        "Menon P",
+        "Vucic S"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250917/"
+    },
     {
       "id": "pmid-43243099",
       "pmid": "43243099",
@@ -468,51 +598,6 @@
       ],
       "publishedAt": "2026-12-21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43080154/"
-    },
-    {
-      "id": "pmid-43217959",
-      "pmid": "43217959",
-      "doi": "10.1016/j.pnpbp.2026.112066",
-      "title": "From dysbiosis to disease modification: Triangulating causal evidence for the gut microbiome in Alzheimer's disease, Parkinson's disease, and amyotrophic lateral sclerosis.",
-      "abstract": "Although gut microbiome alterations are increasingly implicated in neurodegenerative disorders, distinguishing causal microbial contributions from downstream disease-associated changes remains a major challenge. This critical narrative review aims to evaluate the strength of causal evidence linking the gut microbiome to Parkinson's disease (PD), Alzheimer's disease (AD), and amyotrophic lateral sclerosis (ALS), while distinguishing potential disease drivers, context-dependent modifiers, and secondary correlates. Unlike reviews primarily organized around microbial associations or gut-brain signaling pathways, we apply a cross-disease evidence-triangulation framework encompassing eight domains: reproducible association, temporal precedence, mechanistic specificity, experimental transfer, rescue or reversibility, human genetic inference, biological target engagement, and randomized neurological outcomes. Particular emphasis is placed on identifying discordance between experimental findings, human observational evidence, and clinical intervention results. PD demonstrates the most extensive convergence of evidence, including prodromal microbial alterations, experimental modulation of α-synuclein-related phenotypes, and defined microbial effects on levodopa metabolism; however, clinical intervention outcomes remain inconsistent. In AD, reproducible microbial and metabolic associations are supported by mechanistic plausibility, but temporal and interventional evidence remains insufficient to establish disease modification. ALS presents compelling preclinical microbial-metabolic mechanisms despite limited human evidence and no demonstrated functional benefit in a randomized trial of fecal microbiota transplantation. Collectively, these findings support a disease- and stage-dependent modifier model rather than a universal microbiome-driven origin of neurodegeneration. Future investigations should integrate longitudinal functional multi-omics, mechanistically informed patient stratification, and trials that connect microbial target engagement to sustained neurological benefit.",
-      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
-      "authors": [
-        "Abuhassan Q",
-        "Oriquat G",
-        "Ali WM",
-        "Baamer RF",
-        "Muglan JA",
-        "Salih RM",
-        "Eiada AA",
-        "Akhmedov A"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43217959/"
-    },
-    {
-      "id": "pmid-43217596",
-      "pmid": "43217596",
-      "doi": "10.1080/17582024.2026.2775901",
-      "title": "Perceptions and sentiments toward dietary patterns, supplement use, and feeding adaptations among users of the Amyotrophic Lateral Sclerosis subreddit: a mixed-methods study.",
-      "abstract": "Nutritional management remains underaddressed in amyotrophic lateral sclerosis (ALS) care despite evidence linking malnutrition to poorer disease outcomes. This study examines the perceptions and emotions toward dietary patterns, supplement use, and feeding adaptations among users of the r/ALS subreddit. This mixed-methods study analyzed 85 English-language comments of 60 users from the r/ALS subreddit through September 2025. Quantitative sentiment analysis employed four lexicons, while reflexive thematic analysis generated themes through crystallization sessions. RStudio (v2025.05.0) along with R (v4.3.3) was used. Sentiment analysis indicated predominantly positive attitudes toward nutritional interventions for ALS, with the most frequent scores falling between 0.1 and 0.15. Five key themes were generated, including frustration with clinical dismissal of dietary concerns, widespread experimentation with ketogenic, plant-based, and personalized diets, supplement use ranging from cannabis-derived products with some clinical evidence to a variety of unproven compounds, progressive adoption of dysphagia-friendly strategies and eventual tube feeding, and reliance on peer support to navigate nutritional transitions and quality of life trade-offs. Users living with ALS and their caregivers consistently prioritized palatable whole foods over supplements. Users of the r/ALS subreddit demonstrate proactive nutritional self-management exceeding current evidence. Future research should develop patient-centered interventions and ethical frameworks for online community engagement. What is this article about? People living with amyotrophic lateral sclerosis (ALS) often face serious challenges with eating and nutrition, but their experiences are not well understood. This study looked at how users of the r/ALS subreddit talk about diets, supplements, and feeding changes by analyzing discussions. It aimed to understand their feelings, choices, and challenges in managing nutrition during the disease. What were the results? The study analyzed 85 included comments from users of the r/ALS subreddit. Overall, many felt hopeful about using diet and supplements, even though scientific evidence is limited. Users often tried various diets, such as ketogenic or plant-based diets, and used a broad range of supplements, sometimes based on personal research rather than medical advice. Many reported frustration that healthcare providers did not take nutrition concerns seriously. As the disease progressed, users living with ALS adapted by using soft foods, high-calorie drinks, and feeding tubes, with peer support playing an important role in sharing advice and emotional support. What do the results mean? The findings show that the analyzed ALS subreddit’s commenters are actively trying to manage their nutrition and want more support from healthcare professionals. Care should be more personalized, with clear and respectful discussions about diet, supplements, and feeding options. Healthcare providers should acknowledge patients’ efforts, provide evidence-based guidance, and support both physical and emotional needs.",
-      "journal": "Neurodegenerative disease management",
-      "authors": [
-        "Abbasi H",
-        "Taheri N",
-        "Allogmanny SM",
-        "Zahedi H",
-        "Taheri Tanjani P",
-        "Doaei S"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43217596/"
     }
   ]
 }

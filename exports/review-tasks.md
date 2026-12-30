@@ -12,67 +12,81 @@
   - https://pubmed.ncbi.nlm.nih.gov/43131498/
 - [ ] [疑似误收] 待复核翻译：Enhanced electrochemiluminescence assay for the sensitive quantification of survival motor neuron protein across models and tissues. (pmid-43225489)
   - https://pubmed.ncbi.nlm.nih.gov/43225489/
+- [ ] 待复核翻译：Population-based analysis of ALS mortality and geographic variation in Virginia. (pmid-43223099)
+  - https://pubmed.ncbi.nlm.nih.gov/43223099/
+- [ ] Functional status and prognostic predictors in the last six months of life in 肌萎缩侧索硬化症. (pmid-43223098)
+  - https://pubmed.ncbi.nlm.nih.gov/43223098/
+- [ ] [高优先级] Long-term outcomes of ultra-high-dose methylcobalamin in 肌萎缩侧索硬化症 by disease duration: An exploratory post-hoc integrated analysis of a 随机 II 期/3 trial and open-label extension. (pmid-43217889)
+  - https://pubmed.ncbi.nlm.nih.gov/43217889/
+- [ ] Association of pre-diagnostic cervical decompression surgery with survival and diagnostic delay in upper limb-onset 肌萎缩侧索硬化症: A retrospective cohort study using time-dependent cox regression. (pmid-43205240)
+  - https://pubmed.ncbi.nlm.nih.gov/43205240/
+- [ ] Selective muscle vulnerability in spinal and bulbar muscular atrophy compared with 肌萎缩侧索硬化症 on abdominal CT. (pmid-43142979)
+  - https://pubmed.ncbi.nlm.nih.gov/43142979/
+- [ ] [高优先级] Is 肌萎缩侧索硬化症 a neurodevelopmental disorder? (pmid-43138836)
+  - https://pubmed.ncbi.nlm.nih.gov/43138836/
 - [ ] Effects of Hormone Replacement Therapy on the Risk and Prognosis of 肌萎缩侧索硬化症. (pmid-43138533)
   - https://pubmed.ncbi.nlm.nih.gov/43138533/
 - [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
-- [ ] [高优先级] 反义寡核苷酸 delivery to the brain using low intensity pulsed ultrasound-mediated blood-brain barrier opening: a preclinical study. (pmid-43243099)
-  - https://pubmed.ncbi.nlm.nih.gov/43243099/
-- [ ] The cognitive-behavioural architecture of 肌萎缩侧索硬化症. (pmid-43242344)
-  - https://pubmed.ncbi.nlm.nih.gov/43242344/
-- [ ] Apparent QTc prolongation with Bazett correction in 肌萎缩侧索硬化症 largely reflects heart-rate-related formula bias: a case-control study. (pmid-43242235)
-  - https://pubmed.ncbi.nlm.nih.gov/43242235/
-- [ ] 待复核翻译：Enhanced Neuronal Ketone-Body Metabolism in the Brain of Lepr db/db Mice with Obesity and Type 2 Diabetes. (pmid-43240867)
-  - https://pubmed.ncbi.nlm.nih.gov/43240867/
-- [ ] 待复核翻译：Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex. (pmid-43239872)
-  - https://pubmed.ncbi.nlm.nih.gov/43239872/
-- [ ] 待复核翻译：SERF1A regulates FUS condensation and stress granule dynamics through RNA-dependent interactions. (pmid-43239662)
-  - https://pubmed.ncbi.nlm.nih.gov/43239662/
-- [ ] 待复核翻译：Wavelet-enhanced deep learning for early differential diagnosis of ALS and myopathy from surface EMG: A subject-wise validated framework. (pmid-43237217)
-  - https://pubmed.ncbi.nlm.nih.gov/43237217/
-- [ ] [疑似误收] 待复核翻译：Intrinsic stabilization of RNP complexes by PTBP1/2 restrains pathological phase transitions and neurodegeneration in ALS (epmc-PPR-PPR1402193)
-  - https://doi.org/10.21203/rs.3.rs-11522932/v1
-- [ ] [疑似误收] 待复核翻译：Neurithm: a BCI-based Deep Learning Algorithm that Generates Speech from EEG Signals (epmc-PPR-PPR1401787)
-  - https://doi.org/10.12688/f1000research.174573.1
-- [ ] Corrigendum to "Supplementation with conjugated linoleic acid ameliorates the level of some Nrf2-activated systemic markers in patients with 肌萎缩侧索硬化症: a proof-of-principle study" [Free Radic. Biol. Med. 250 (2026) 312-320]. (epmc-MED-43234695)
-  - https://doi.org/10.1016/j.freeradbiomed.2026.12.024
-- [ ] [疑似误收] BCI-FIT: feasibility of a customization protocol for communication 脑机接口 systems. (epmc-MED-43071990)
-  - https://doi.org/10.1088/1741-2552/aec594
-- [ ] [疑似误收] 待复核翻译：Sleep-related breathing disorders in SBMA: high prevalence and paradoxical association between lower BMI and obstructive sleep apnea severity. (epmc-MED-43241738)
-  - https://doi.org/10.1016/j.jns.2026.126291
-- [ ] [疑似误收] 待复核翻译：Skeletal Lead from the Leaded Petrol Era and Its Potential Role in Neurodegenerative Disease: Hypothesis and Research Agenda (epmc-PPR-PPR1401958)
-  - https://doi.org/10.20944/preprints202611.0877.v6
-- [ ] [疑似误收] 待复核翻译：Same Grip, Different Reserve: What Strength Testing Cannot See (epmc-PPR-PPR1401942)
-  - https://doi.org/10.20944/preprints202612.2465.v1
-- [ ] [疑似误收] 待复核翻译：Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers. (epmc-MED-43235607)
-  - https://doi.org/10.1080/14728222.2026.2784665
-- [ ] [高优先级] Control of Assistive Devices Via 脑机接口 Technology (trial-NCT06710626)
-  - https://clinicaltrials.gov/study/NCT06710626
-- [ ] [高优先级] 脑机接口 Communication Device for People With ALS (trial-NCT07871071)
-  - https://clinicaltrials.gov/study/NCT07871071
-- [ ] [高优先级] First in Human (FIH) Study of ALN-SOD in Adult Participants With 肌萎缩侧索硬化症 Associated With Mutation in the SOD1 Gene (SOD1-ALS) (trial-NCT06351592)
-  - https://clinicaltrials.gov/study/NCT06351592
-- [ ] [高优先级] 待复核翻译：Tongue-strengthening Exercises in People With ALS. (trial-NCT07295990)
-  - https://clinicaltrials.gov/study/NCT07295990
-- [ ] [高优先级] 待复核翻译：Study of Structural and Functional Brain Connectivity Changes in ALS (CoALS-II) (trial-NCT05404867)
-  - https://clinicaltrials.gov/study/NCT05404867
-- [ ] [高优先级] 待复核翻译：Safety and Efficacy of TUDCA as add-on Treatment in Patients Affected by ALS (trial-NCT03800524)
-  - https://clinicaltrials.gov/study/NCT03800524
-- [ ] [高优先级] Breath Stacking Technique Associated With Expiratory Muscle Training in 肌萎缩侧索硬化症 Patients (trial-NCT04226144)
-  - https://clinicaltrials.gov/study/NCT04226144
-- [ ] [高优先级] 31P-MRS Imaging to Assess the Effects of CNM-Au8 on Impaired Neuronal Redox State in 肌萎缩侧索硬化症 (REPAIR-ALS) (trial-NCT03843710)
-  - https://clinicaltrials.gov/study/NCT03843710
-- [ ] [高优先级] Genomic Translation for 肌萎缩侧索硬化症 Care (trial-NCT02795897)
-  - https://clinicaltrials.gov/study/NCT02795897
-- [ ] [高优先级] 待复核翻译：A Trial of Tocilizumab in ALS Subjects (trial-NCT02469896)
-  - https://clinicaltrials.gov/study/NCT02469896
-- [ ] [高优先级] Involvement of Lymphocyte Type B in 肌萎缩侧索硬化症 (ALS) (trial-NCT00846560)
-  - https://clinicaltrials.gov/study/NCT00846560
-- [ ] [高优先级] First Time in Human Study of GSK1223249 in 肌萎缩侧索硬化症 (trial-NCT00875446)
-  - https://clinicaltrials.gov/study/NCT00875446
-- [ ] [高优先级] 肌萎缩侧索硬化症 (ALS) Tissue Donation Program (trial-NCT00716131)
-  - https://clinicaltrials.gov/study/NCT00716131
-- [ ] [高优先级] Quantitative Neuromuscular Ultrasonography in 肌萎缩侧索硬化症 (ALS) (trial-NCT02507713)
-  - https://clinicaltrials.gov/study/NCT02507713
-- [ ] [高优先级] Communication by Brain - Computer Interface in 肌萎缩侧索硬化症:Feasibility Study (trial-NCT01897818)
-  - https://clinicaltrials.gov/study/NCT01897818
+- [ ] [疑似误收] 待复核翻译：Novel disulfide-rich venom peptides from the scorpion Tityus paraguayensis potentiate neuroblastoma calcium signalling evoked by the cholinergic agonist carbachol. (pmid-43098209)
+  - https://pubmed.ncbi.nlm.nih.gov/43098209/
+- [ ] [疑似误收] 待复核翻译：Evidence of spinal functional reorganization after stroke: a cutaneous silent period study (epmc-PMC-PMC13917065)
+  - https://europepmc.org/article/PMC/PMC13917065
+- [ ] [疑似误收] 待复核翻译：Herb- and spice-derived phytonutrients in brain disorders: mechanisms, targets, and emerging interventions (epmc-PMC-PMC13916528)
+  - https://europepmc.org/article/PMC/PMC13916528
+- [ ] [疑似误收] Opioid-Induced 线粒体l Toxicity and Compulsive Drug Seeking: A Potential Therapeutic Role for High-Dose Methylcobalamin (epmc-PMC-PMC13916869)
+  - https://europepmc.org/article/PMC/PMC13916869
+- [ ] [疑似误收] Combining three genetic 生物标志物s with machine learning methods for the diagnosis of blepharospasm (epmc-PMC-PMC13917118)
+  - https://europepmc.org/article/PMC/PMC13917118
+- [ ] [疑似误收] 待复核翻译：Hepatic macrophages as targets for the mesenchymal stromal cell-based cell therapy in liver diseases (epmc-PMC-PMC13916192)
+  - https://europepmc.org/article/PMC/PMC13916192
+- [ ] [疑似误收] 待复核翻译：Skeletal Lead from the Leaded Petrol Era and Its Potential Role in Neurodegenerative Disease: Hypothesis and Research Agenda (epmc-PPR-PPR1404174)
+  - https://doi.org/10.20944/preprints202611.0877.v7
+- [ ] [疑似误收] 待复核翻译：Deciphering the role of intrinsically disordered regions of FUS RRM in recognizing U1 snRNA. (epmc-MED-43252825)
+  - https://doi.org/10.1080/07391102.2026.2781948
+- [ ] [疑似误收] 待复核翻译：Interpretable subject-level classification of neurodegenerative diseases using sparse MODWT-based spectral entropy features. (epmc-MED-43198098)
+  - https://doi.org/10.1088/1873-4030/aecf83
+- [ ] Motor cortical inhibition and facilitation in 肌萎缩侧索硬化症: a threshold-tracking TMS study. (epmc-MED-43250917)
+  - https://doi.org/10.1016/j.nbd.2026.107739
+- [ ] [疑似误收] 待复核翻译：A small-molecule fluorescent probe for imaging putative pathological stress granules in ALS models. (epmc-MED-43250878)
+  - https://doi.org/10.1016/j.bmcl.2026.130857
+- [ ] [疑似误收] Brain-body interactions in Alzheimer's disease: Pathogenesis, blood 生物标志物s, and therapy. (epmc-MED-43250687)
+  - https://doi.org/10.1016/j.neuron.2026.12.007
+- [ ] [疑似误收] 反义寡核苷酸 delivery to the brain using low intensity pulsed ultrasound-mediated blood-brain barrier opening: a preclinical study. (epmc-MED-43243099)
+  - https://doi.org/10.1016/j.jconrel.2026.115665
+- [ ] The cognitive-behavioural architecture of 肌萎缩侧索硬化症. (epmc-MED-43242344)
+  - https://doi.org/10.1093/brain/awag444
+- [ ] Apparent QTc prolongation with Bazett correction in 肌萎缩侧索硬化症 largely reflects heart-rate-related formula bias: a case-control study. (epmc-MED-43242235)
+  - https://doi.org/10.1080/21678421.2026.2780575
+- [ ] [疑似误收] 待复核翻译：Enhanced Neuronal Ketone-Body Metabolism in the Brain of Lepr&lt;sup&gt;db/db&lt;/sup&gt; Mice with Obesity and Type 2 Diabetes. (epmc-MED-43240867)
+  - https://doi.org/10.1016/j.neuint.2026.106312
+- [ ] [高优先级] Evaluation of a Structurally Suitable Neck Exoskeleton in Patients With 肌萎缩侧索硬化症 (trial-NCT07491562)
+  - https://clinicaltrials.gov/study/NCT07491562
+- [ ] [高优先级] 待复核翻译：Comparison of NeuroEXPLORER PET/CT Versus Standard-of-care PET/CT of the Head and Neck Region. (trial-NCT07595666)
+  - https://clinicaltrials.gov/study/NCT07595666
+- [ ] [高优先级] 待复核翻译：Intermediate Expanded Access Protocol CNMAu8.EAP04 (trial-NCT06408727)
+  - https://clinicaltrials.gov/study/NCT06408727
+- [ ] [高优先级] 待复核翻译：Clinical Research in ALS Study (trial-NCT00136500)
+  - https://clinicaltrials.gov/study/NCT00136500
+- [ ] [高优先级] 待复核翻译：MIROCALS: Modifying Immune Response and OutComes in ALS (trial-NCT03039673)
+  - https://clinicaltrials.gov/study/NCT03039673
+- [ ] [高优先级] 待复核翻译：Home Versus Hospital Based NIV Care in MND (trial-NCT06844370)
+  - https://clinicaltrials.gov/study/NCT06844370
+- [ ] [高优先级] 待复核翻译：Speech Analysis in ALS Patients (trial-NCT03868345)
+  - https://clinicaltrials.gov/study/NCT03868345
+- [ ] [高优先级] 待复核翻译：Open-label Study to Evaluate Safety, Tolerability and PK of BHV-0223 in ALS (trial-NCT03520517)
+  - https://clinicaltrials.gov/study/NCT03520517
+- [ ] [高优先级] 待复核翻译：Cognitive Consequences of an Activation of the Cortical Drive to Breath (VENTIPSY) (trial-NCT03095729)
+  - https://clinicaltrials.gov/study/NCT03095729
+- [ ] [高优先级] Fatigue in Patients With 肌萎缩侧索硬化症 (trial-NCT04468191)
+  - https://clinicaltrials.gov/study/NCT04468191
+- [ ] [高优先级] Mexiletine in Sporadic 肌萎缩侧索硬化症 (trial-NCT02781454)
+  - https://clinicaltrials.gov/study/NCT02781454
+- [ ] [高优先级] Dietary Approach to Improving Quality of Life in 肌萎缩侧索硬化症 (trial-NCT03659422)
+  - https://clinicaltrials.gov/study/NCT03659422
+- [ ] [高优先级] 待复核翻译：Developing a Discrimination Model to Diagnose ALS (trial-NCT01995903)
+  - https://clinicaltrials.gov/study/NCT01995903
+- [ ] [高优先级] Escalated Application of Mesenchymal 干细胞s in 肌萎缩侧索硬化症 Patients (trial-NCT02987413)
+  - https://clinicaltrials.gov/study/NCT02987413
+- [ ] [高优先级] Molecular Imaging Modality by Positron Emission Tomography Using 18F-X : Study of 小胶质细胞l Activation in 肌萎缩侧索硬化症 (trial-NCT00563537)
+  - https://clinicaltrials.gov/study/NCT00563537
