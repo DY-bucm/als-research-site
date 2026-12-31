@@ -30,36 +30,36 @@
   - https://pubmed.ncbi.nlm.nih.gov/43131458/
 - [ ] [疑似误收] 待复核翻译：Novel disulfide-rich venom peptides from the scorpion Tityus paraguayensis potentiate neuroblastoma calcium signalling evoked by the cholinergic agonist carbachol. (pmid-43098209)
   - https://pubmed.ncbi.nlm.nih.gov/43098209/
-- [ ] [疑似误收] 待复核翻译：Evidence of spinal functional reorganization after stroke: a cutaneous silent period study (epmc-PMC-PMC13917065)
-  - https://europepmc.org/article/PMC/PMC13917065
-- [ ] [疑似误收] 待复核翻译：Herb- and spice-derived phytonutrients in brain disorders: mechanisms, targets, and emerging interventions (epmc-PMC-PMC13916528)
-  - https://europepmc.org/article/PMC/PMC13916528
-- [ ] [疑似误收] Opioid-Induced 线粒体l Toxicity and Compulsive Drug Seeking: A Potential Therapeutic Role for High-Dose Methylcobalamin (epmc-PMC-PMC13916869)
-  - https://europepmc.org/article/PMC/PMC13916869
-- [ ] [疑似误收] Combining three genetic 生物标志物s with machine learning methods for the diagnosis of blepharospasm (epmc-PMC-PMC13917118)
-  - https://europepmc.org/article/PMC/PMC13917118
-- [ ] [疑似误收] 待复核翻译：Hepatic macrophages as targets for the mesenchymal stromal cell-based cell therapy in liver diseases (epmc-PMC-PMC13916192)
-  - https://europepmc.org/article/PMC/PMC13916192
+- [ ] [疑似误收] 待复核翻译：From toxicity to ecosystem: Onco-Rheumatology as an emerging domain, a multidisciplinary guide for risk stratification and standardized management (epmc-PMC-PMC13917975)
+  - https://europepmc.org/article/PMC/PMC13917975
+- [ ] [疑似误收] 待复核翻译：Aptamers for immunomodulation: from the regulation of the inflammatory response to ischemic stroke therapy (epmc-PMC-PMC13918179)
+  - https://europepmc.org/article/PMC/PMC13918179
+- [ ] [疑似误收] 小胶质细胞 at sensory and motor interfaces in the developing spinal cord (epmc-PMC-PMC13917996)
+  - https://europepmc.org/article/PMC/PMC13917996
+- [ ] [疑似误收] 待复核翻译：Uncovering the damage response gap between resilience and vulnerability: a new frontier from nerve injury to neurodegenerative diseases (epmc-PMC-PMC13917701)
+  - https://europepmc.org/article/PMC/PMC13917701
+- [ ] 待复核翻译：CHCHD10 upregulation drives motor neuron degeneration in SOD1-ALS through a shared disease pathway (epmc-PPR-PPR1405527)
+  - https://doi.org/10.64898/2026.12.29.26371689
+- [ ] Clinical and Biofluid Correlates of Motor Unit Number Estimation in 肌萎缩侧索硬化症. (epmc-MED-43256690)
+  - https://doi.org/10.1002/acn3.70620
+- [ ] [疑似误收] [高优先级] 待复核翻译：i-Motif versus Hairpin: The Fold of C9orf72 Antisense Repeat DNA Decides the Material State of Its Assemblies with Poly-L-lysine (epmc-PPR-PPR1406010)
+  - https://doi.org/10.64898/2026.12.23.776584
+- [ ] [疑似误收] 待复核翻译：The intrinsically disordered RGG2 region reorganizes the RNA-binding interface of the FUS RNA recognition motif (epmc-PPR-PPR1405907)
+  - https://doi.org/10.64898/2026.12.28.777215
+- [ ] Neural commitment reveals noncoding-biased R-loop remodeling in C9orf72-associated 肌萎缩侧索硬化症. (epmc-MED-43254272)
+  - https://doi.org/10.1016/j.jbc.2026.113905
+- [ ] [疑似误收] 待复核翻译：A qualitative study exploring patient experiences and views on disease-modifying ALS therapies. (epmc-MED-43253546)
+  - https://doi.org/10.1080/17582024.2026.2783326
 - [ ] [疑似误收] 待复核翻译：Skeletal Lead from the Leaded Petrol Era and Its Potential Role in Neurodegenerative Disease: Hypothesis and Research Agenda (epmc-PPR-PPR1404174)
   - https://doi.org/10.20944/preprints202611.0877.v7
 - [ ] [疑似误收] 待复核翻译：Deciphering the role of intrinsically disordered regions of FUS RRM in recognizing U1 snRNA. (epmc-MED-43252825)
   - https://doi.org/10.1080/07391102.2026.2781948
 - [ ] [疑似误收] 待复核翻译：Interpretable subject-level classification of neurodegenerative diseases using sparse MODWT-based spectral entropy features. (epmc-MED-43198098)
   - https://doi.org/10.1088/1873-4030/aecf83
-- [ ] Motor cortical inhibition and facilitation in 肌萎缩侧索硬化症: a threshold-tracking TMS study. (epmc-MED-43250917)
-  - https://doi.org/10.1016/j.nbd.2026.107739
-- [ ] [疑似误收] 待复核翻译：A small-molecule fluorescent probe for imaging putative pathological stress granules in ALS models. (epmc-MED-43250878)
-  - https://doi.org/10.1016/j.bmcl.2026.130857
-- [ ] [疑似误收] Brain-body interactions in Alzheimer's disease: Pathogenesis, blood 生物标志物s, and therapy. (epmc-MED-43250687)
-  - https://doi.org/10.1016/j.neuron.2026.12.007
-- [ ] [疑似误收] 反义寡核苷酸 delivery to the brain using low intensity pulsed ultrasound-mediated blood-brain barrier opening: a preclinical study. (epmc-MED-43243099)
-  - https://doi.org/10.1016/j.jconrel.2026.115665
-- [ ] The cognitive-behavioural architecture of 肌萎缩侧索硬化症. (epmc-MED-43242344)
-  - https://doi.org/10.1093/brain/awag444
-- [ ] Apparent QTc prolongation with Bazett correction in 肌萎缩侧索硬化症 largely reflects heart-rate-related formula bias: a case-control study. (epmc-MED-43242235)
-  - https://doi.org/10.1080/21678421.2026.2780575
-- [ ] [疑似误收] 待复核翻译：Enhanced Neuronal Ketone-Body Metabolism in the Brain of Lepr&lt;sup&gt;db/db&lt;/sup&gt; Mice with Obesity and Type 2 Diabetes. (epmc-MED-43240867)
-  - https://doi.org/10.1016/j.neuint.2026.106312
+- [ ] 待复核翻译：ALS-associated mutations in FUS induces disruptions in dynamic residue communication networks and ligand-binding pockets, influencing FUS-TNPO1 recognition (epmc-PPR-PPR1406001)
+  - https://doi.org/10.64898/2026.12.22.776299
+- [ ] [疑似误收] 待复核翻译：FDG PET for predicting MCI‐to‐AD conversion: A prospective multicenter study (epmc-PMC-PMC13917692)
+  - https://europepmc.org/article/PMC/PMC13917692
 - [ ] [高优先级] Evaluation of a Structurally Suitable Neck Exoskeleton in Patients With 肌萎缩侧索硬化症 (trial-NCT07491562)
   - https://clinicaltrials.gov/study/NCT07491562
 - [ ] [高优先级] 待复核翻译：Comparison of NeuroEXPLORER PET/CT Versus Standard-of-care PET/CT of the Head and Neck Region. (trial-NCT07595666)

@@ -1,62 +1,99 @@
 {
-  "updatedAt": "2026-12-30T02:39:43.853Z",
-  "previousSnapshot": "data/archive/2026-12-29.json",
+  "updatedAt": "2026-12-31T02:35:25.657Z",
+  "previousSnapshot": "data/archive/2026-12-30.json",
   "current": "data/items.json",
   "summary": {
-    "added": 37,
-    "removed": 30,
+    "added": 12,
+    "removed": 12,
     "changed": 0
   },
   "added": [
     {
-      "id": "pmid-43223099",
-      "titleZh": "待复核翻译：Population-based analysis of ALS mortality and geographic variation in Virginia.",
+      "id": "epmc-PMC-PMC13917975",
+      "titleZh": "待复核翻译：From toxicity to ecosystem: Onco-Rheumatology as an emerging domain, a multidisciplinary guide for risk stratification and standardized management",
+      "category": "机制",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13917975"
+    },
+    {
+      "id": "epmc-PMC-PMC13918179",
+      "titleZh": "待复核翻译：Aptamers for immunomodulation: from the regulation of the inflammatory response to ischemic stroke therapy",
+      "category": "治疗",
+      "priority": "medium",
+      "url": "https://europepmc.org/article/PMC/PMC13918179"
+    },
+    {
+      "id": "epmc-PMC-PMC13917996",
+      "titleZh": "小胶质细胞 at sensory and motor interfaces in the developing spinal cord",
+      "category": "机制",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13917996"
+    },
+    {
+      "id": "epmc-PMC-PMC13917701",
+      "titleZh": "待复核翻译：Uncovering the damage response gap between resilience and vulnerability: a new frontier from nerve injury to neurodegenerative diseases",
+      "category": "机制",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13917701"
+    },
+    {
+      "id": "epmc-PPR-PPR1405527",
+      "titleZh": "待复核翻译：CHCHD10 upregulation drives motor neuron degeneration in SOD1-ALS through a shared disease pathway",
+      "category": "遗传",
+      "priority": "medium",
+      "url": "https://doi.org/10.64898/2026.12.29.26371689"
+    },
+    {
+      "id": "epmc-MED-43256690",
+      "titleZh": "Clinical and Biofluid Correlates of Motor Unit Number Estimation in 肌萎缩侧索硬化症.",
+      "category": "机制",
+      "priority": "low",
+      "url": "https://doi.org/10.1002/acn3.70620"
+    },
+    {
+      "id": "epmc-PPR-PPR1406010",
+      "titleZh": "待复核翻译：i-Motif versus Hairpin: The Fold of C9orf72 Antisense Repeat DNA Decides the Material State of Its Assemblies with Poly-L-lysine",
+      "category": "治疗",
+      "priority": "high",
+      "url": "https://doi.org/10.64898/2026.12.23.776584"
+    },
+    {
+      "id": "epmc-PPR-PPR1405907",
+      "titleZh": "待复核翻译：The intrinsically disordered RGG2 region reorganizes the RNA-binding interface of the FUS RNA recognition motif",
       "category": "遗传",
       "priority": "low",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43223099/"
+      "url": "https://doi.org/10.64898/2026.12.28.777215"
     },
     {
-      "id": "pmid-43223098",
-      "titleZh": "Functional status and prognostic predictors in the last six months of life in 肌萎缩侧索硬化症.",
-      "category": "临床试验",
+      "id": "epmc-MED-43254272",
+      "titleZh": "Neural commitment reveals noncoding-biased R-loop remodeling in C9orf72-associated 肌萎缩侧索硬化症.",
+      "category": "遗传",
       "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43223098/"
+      "url": "https://doi.org/10.1016/j.jbc.2026.113905"
     },
     {
-      "id": "pmid-43217889",
-      "titleZh": "Long-term outcomes of ultra-high-dose methylcobalamin in 肌萎缩侧索硬化症 by disease duration: An exploratory post-hoc integrated analysis of a 随机 II 期/3 trial and open-label extension.",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43217889/"
+      "id": "epmc-MED-43253546",
+      "titleZh": "待复核翻译：A qualitative study exploring patient experiences and views on disease-modifying ALS therapies.",
+      "category": "机制",
+      "priority": "low",
+      "url": "https://doi.org/10.1080/17582024.2026.2783326"
     },
     {
-      "id": "pmid-43205240",
-      "titleZh": "Association of pre-diagnostic cervical decompression surgery with survival and diagnostic delay in upper limb-onset 肌萎缩侧索硬化症: A retrospective cohort study using time-dependent cox regression.",
+      "id": "epmc-PPR-PPR1406001",
+      "titleZh": "待复核翻译：ALS-associated mutations in FUS induces disruptions in dynamic residue communication networks and ligand-binding pockets, influencing FUS-TNPO1 recognition",
       "category": "生物标志物",
       "priority": "low",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205240/"
+      "url": "https://doi.org/10.64898/2026.12.22.776299"
     },
     {
-      "id": "pmid-43142979",
-      "titleZh": "Selective muscle vulnerability in spinal and bulbar muscular atrophy compared with 肌萎缩侧索硬化症 on abdominal CT.",
-      "category": "临床试验",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142979/"
-    },
-    {
-      "id": "pmid-43138836",
-      "titleZh": "Is 肌萎缩侧索硬化症 a neurodevelopmental disorder?",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138836/"
-    },
-    {
-      "id": "pmid-43098209",
-      "titleZh": "待复核翻译：Novel disulfide-rich venom peptides from the scorpion Tityus paraguayensis potentiate neuroblastoma calcium signalling evoked by the cholinergic agonist carbachol.",
-      "category": "临床试验",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098209/"
-    },
+      "id": "epmc-PMC-PMC13917692",
+      "titleZh": "待复核翻译：FDG PET for predicting MCI‐to‐AD conversion: A prospective multicenter study",
+      "category": "机制",
+      "priority": "low",
+      "url": "https://europepmc.org/article/PMC/PMC13917692"
+    }
+  ],
+  "removed": [
     {
       "id": "epmc-PMC-PMC13917065",
       "titleZh": "待复核翻译：Evidence of spinal functional reorganization after stroke: a cutaneous silent period study",
@@ -91,27 +128,6 @@
       "category": "治疗",
       "priority": "medium",
       "url": "https://europepmc.org/article/PMC/PMC13916192"
-    },
-    {
-      "id": "epmc-PPR-PPR1404174",
-      "titleZh": "待复核翻译：Skeletal Lead from the Leaded Petrol Era and Its Potential Role in Neurodegenerative Disease: Hypothesis and Research Agenda",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.20944/preprints202611.0877.v7"
-    },
-    {
-      "id": "epmc-MED-43252825",
-      "titleZh": "待复核翻译：Deciphering the role of intrinsically disordered regions of FUS RRM in recognizing U1 snRNA.",
-      "category": "遗传",
-      "priority": "low",
-      "url": "https://doi.org/10.1080/07391102.2026.2781948"
-    },
-    {
-      "id": "epmc-MED-43198098",
-      "titleZh": "待复核翻译：Interpretable subject-level classification of neurodegenerative diseases using sparse MODWT-based spectral entropy features.",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.1088/1873-4030/aecf83"
     },
     {
       "id": "epmc-MED-43250917",
@@ -161,323 +177,6 @@
       "category": "机制",
       "priority": "low",
       "url": "https://doi.org/10.1016/j.neuint.2026.106312"
-    },
-    {
-      "id": "trial-NCT07491562",
-      "titleZh": "Evaluation of a Structurally Suitable Neck Exoskeleton in Patients With 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07491562"
-    },
-    {
-      "id": "trial-NCT07595666",
-      "titleZh": "待复核翻译：Comparison of NeuroEXPLORER PET/CT Versus Standard-of-care PET/CT of the Head and Neck Region.",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07595666"
-    },
-    {
-      "id": "trial-NCT06408727",
-      "titleZh": "待复核翻译：Intermediate Expanded Access Protocol CNMAu8.EAP04",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06408727"
-    },
-    {
-      "id": "trial-NCT00136500",
-      "titleZh": "待复核翻译：Clinical Research in ALS Study",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00136500"
-    },
-    {
-      "id": "trial-NCT03039673",
-      "titleZh": "待复核翻译：MIROCALS: Modifying Immune Response and OutComes in ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03039673"
-    },
-    {
-      "id": "trial-NCT06844370",
-      "titleZh": "待复核翻译：Home Versus Hospital Based NIV Care in MND",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06844370"
-    },
-    {
-      "id": "trial-NCT03868345",
-      "titleZh": "待复核翻译：Speech Analysis in ALS Patients",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03868345"
-    },
-    {
-      "id": "trial-NCT03520517",
-      "titleZh": "待复核翻译：Open-label Study to Evaluate Safety, Tolerability and PK of BHV-0223 in ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03520517"
-    },
-    {
-      "id": "trial-NCT03095729",
-      "titleZh": "待复核翻译：Cognitive Consequences of an Activation of the Cortical Drive to Breath (VENTIPSY)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03095729"
-    },
-    {
-      "id": "trial-NCT04468191",
-      "titleZh": "Fatigue in Patients With 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04468191"
-    },
-    {
-      "id": "trial-NCT02781454",
-      "titleZh": "Mexiletine in Sporadic 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02781454"
-    },
-    {
-      "id": "trial-NCT03659422",
-      "titleZh": "Dietary Approach to Improving Quality of Life in 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03659422"
-    },
-    {
-      "id": "trial-NCT01995903",
-      "titleZh": "待复核翻译：Developing a Discrimination Model to Diagnose ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01995903"
-    },
-    {
-      "id": "trial-NCT02987413",
-      "titleZh": "Escalated Application of Mesenchymal 干细胞s in 肌萎缩侧索硬化症 Patients",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02987413"
-    },
-    {
-      "id": "trial-NCT00563537",
-      "titleZh": "Molecular Imaging Modality by Positron Emission Tomography Using 18F-X : Study of 小胶质细胞l Activation in 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00563537"
-    }
-  ],
-  "removed": [
-    {
-      "id": "pmid-43243099",
-      "titleZh": "反义寡核苷酸 delivery to the brain using low intensity pulsed ultrasound-mediated blood-brain barrier opening: a preclinical study.",
-      "category": "治疗",
-      "priority": "high",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43243099/"
-    },
-    {
-      "id": "pmid-43242344",
-      "titleZh": "The cognitive-behavioural architecture of 肌萎缩侧索硬化症.",
-      "category": "生物标志物",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43242344/"
-    },
-    {
-      "id": "pmid-43242235",
-      "titleZh": "Apparent QTc prolongation with Bazett correction in 肌萎缩侧索硬化症 largely reflects heart-rate-related formula bias: a case-control study.",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43242235/"
-    },
-    {
-      "id": "pmid-43240867",
-      "titleZh": "待复核翻译：Enhanced Neuronal Ketone-Body Metabolism in the Brain of Lepr db/db Mice with Obesity and Type 2 Diabetes.",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240867/"
-    },
-    {
-      "id": "pmid-43239872",
-      "titleZh": "待复核翻译：Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex.",
-      "category": "临床试验",
-      "priority": "medium",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43239872/"
-    },
-    {
-      "id": "pmid-43239662",
-      "titleZh": "待复核翻译：SERF1A regulates FUS condensation and stress granule dynamics through RNA-dependent interactions.",
-      "category": "生物标志物",
-      "priority": "low",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43239662/"
-    },
-    {
-      "id": "pmid-43237217",
-      "titleZh": "待复核翻译：Wavelet-enhanced deep learning for early differential diagnosis of ALS and myopathy from surface EMG: A subject-wise validated framework.",
-      "category": "生物标志物",
-      "priority": "low",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43237217/"
-    },
-    {
-      "id": "epmc-PPR-PPR1402193",
-      "titleZh": "待复核翻译：Intrinsic stabilization of RNP complexes by PTBP1/2 restrains pathological phase transitions and neurodegeneration in ALS",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.21203/rs.3.rs-11522932/v1"
-    },
-    {
-      "id": "epmc-PPR-PPR1401787",
-      "titleZh": "待复核翻译：Neurithm: a BCI-based Deep Learning Algorithm that Generates Speech from EEG Signals",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.12688/f1000research.174573.1"
-    },
-    {
-      "id": "epmc-MED-43234695",
-      "titleZh": "Corrigendum to \"Supplementation with conjugated linoleic acid ameliorates the level of some Nrf2-activated systemic markers in patients with 肌萎缩侧索硬化症: a proof-of-principle study\" [Free Radic. Biol. Med. 250 (2026) 312-320].",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.1016/j.freeradbiomed.2026.12.024"
-    },
-    {
-      "id": "epmc-MED-43071990",
-      "titleZh": "BCI-FIT: feasibility of a customization protocol for communication 脑机接口 systems.",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.1088/1741-2552/aec594"
-    },
-    {
-      "id": "epmc-MED-43241738",
-      "titleZh": "待复核翻译：Sleep-related breathing disorders in SBMA: high prevalence and paradoxical association between lower BMI and obstructive sleep apnea severity.",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.1016/j.jns.2026.126291"
-    },
-    {
-      "id": "epmc-PPR-PPR1401958",
-      "titleZh": "待复核翻译：Skeletal Lead from the Leaded Petrol Era and Its Potential Role in Neurodegenerative Disease: Hypothesis and Research Agenda",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.20944/preprints202611.0877.v6"
-    },
-    {
-      "id": "epmc-PPR-PPR1401942",
-      "titleZh": "待复核翻译：Same Grip, Different Reserve: What Strength Testing Cannot See",
-      "category": "机制",
-      "priority": "low",
-      "url": "https://doi.org/10.20944/preprints202612.2465.v1"
-    },
-    {
-      "id": "epmc-MED-43235607",
-      "titleZh": "待复核翻译：Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers.",
-      "category": "治疗",
-      "priority": "medium",
-      "url": "https://doi.org/10.1080/14728222.2026.2784665"
-    },
-    {
-      "id": "trial-NCT06710626",
-      "titleZh": "Control of Assistive Devices Via 脑机接口 Technology",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06710626"
-    },
-    {
-      "id": "trial-NCT07871071",
-      "titleZh": "脑机接口 Communication Device for People With ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07871071"
-    },
-    {
-      "id": "trial-NCT06351592",
-      "titleZh": "First in Human (FIH) Study of ALN-SOD in Adult Participants With 肌萎缩侧索硬化症 Associated With Mutation in the SOD1 Gene (SOD1-ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT06351592"
-    },
-    {
-      "id": "trial-NCT07295990",
-      "titleZh": "待复核翻译：Tongue-strengthening Exercises in People With ALS.",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT07295990"
-    },
-    {
-      "id": "trial-NCT05404867",
-      "titleZh": "待复核翻译：Study of Structural and Functional Brain Connectivity Changes in ALS (CoALS-II)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT05404867"
-    },
-    {
-      "id": "trial-NCT03800524",
-      "titleZh": "待复核翻译：Safety and Efficacy of TUDCA as add-on Treatment in Patients Affected by ALS",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03800524"
-    },
-    {
-      "id": "trial-NCT04226144",
-      "titleZh": "Breath Stacking Technique Associated With Expiratory Muscle Training in 肌萎缩侧索硬化症 Patients",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT04226144"
-    },
-    {
-      "id": "trial-NCT03843710",
-      "titleZh": "31P-MRS Imaging to Assess the Effects of CNM-Au8 on Impaired Neuronal Redox State in 肌萎缩侧索硬化症 (REPAIR-ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT03843710"
-    },
-    {
-      "id": "trial-NCT02795897",
-      "titleZh": "Genomic Translation for 肌萎缩侧索硬化症 Care",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02795897"
-    },
-    {
-      "id": "trial-NCT02469896",
-      "titleZh": "待复核翻译：A Trial of Tocilizumab in ALS Subjects",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02469896"
-    },
-    {
-      "id": "trial-NCT00846560",
-      "titleZh": "Involvement of Lymphocyte Type B in 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00846560"
-    },
-    {
-      "id": "trial-NCT00875446",
-      "titleZh": "First Time in Human Study of GSK1223249 in 肌萎缩侧索硬化症",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00875446"
-    },
-    {
-      "id": "trial-NCT00716131",
-      "titleZh": "肌萎缩侧索硬化症 (ALS) Tissue Donation Program",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT00716131"
-    },
-    {
-      "id": "trial-NCT02507713",
-      "titleZh": "Quantitative Neuromuscular Ultrasonography in 肌萎缩侧索硬化症 (ALS)",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT02507713"
-    },
-    {
-      "id": "trial-NCT01897818",
-      "titleZh": "Communication by Brain - Computer Interface in 肌萎缩侧索硬化症:Feasibility Study",
-      "category": "临床试验",
-      "priority": "high",
-      "url": "https://clinicaltrials.gov/study/NCT01897818"
     }
   ],
   "changed": []

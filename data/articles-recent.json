@@ -1,14 +1,81 @@
 {
-  "updatedAt": "2026-12-30T02:39:38.531Z",
+  "updatedAt": "2026-12-31T02:35:20.341Z",
   "period": {
     "days": 10,
-    "from": "2026-12-21",
-    "to": "2026-12-30"
+    "from": "2026-12-22",
+    "to": "2026-12-31"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 27,
+  "count": 29,
   "articles": [
+    {
+      "id": "pmid-43257946",
+      "pmid": "43257946",
+      "doi": "10.1080/21678421.2026.2784615",
+      "title": "ALSUntangled: #85 methylene blue.",
+      "abstract": "Methylene blue (MB) is a synthetic dye with reduction-oxidation (redox) properties that is primarily used to treat methemoglobinemia, a disorder characterized by impaired oxygen delivery due to abnormal hemoglobin oxidation. MB has been proposed as a potential therapeutic agent in amyotrophic lateral sclerosis (ALS) based on several neuroprotective mechanisms, including mitochondrial protection, antioxidant effects, attenuation of neuroinflammation, reduction of pathological protein aggregation, photosensitizing properties, and modulation of autophagy and ferroptosis. However, preclinical studies in ALS mouse models have failed to demonstrate consistent efficacy. In addition, there are no well-documented case series or clinical trials evaluating MB in people with ALS, leaving a critical gap in human efficacy data. Although MB is generally well tolerated and widely accessible, it has important safety considerations. It can precipitate serotonin syndrome when administered with serotonergic agents, such as selective serotonin reuptake inhibitors. MB is also contraindicated in individuals with glucose-6-phosphate dehydrogenase deficiency, a genetic disorder in which red blood cells are vulnerable to oxidative stress. Administering MB to this population can trigger severe hemolytic anemia. Given the absence of convincing efficacy data and the presence of safety concerns, ALSUntangled does not support the use of MB for slowing ALS disease progression.",
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "authors": [
+        "Alomar F",
+        "Sun Y",
+        "Arrey RRY",
+        "Barnes B",
+        "Bertorini T",
+        "Brown A",
+        "Mascias Cadavid J",
+        "Carter GT",
+        "Dyckman K",
+        "Feldman EL",
+        "Foucher J",
+        "Greenstein E",
+        "Helmold B",
+        "Jackson C",
+        "Jhooty S",
+        "Jiang N",
+        "Li X",
+        "Malon E",
+        "Mcdermott C",
+        "Porter D",
+        "Ratner D",
+        "Staats K",
+        "Tito E",
+        "Wicks P",
+        "Winkel A",
+        "Bedlack R"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257946/"
+    },
+    {
+      "id": "pmid-43256690",
+      "pmid": "43256690",
+      "doi": "10.1002/acn3.70620",
+      "title": "Clinical and Biofluid Correlates of Motor Unit Number Estimation in Amyotrophic Lateral Sclerosis.",
+      "abstract": "MScanFit motor unit number estimation (MUNE) quantifies motor unit loss, but its relationship with biofluid biomarkers in amyotrophic lateral sclerosis (ALS) remains unexplored. Seventy-three ALS patients underwent MScanFit MUNE and quantitative electromyography (qEMG) in three muscles, along with biofluid biomarker analysis. MScanFit MUNE closely mirrored qEMG measures of denervation and reinnervation. In tibialis anterior (TA), fewer motor units were associated with higher creatine kinase and plasma p-tau levels. Both p-tau 181 and p-tau 217 were independently associated with motor unit loss in TA, also after excluding patients with Alzheimer's disease co-pathology. Plasma p-tau may thus reflect lower motor neuron degeneration in ALS.",
+      "journal": "Annals of clinical and translational neurology",
+      "authors": [
+        "Vacchiano V",
+        "Mastrangelo A",
+        "Di Stasi V",
+        "Morabito F",
+        "Giannoccaro MP",
+        "Rizzo G",
+        "Serra L",
+        "Polischi B",
+        "Donadio V",
+        "Parchi P",
+        "Liguori R"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256690/"
+    },
     {
       "id": "pmid-43253546",
       "pmid": "43253546",
@@ -72,6 +139,31 @@
       ],
       "publishedAt": "2026-12-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198098/"
+    },
+    {
+      "id": "pmid-43254272",
+      "pmid": "43254272",
+      "doi": "10.1016/j.jbc.2026.113905",
+      "title": "Neural commitment reveals noncoding-biased R-loop remodeling in C9orf72-associated amyotrophic lateral sclerosis.",
+      "abstract": "R-loops are three-stranded nucleic acid structures implicated in amyotrophic lateral sclerosis (ALS), but how pathogenic GGGGCC hexanucleotide repeat expansion in C9orf72 reshapes R-loop landscapes across cell states remains unclear. We profiled donor-derived induced pluripotent stem cells (iPSCs; three controls, four carriers) and neural stem cells (NSCs; two controls, four carriers), integrating genome-wide R-loop mapping, messenger RNA (mRNA) and small RNA sequencing, and Hi-C. We also profiled blood leukocytes from four expansion carriers with ALS and five healthy controls and analyzed five public DNA methylation cohorts. Carrier-control comparisons identified 31 differential R-loop peaks in iPSCs and 459 in NSCs, a 15-fold increase after neural commitment. In NSCs, 79.5% of differential R-loops mapped to pseudogenes or noncoding RNA genes. The transcriptomic response showed the opposite cell-state bias (156 differentially expressed genes in iPSCs versus 84 in NSCs), while only three neural microRNAs changed. Hi-C analysis performed in a carrier-control NSC pair showed altered A/B compartment balance, 28% fewer chromatin loops, and weaker loop-associated contacts in the carrier. Cross-layer integration revealed little spatial convergence: no gene showed both differential R-loop enrichment and expression change associated with compartment switching. Unexpectedly, the C9orf72 locus was not an R-loop hotspot in any cultured line, irrespective of repeat length, and its promoter CpG island was unmethylated across iPSC, NSC, and blood cohorts. In contrast, blood leukocytes from ALS expansion carriers showed an enhanced R-loop adjacent to the repeat. Thus, neural commitment is associated with predominantly noncoding R-loop remodeling, whereas repeat-proximal enrichment varies with cellular context.",
+      "journal": "The Journal of biological chemistry",
+      "authors": [
+        "Ráduly Z",
+        "Younis M",
+        "Esmandar Z",
+        "Qadir D",
+        "Nagy É",
+        "Szabó Z",
+        "Bossolasco P",
+        "Géli V",
+        "Ratti A",
+        "Székvölgyi L"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254272/"
     },
     {
       "id": "pmid-43250878",
@@ -286,8 +378,8 @@
       "id": "pmid-43240867",
       "pmid": "43240867",
       "doi": "10.1016/j.neuint.2026.106312",
-      "title": "Enhanced Neuronal Ketone-Body Metabolism in the Brain of Lepr db/db Mice with Obesity and Type 2 Diabetes.",
-      "abstract": "Type 2 diabetes is associated with cognitive impairment, anxiety, and mood disorders. However, the impact of chronic hyperglycemia on cell type-specific cerebral energy metabolism remains poorly understood. Lepr db/db mice, a well-established model of severe obesity and type 2 diabetes, at 6 months of age, with age-matched controls, were evaluated for locomotor activity, anxiety-like behavior, and cerebral neurometabolism. Neuronal and astrocytic oxidative metabolism was evaluated in the cerebral cortex, hippocampus, and hypothalamus following administration of [2,4- 13 C 2 ]β-hydroxybutyrate (BHB) and [2- 13 C]acetate, respectively, using state-of-the-art ex vivo 1 H-[ 13 C]-nuclear magnetic resonance spectroscopy. The Lepr db/db mice exhibited reduced locomotor activity and an anxiety-like phenotype in the open field and elevated plus maze tests. Incorporation of 13 C from [2,4- 13 C 2 ]BHB into Glu C4 and GABA C2 was significantly increased (p≤0.0177) in the hippocampus and hypothalamus of Lepr db/db mice compared with age-matched controls. This led to enhanced BHB oxidation in both glutamatergic and GABAergic neurons across the brain, with the greatest increase observed in the hypothalamus (glutamatergic: 0.136±0.045 vs 0.069±0.010 μmol/g/min, p=0.0028; GABAergic: 0.022±0.009 vs 0.009±0.001 μmol/g/min, p=0.0036). In contrast, 13 C labeling of brain amino acids from [2- 13 C]acetate was unchanged, suggesting that astrocytic oxidative metabolism was not altered (p≥0.5805) in Lepr db/db mice. These metabolic changes were accompanied by increased hypothalamic expression of the neuronal glutamine transporter Snat2, Snat7 as well as Asct2, and reduced Snat5 expression. Additionally, hypothalamic Pomc transcript levels were reduced in these mice. These findings indicate enhanced neuronal oxidative metabolism and region-specific metabolic remodeling in the diabetic brain, a pattern that resembles early metabolic alterations reported in several neurodegenerative disorders, including Alzheimer's disease and amyotrophic lateral sclerosis.",
+      "title": "Enhanced neuronal ketone-body metabolism in the brain of Lepr db/db mice with obesity and type 2 diabetes.",
+      "abstract": "Type 2 diabetes is associated with cognitive impairment, anxiety, and mood disorders. However, the impact of chronic hyperglycemia on cell type-specific cerebral energy metabolism remains poorly understood. Lepr db/db mice, a well-established model of severe obesity and type 2 diabetes, at 6 months of age, with age-matched controls, were evaluated for locomotor activity, anxiety-like behavior, and cerebral neurometabolism. Neuronal and astrocytic oxidative metabolism was evaluated in the cerebral cortex, hippocampus, and hypothalamus following administration of [2,4- 13 C 2 ]β-hydroxybutyrate (BHB) and [2- 13 C]acetate, respectively, using state-of-the-art ex vivo 1 H-[ 13 C]-nuclear magnetic resonance spectroscopy. The Lepr db/db mice exhibited reduced locomotor activity and an anxiety-like phenotype in the open field and elevated plus maze tests. Incorporation of 13 C from [2,4- 13 C 2 ]BHB into Glu C4 and GABA C2 was significantly increased (p ≤ 0.0177) in the hippocampus and hypothalamus of Lepr db/db mice compared with age-matched controls. This led to enhanced BHB oxidation in both glutamatergic and GABAergic neurons across the brain, with the greatest increase observed in the hypothalamus (glutamatergic: 0.136 ± 0.045 vs 0.069 ± 0.010 μmol/g/min, p = 0.0028; GABAergic: 0.022 ± 0.009 vs 0.009 ± 0.001 μmol/g/min, p = 0.0036). In contrast, 13 C labeling of brain amino acids from [2- 13 C]acetate was unchanged, suggesting that astrocytic oxidative metabolism was not altered (p ≥ 0.5805) in Lepr db/db mice. These metabolic changes were accompanied by increased hypothalamic expression of the neuronal glutamine transporters Snat2, Snat7 as well as Asct2, and reduced Snat5 expression. Additionally, hypothalamic Pomc transcript levels were reduced in these mice. These findings indicate enhanced neuronal oxidative metabolism and region-specific metabolic remodeling in the diabetic brain, a pattern that resembles early metabolic alterations reported in several neurodegenerative disorders, including Alzheimer's disease and amyotrophic lateral sclerosis.",
       "journal": "Neurochemistry international",
       "authors": [
         "Vidyadharan S",
@@ -507,6 +599,42 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43139656/"
     },
     {
+      "id": "pmid-43253889",
+      "pmid": "43253889",
+      "doi": "10.1016/j.scr.2026.104161",
+      "title": "Generation of gene-corrected hiPSC lines and isogenic controls from ALS patients harboring SOD1 A5V, TARDBPM337V, and TARDBP N390D mutations.",
+      "abstract": "Mutations in theSOD1 and TARDBP (TDP43) genes cause familial Amyotrophic Lateral Sclerosis (ALS). Mutation-corrected and mutation-retained control lines were generated from three ALS-patient-derived hiPSC lines by correcting SOD1 A5V (c.14C > T); TDP43 M337V (c.1009 A > G), and TDP43 N390D (c.1168 A > G) point mutations using CRISPR/Cas9-mediated homology-directed repair. Quality control confirmed the integrity of the hiPSC lines, which were successfully differentiated into lower motor neurons. These isogenic line pairs provide a platform for investigating ALS disease mechanisms, therapeutic drug screening, and targeted gene therapy development.",
+      "journal": "Stem cell research",
+      "authors": [
+        "Shah DA",
+        "Xiong W",
+        "Meepe I",
+        "Galvez E",
+        "Lopez Pina Y",
+        "Lei S",
+        "Frank A",
+        "Liu C",
+        "Moran R",
+        "Fonseca-Torres T",
+        "Perez A",
+        "Gonzalez C",
+        "Sistrunk T",
+        "Joaquin I",
+        "Dodia R",
+        "Tran R",
+        "Irudayam JI",
+        "Cho P",
+        "Ornelas L",
+        "Rodriguez J",
+        "Sareen D"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253889/"
+    },
+    {
       "id": "pmid-43227373",
       "pmid": "43227373",
       "doi": "10.2196/90949",
@@ -553,51 +681,6 @@
       ],
       "publishedAt": "2026-12-22",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43241661/"
-    },
-    {
-      "id": "pmid-43219803",
-      "pmid": "43219803",
-      "doi": "10.1017/S147895152610457X",
-      "title": "Theories, mechanisms of action, and behavior change techniques targeting the psychological well-being of motor neuron disease carers: A systematic review.",
-      "abstract": "The primary aims of this research were to evaluate the level of theory application and to identify and map the links between behavior change techniques (BCTs) and mechanisms of action (MoAs) in studies targeting the psychological well-being (PWB) of motor neurone disease (MND) caregivers. A mixed-methods systematic review was conducted based on Joanna Briggs Institute methodology and Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. The level of theory application was evaluated and classified, and the intervention content was coded to identify BCTs, which were subsequently mapped to their corresponding MoAs. Twenty-five manuscripts, describing 20 unique studies, were included. Only 2 of these 20 studies explicitly stated and tested a theory, while most (55%) used constructs that were not embedded within a theoretical framework. Less than half of the possible 93 BCTs were identified and mapped to their corresponding MoAs. Limited theoretical integration was evident, and most BCTs remained unexplored. Mapping revealed recurring MoAs, highlighting the narrow scope of tested strategies and the need for more systematic, theory-driven development to optimize the coherence, transparency, and effectiveness of interventions targeting the PWB of MND caregivers.",
-      "journal": "Palliative & supportive care",
-      "authors": [
-        "Cafarella P",
-        "Chur-Hansen A",
-        "Nicmanis M",
-        "Effing T"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "publishedAt": "2026-12-21",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219803/"
-    },
-    {
-      "id": "pmid-43080154",
-      "pmid": "43080154",
-      "doi": "10.1242/jcs.265127",
-      "title": "TIP60-mediated acetylation remodels pathological FUS condensates and promotes lysosome-dependent clearance.",
-      "abstract": "Phase separation and pathological cytoplasmic accumulation of FUS mutants are central features of FUS-associated amyotrophic lateral sclerosis (ALS); yet, the mechanisms that regulate FUS mutant condensate dynamics and efficient clearance remain largely unclear. Here, we identify the lysine acetyltransferase TIP60 (also known as KAT5) as a selective modifier of FUS mutant condensates in human cell lines. TIP60 preferentially associated with FUS R495X mutant condensates and reduced the condensate formation but had minimal effects on wild-type FUS. TIP60 activation promoted FUS R495X degradation predominantly through the lysosome-dependent pathway. Acetylation proteomics identified FUS K312 as the major site acetylated by TIP60. Acetylation mimicry at K312 suppressed aberrant FUS R495X phase separation, accelerated lysosome-dependent clearance of aggregated FUS R495X, and attenuated FUS R495X-induced cytotoxicity. These findings suggest that TIP60 activation is a potential therapeutic strategy for FUS-associated ALS.",
-      "journal": "Journal of cell science",
-      "authors": [
-        "Wei P",
-        "Liu M",
-        "Shang Z",
-        "Zhou C",
-        "Wang Q",
-        "Niu S",
-        "Zheng Y",
-        "Jia D",
-        "Zhao L"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-21",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080154/"
     }
   ]
 }
