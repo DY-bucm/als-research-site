@@ -4,10 +4,10 @@
   - https://pubmed.ncbi.nlm.nih.gov/43217411/
 - [ ] 待复核翻译：β-methylamino-l-alanine (BMAA) induces a pre-senescent state in human neurons that is attenuated by Withanone. (pmid-43214514)
   - https://pubmed.ncbi.nlm.nih.gov/43214514/
+- [ ] 待复核翻译：TAK1-RIPK1 signaling at the crossroads of inflammation, regulated cell death and tissue regeneration. (pmid-43216404)
+  - https://pubmed.ncbi.nlm.nih.gov/43216404/
 - [ ] [高优先级] A 2-Step Blood Neurofilament Algorithm for 生物标志物-Supported Diagnosis of 肌萎缩侧索硬化症. (pmid-43138521)
   - https://pubmed.ncbi.nlm.nih.gov/43138521/
-- [ ] [疑似误收] 待复核翻译：Blood and immune profiles in adults with 5q-associated spinal muscular atrophy receiving SMN2-splicing modifiers. (pmid-43131836)
-  - https://pubmed.ncbi.nlm.nih.gov/43131836/
 - [ ] Expanding Access to Genetic Diagnosis in 肌萎缩侧索硬化症 in the Age of Gene-Targeted Therapy. (pmid-43131498)
   - https://pubmed.ncbi.nlm.nih.gov/43131498/
 - [ ] [疑似误收] 待复核翻译：Enhanced electrochemiluminescence assay for the sensitive quantification of survival motor neuron protein across models and tissues. (pmid-43225489)
@@ -20,46 +20,44 @@
   - https://pubmed.ncbi.nlm.nih.gov/43217889/
 - [ ] Association of pre-diagnostic cervical decompression surgery with survival and diagnostic delay in upper limb-onset 肌萎缩侧索硬化症: A retrospective cohort study using time-dependent cox regression. (pmid-43205240)
   - https://pubmed.ncbi.nlm.nih.gov/43205240/
-- [ ] Selective muscle vulnerability in spinal and bulbar muscular atrophy compared with 肌萎缩侧索硬化症 on abdominal CT. (pmid-43142979)
-  - https://pubmed.ncbi.nlm.nih.gov/43142979/
 - [ ] [高优先级] Is 肌萎缩侧索硬化症 a neurodevelopmental disorder? (pmid-43138836)
   - https://pubmed.ncbi.nlm.nih.gov/43138836/
-- [ ] Effects of Hormone Replacement Therapy on the Risk and Prognosis of 肌萎缩侧索硬化症. (pmid-43138533)
-  - https://pubmed.ncbi.nlm.nih.gov/43138533/
-- [ ] Teaching NeuroImage: Wine Glass Sign on Brain MRI in 肌萎缩侧索硬化症. (pmid-43131458)
-  - https://pubmed.ncbi.nlm.nih.gov/43131458/
-- [ ] [疑似误收] 待复核翻译：Novel disulfide-rich venom peptides from the scorpion Tityus paraguayensis potentiate neuroblastoma calcium signalling evoked by the cholinergic agonist carbachol. (pmid-43098209)
-  - https://pubmed.ncbi.nlm.nih.gov/43098209/
+- [ ] [高优先级] 随机, Double-Blind, Placebo-Controlled Study of Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of the PIKfyve Inhibitor VRG50635. (pmid-43242092)
+  - https://pubmed.ncbi.nlm.nih.gov/43242092/
+- [ ] [疑似误收] 待复核翻译：Toxic TDP-43 protein rewrites the Alzheimer's script. (pmid-43235016)
+  - https://pubmed.ncbi.nlm.nih.gov/43235016/
+- [ ] [疑似误收] Neuromuscular disorders: benefits and limits of 基因治疗. (pmid-43198548)
+  - https://pubmed.ncbi.nlm.nih.gov/43198548/
+- [ ] A balancing act for 肌萎缩侧索硬化症 research. (pmid-43198543)
+  - https://pubmed.ncbi.nlm.nih.gov/43198543/
+- [ ] [疑似误收] 待复核翻译：The intrinsically disordered N-terminal domain of Annexin A11 is a calcium-dependent functional switch for RNA and lipid vesicle binding. (epmc-MED-43229548)
+  - https://doi.org/10.1002/pro.70923
+- [ ] [疑似误收] 待复核翻译：When Models Make Mistakes: Understanding Large Language Model Errors When Summarizing and Extracting Data From Pharmacoepidemiology Research. (epmc-MED-43218154)
+  - https://doi.org/10.1002/pds.70515
+- [ ] A balancing act for 肌萎缩侧索硬化症 research. (epmc-MED-43198543)
+  - https://doi.org/10.1016/s1474-4422(26)00442-4
+- [ ] [疑似误收] 待复核翻译：Topological Heterogeneity of Human VAPB Is Associated With Cell-Surface Localization and Extracellular Secretion. (epmc-MED-43168123)
+  - https://doi.org/10.1111/gtc.70171
+- [ ] [疑似误收] 待复核翻译：Trends in Fatal Barbiturate-Related Self-Poisoning in Australia, 2000-2024. (epmc-MED-43149274)
+  - https://doi.org/10.1111/dar.70309
+- [ ] [疑似误收] 待复核翻译：TAR DNA-binding protein 43 fibrils accelerate α-synuclein pathological self-assembly. (epmc-MED-43136200)
+  - https://doi.org/10.1002/pro.70899
+- [ ] [疑似误收] 待复核翻译：Expert Neural Speech Synthesis Framework for Communication Aids. (epmc-MED-43112173)
+  - https://doi.org/10.1109/tcyb.2026.3756449
+- [ ] [疑似误收] 待复核翻译：Designing evaluation rubrics for the development of virtual human twins in healthcare. (epmc-MED-42896603)
+  - https://doi.org/10.1093/jamia/ocag174
+- [ ] [疑似误收] 待复核翻译：Corneal nerve alterations in Parkinson’s disease: a systematic review and meta-analysis (epmc-PMC-PMC13920231)
+  - https://europepmc.org/article/PMC/PMC13920231
+- [ ] [疑似误收] [高优先级] Efficacy and safety of crisdesalazine in aged dogs with canine cognitive dysfunction syndrome: a 随机, placebo-controlled multicenter trial (epmc-PMC-PMC13925699)
+  - https://europepmc.org/article/PMC/PMC13925699
+- [ ] [疑似误收] Serum myostatin in neuromuscular disorders: complementary diagnostic and disease severity 生物标志物 in 587 participants (epmc-PPR-PPR1407058)
+  - https://doi.org/10.64898/2026.12.30.26371794
+- [ ] Ketamine-Assisted Psychotherapy for a Patient with Advanced 肌萎缩侧索硬化症 and Existential Distress: A Case Report. (epmc-MED-43262221)
+  - https://doi.org/10.1177/10966218261520905
+- [ ] [疑似误收] 待复核翻译：&lt;i&gt;TBK1&lt;/i&gt;-associated ALS in a Norwegian population-based cohort. (epmc-MED-43262076)
+  - https://doi.org/10.1080/21678421.2026.2784613
 - [ ] [疑似误收] 待复核翻译：From toxicity to ecosystem: Onco-Rheumatology as an emerging domain, a multidisciplinary guide for risk stratification and standardized management (epmc-PMC-PMC13917975)
   - https://europepmc.org/article/PMC/PMC13917975
-- [ ] [疑似误收] 待复核翻译：Aptamers for immunomodulation: from the regulation of the inflammatory response to ischemic stroke therapy (epmc-PMC-PMC13918179)
-  - https://europepmc.org/article/PMC/PMC13918179
-- [ ] [疑似误收] 小胶质细胞 at sensory and motor interfaces in the developing spinal cord (epmc-PMC-PMC13917996)
-  - https://europepmc.org/article/PMC/PMC13917996
-- [ ] [疑似误收] 待复核翻译：Uncovering the damage response gap between resilience and vulnerability: a new frontier from nerve injury to neurodegenerative diseases (epmc-PMC-PMC13917701)
-  - https://europepmc.org/article/PMC/PMC13917701
-- [ ] 待复核翻译：CHCHD10 upregulation drives motor neuron degeneration in SOD1-ALS through a shared disease pathway (epmc-PPR-PPR1405527)
-  - https://doi.org/10.64898/2026.12.29.26371689
-- [ ] Clinical and Biofluid Correlates of Motor Unit Number Estimation in 肌萎缩侧索硬化症. (epmc-MED-43256690)
-  - https://doi.org/10.1002/acn3.70620
-- [ ] [疑似误收] [高优先级] 待复核翻译：i-Motif versus Hairpin: The Fold of C9orf72 Antisense Repeat DNA Decides the Material State of Its Assemblies with Poly-L-lysine (epmc-PPR-PPR1406010)
-  - https://doi.org/10.64898/2026.12.23.776584
-- [ ] [疑似误收] 待复核翻译：The intrinsically disordered RGG2 region reorganizes the RNA-binding interface of the FUS RNA recognition motif (epmc-PPR-PPR1405907)
-  - https://doi.org/10.64898/2026.12.28.777215
-- [ ] Neural commitment reveals noncoding-biased R-loop remodeling in C9orf72-associated 肌萎缩侧索硬化症. (epmc-MED-43254272)
-  - https://doi.org/10.1016/j.jbc.2026.113905
-- [ ] [疑似误收] 待复核翻译：A qualitative study exploring patient experiences and views on disease-modifying ALS therapies. (epmc-MED-43253546)
-  - https://doi.org/10.1080/17582024.2026.2783326
-- [ ] [疑似误收] 待复核翻译：Skeletal Lead from the Leaded Petrol Era and Its Potential Role in Neurodegenerative Disease: Hypothesis and Research Agenda (epmc-PPR-PPR1404174)
-  - https://doi.org/10.20944/preprints202611.0877.v7
-- [ ] [疑似误收] 待复核翻译：Deciphering the role of intrinsically disordered regions of FUS RRM in recognizing U1 snRNA. (epmc-MED-43252825)
-  - https://doi.org/10.1080/07391102.2026.2781948
-- [ ] [疑似误收] 待复核翻译：Interpretable subject-level classification of neurodegenerative diseases using sparse MODWT-based spectral entropy features. (epmc-MED-43198098)
-  - https://doi.org/10.1088/1873-4030/aecf83
-- [ ] 待复核翻译：ALS-associated mutations in FUS induces disruptions in dynamic residue communication networks and ligand-binding pockets, influencing FUS-TNPO1 recognition (epmc-PPR-PPR1406001)
-  - https://doi.org/10.64898/2026.12.22.776299
-- [ ] [疑似误收] 待复核翻译：FDG PET for predicting MCI‐to‐AD conversion: A prospective multicenter study (epmc-PMC-PMC13917692)
-  - https://europepmc.org/article/PMC/PMC13917692
 - [ ] [高优先级] Evaluation of a Structurally Suitable Neck Exoskeleton in Patients With 肌萎缩侧索硬化症 (trial-NCT07491562)
   - https://clinicaltrials.gov/study/NCT07491562
 - [ ] [高优先级] 待复核翻译：Comparison of NeuroEXPLORER PET/CT Versus Standard-of-care PET/CT of the Head and Neck Region. (trial-NCT07595666)

@@ -1,14 +1,198 @@
 {
-  "updatedAt": "2026-12-31T02:35:20.341Z",
+  "updatedAt": "2027-01-01T02:41:50.716Z",
   "period": {
     "days": 10,
-    "from": "2026-12-22",
-    "to": "2026-12-31"
+    "from": "2026-12-23",
+    "to": "2027-01-01"
   },
   "source": "PubMed",
   "query": "\"amyotrophic lateral sclerosis\"[Title/Abstract] OR \"motor neuron disease\"[Title/Abstract] OR \"motor neurone disease\"[Title/Abstract]",
-  "count": 29,
+  "count": 31,
   "articles": [
+    {
+      "id": "pmid-43198543",
+      "pmid": "43198543",
+      "doi": "10.1016/S1474-4422(26)00442-4",
+      "title": "A balancing act for amyotrophic lateral sclerosis research.",
+      "abstract": "",
+      "journal": "The Lancet. Neurology",
+      "authors": [
+        "The Lancet Neurology"
+      ],
+      "publicationTypes": [
+        "Editorial"
+      ],
+      "publishedAt": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198543/"
+    },
+    {
+      "id": "pmid-43112173",
+      "pmid": "43112173",
+      "doi": "10.1109/TCYB.2026.3756449",
+      "title": "Expert Neural Speech Synthesis Framework for Communication Aids.",
+      "abstract": "Neural speech synthesis offers promising assistance to individuals with severe motor impairments, such as dysarthria resulting from amyotrophic lateral sclerosis (ALS). In this study, we propose a neural speech decoding framework that leverages a diffusion probabilistic model to generate synthetic neural data, addressing limited training samples and enhancing decoding performance. The framework comprises two primary modules: a feature extractor that integrates convolutional neural networks (CNNs) with bidirectional long short-term memory (BiLSTM) networks to capture spatiotemporal neural patterns and a mixture-of-experts (MoEs) Transformer that synthesizes mel-spectrograms from the extracted features. Model training uses a multidomain loss function combining time-domain, frequency-domain, and perceptual components to improve reconstruction fidelity. The framework was evaluated on a 50-word vocabulary using an open-access intracortical dataset recorded from a participant with ALS and a custom electroencephalography (EEG) dataset (EEG2Speech) recorded from a healthy participant. On a fixed data split, the framework achieved word error rates (WERs) of $2.5\\% {\\,}\\pm {\\,}0.7$ % and $3.8\\% {\\,}\\pm {\\,}0.8$ % on the intracortical and EEG2Speech datasets, respectively, demonstrating competitive performance relative to existing neural speech decoding approaches. Under fivefold cross-validation, the WER on the intracortical dataset was $4.3\\% {\\,}\\pm {\\,}1.4$ %. Because the target speech was synthesized from the cue words using Google text-to-speech (gTTS), the framework generates these predefined targets rather than a reconstruction of participants' natural voices. These preliminary findings provide early evidence for neural speech decoding from both invasive and noninvasive recordings. However, further validation in larger cohorts and with participant-specific speech data is necessary to establish the generalizability and clinical applicability of the proposed framework.",
+      "journal": "IEEE transactions on cybernetics",
+      "authors": [
+        "Bui PTM",
+        "Dere MD",
+        "Ali S",
+        "Jo JH",
+        "Lee B"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112173/"
+    },
+    {
+      "id": "pmid-43242092",
+      "pmid": "43242092",
+      "doi": "10.1111/cts.70805",
+      "title": "Randomized, Double-Blind, Placebo-Controlled Study of Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of the PIKfyve Inhibitor VRG50635.",
+      "abstract": "Restoring autophagy impairment implicated in amyotrophic lateral sclerosis by inhibiting PIKfyve, a lipid kinase regulating endolysosomal trafficking and autophagy, may provide therapeutic benefit. This first-in-human, Phase 1, randomized, double-blind, placebo-controlled study evaluated the safety, pharmacokinetics, and pharmacodynamics of VRG50635, an oral prodrug of the brain-penetrating PIKfyve inhibitor VRG50468, in healthy participants. Single oral doses (60-1600 mg) and multiple once-daily doses (200-1200 mg, for up to 14 days) were administered to 76 participants. VRG50635 was generally well tolerated following single doses up to 1600 mg and multiple doses up to 400 mg, with predominantly mild treatment-emergent adverse events. At the highest multiple-dose level (1200 mg), 3 of 10 participants were discontinued due to nausea, malaise, and vomiting. VRG50635 was rapidly converted to VRG50468. Exposure of VRG50468 increased dose-proportionally up to 1000 mg following single dosing and up to 400 mg following multiple dosing, with a pronounced food effect (8-fold high-fat meal; 4.5-fold low-fat meal). Cerebrospinal fluid-to-unbound plasma ratios ranged from 0.083 to 0.134, indicating central nervous system penetration. Plasma glycoprotein nonmetastatic melanoma protein B (GPNMB) showed an exposure-related treatment response, with the largest increase observed at the highest multiple-dose level, where tolerability was limited. GPNMB induction was also observed at lower exposures that were generally well tolerated. Overall, this study informed the exposure range to be evaluated in a subsequent clinical study in people with amyotrophic lateral sclerosis (NCT06215755). Trial Registration: Clinical trial registration: Study VGCS-50635-001 was registered as NL81735.056.22 (September 26, 2022).",
+      "journal": "Clinical and translational science",
+      "authors": [
+        "Smits LMG",
+        "Heuberger JAAC",
+        "Choi I",
+        "Scannevin RH",
+        "Stewart A",
+        "Galemmo RA",
+        "Shook B",
+        "Morimoto B",
+        "Sankar S",
+        "Nanavati P",
+        "Kremer PHC",
+        "Cadavid D"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase I"
+      ],
+      "publishedAt": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242092/"
+    },
+    {
+      "id": "pmid-43168123",
+      "pmid": "43168123",
+      "doi": "10.1111/gtc.70171",
+      "title": "Topological Heterogeneity of Human VAPB Is Associated With Cell-Surface Localization and Extracellular Secretion.",
+      "abstract": "VAMP-associated protein B (VAPB) is an endoplasmic reticulum (ER) membrane protein whose N-terminal major sperm protein (MSP) domain canonically faces the cytoplasm. Although the MSP domain can function extracellularly, how it gains access to the extracellular space remains unclear. Here, we showed that human VAPB adopts distinct membrane topologies in HeLa cells. MSP-containing N-terminal fragments of both VAPB and its paralog VAPA were detected in the extracellular medium, and cell-surface VAPB exposed its N-terminus extracellularly. Split-GFP and selective membrane permeabilization further revealed a subpopulation of ER-localized VAPB, with its MSP domain facing the ER lumen, in addition to the canonical cytoplasm-oriented population. Amyotrophic lateral sclerosis-associated P56S and T46I mutations reduced cell-surface exposure of VAPB, while an ER lumen-oriented population remained detectable. Similarly, deletion of the MSP domain markedly reduced cell-surface localization. These findings reveal the topological heterogeneity of human VAPB and suggest that the ER lumen-oriented population potentially links ER-localized VAPB to its extracellular function.",
+      "journal": "Genes to cells : devoted to molecular & cellular mechanisms",
+      "authors": [
+        "Tando M",
+        "Tamai K",
+        "Chihara T"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168123/"
+    },
+    {
+      "id": "pmid-43262221",
+      "pmid": "43262221",
+      "doi": "10.1177/10966218261520905",
+      "title": "Ketamine-Assisted Psychotherapy for a Patient with Advanced Amyotrophic Lateral Sclerosis and Existential Distress: A Case Report.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease characterized by worsening muscle weakness, paralysis, and eventual death. We present the case of a 38-year-old man with advanced ALS who was quadriplegic and who communicated using an eye gaze device. The patient sought relief of demoralization and depressive symptoms through psychedelic-assisted therapy, along with peace and meaning, prior to his death via Medical Assistance in Dying. The patient underwent two sessions of 75 mg (0.67 mg/kg) intramuscular ketamine, along with preparation and integration therapy sessions, in his hospital room with ongoing ventilation and continuous monitoring of his vital signs. There were no complications, and the intervention led to improvements in his psychological symptoms. To the best of our knowledge, this represents the first documented case of ketamine-assisted psychotherapy for a patient with advanced ALS, which warrants further study as part of holistic palliative care for this population.",
+      "journal": "Journal of palliative medicine",
+      "authors": [
+        "Prosserman A",
+        "Russek S",
+        "Hapke E",
+        "Rosenbaum D"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262221/"
+    },
+    {
+      "id": "pmid-43262076",
+      "pmid": "43262076",
+      "doi": "10.1080/21678421.2026.2784613",
+      "title": "TBK1 -associated ALS in a Norwegian population-based cohort.",
+      "abstract": "Objective: TBK1 variants, inherited in an autosomal dominant manner, are an established cause of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), with considerable clinical heterogeneity. Although TBK1 plays a central role in inflammation and rare biallelic variants have been linked to autoinflammation with arthritis and vasculitis, vascular or inflammatory CNS manifestations have not previously been reported in TBK1 -associated ALS/FTD. This study aimed to characterize the clinical and genetic features of ALS patients carrying TBK1 variants in a Norwegian population-based cohort and to explore associated neuroimaging findings. Methods: Patients were recruited from the nationwide GAIN study (2019-2024). Genetic testing included exome sequencing and C9orf72 analysis. Clinical data were obtained from structured questionnaires, medical records, and assessments by treating neurologists. All available brain magnetic resonance imaging (MRI) scans were reevaluated by an experienced neuroradiologist. Results: Among 605 ALS patients, nine carried six different low-frequency TBK1 variants, of whom seven patients (1.2%) carried likely pathogenic or pathogenic variants. Clinical presentation was variable, with both bulbar and spinal onset and cognitive defects in several patients, including two with clear frontotemporal dementia features. Most patients reported a family history of ALS and/or cognitive disorders. MRI was normal or showed only mild age-related changes in most cases. One patient demonstrated progressive white matter changes and microbleeds, suggestive of vasculopathy. Conclusion: Our findings provide additional clinical and neuroimaging observations in TBK1 -associated ALS. The observed neuroimaging abnormalities in one patient require confirmation in independent cohorts.",
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "authors": [
+        "Høyer H",
+        "Horn MA",
+        "Evjensvold M",
+        "Dahl E",
+        "Demic N",
+        "Lund M",
+        "Malmberg VN",
+        "Novy C",
+        "Morsund ÅH",
+        "Olsen CG",
+        "Kleveland G",
+        "Holmøy T"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262076/"
+    },
+    {
+      "id": "pmid-43258555",
+      "pmid": "43258555",
+      "doi": "10.1016/j.cell.2026.11.039",
+      "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressively fatal neurodegenerative disease with substantial genetic and clinical heterogeneity that impedes therapeutic development. Large-scale multi-tissue genomic resources have transformed the study of neuropsychiatric and neurodegenerative diseases, necessitating a similar resource for ALS. Here, we present the full New York Genome Center (NYGC) ALS Consortium dataset, combining whole-genome sequencing from 4,746 donors and bulk RNA sequencing (RNA-seq) from 2,574 samples across 8 brain and spinal cord regions from 695 donors. Our variant catalog, spanning small variants, structural variants, and short tandem repeats, identified likely pathogenic mutations in 15.6% of ALS cases. Gene expression and mRNA splicing analysis revealed shared and region-specific features, highlighting microglial and T cell dysregulation in the spinal cord. Mapping the genetic regulation of expression and splicing across tissues identified associations with 6 ALS risk loci, whereas allele-specific rare variant analysis detected expression effects for C9orf72 and OPTN. All data are immediately publicly available.",
+      "journal": "Cell",
+      "authors": [
+        "Humphrey J",
+        "Oku A",
+        "Byrska-Bishop M",
+        "Basile AO",
+        "Evani US",
+        "Corvelo A",
+        "Tokolyi A",
+        "Bp K",
+        "Réal A",
+        "Kim Y",
+        "Bond ML",
+        "Clarke WE",
+        "Fu R",
+        "Geiger H",
+        "Chang S",
+        "Naito T",
+        "Jang B",
+        "Musunuri R",
+        "Dredge WH",
+        "Al-Abri R",
+        "Hoover BN",
+        "Manaa D",
+        "McClintock J",
+        "Singh FP",
+        "Pedersen MH",
+        "Runnels A",
+        "Propp N",
+        "Fennessey S",
+        "Won HH",
+        "Zody MC",
+        "Narzisi G",
+        "Robine N",
+        "Lappalainen T",
+        "Fagegaltier D",
+        "Gürsoy G",
+        "Knowles DA",
+        "Raj T",
+        "NYGC ALS Consortium",
+        "Harms MB",
+        "Phatnani H"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publishedAt": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258555/"
+    },
     {
       "id": "pmid-43257946",
       "pmid": "43257946",
@@ -75,6 +259,24 @@
       ],
       "publishedAt": "2026-12-30",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43256690/"
+    },
+    {
+      "id": "pmid-43235607",
+      "pmid": "43235607",
+      "doi": "10.1080/14728222.2026.2784665",
+      "title": "Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers.",
+      "abstract": "Neurodegeneration combines proteostatic, mitochondrial, synaptic and inflammatory disturbances with altered gene regulation. MicroRNAs (miRNAs) function primarily as post-transcriptional regulators; their activity is also governed by intracellular retention, degradation and extracellular export. Whether selective extracellular mature-miRNA export is a therapeutic control point rather than a consequence of injury remains uncertain. We distinguish nuclear precursor-miRNA transport from extracellular release of mature miRNAs and review RNA-binding proteins, sequence motifs, organelle routing and neuron-glia extracellular-vesicle (EV) communication. Mechanisms involving HuR/ELAVL1, HuD/ELAVL4 and other sorting factors are critically assessed. We compare direct miRNA intervention, natural or engineered EVs, selective export modulation and synthetic lipid carriers, emphasizing evidence quality and translational limitations. Selective miRNA routing could act as a cell-state-dependent rheostat, influencing both donor-cell repression and signals reaching recipient cells. This hypothesis remains preclinical. Validation requires causal tests in disease-relevant central nervous system (CNS) models, quantification of functional cargo delivery and recipient-cell target engagement, comparison with synthetic carriers, and reproducible manufacture and safety assessment. Broad EV inhibition or ELAVL suppression is unlikely to provide the necessary selectivity without further mechanistic definition.",
+      "journal": "Expert opinion on therapeutic targets",
+      "authors": [
+        "Mukherjee K",
+        "Bhattacharyya SN"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "publishedAt": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235607/"
     },
     {
       "id": "pmid-43253546",
@@ -214,7 +416,7 @@
       "pmid": "43250917",
       "doi": "10.1016/j.nbd.2026.107739",
       "title": "Motor cortical inhibition and facilitation in amyotrophic lateral sclerosis: a threshold-tracking TMS study.",
-      "abstract": "Cortical hyperexcitability is an important pathophysiological feature of amyotrophic lateral sclerosis (ALS), but the contribution of long-latency inhibitory circuits and their relationship to short-latency inhibitory and facilitatory mechanisms remain incompletely defined. Threshold-tracking transcranial magnetic stimulation was used to assess short-interval intracortical inhibition (SICI), short-interval intracortical facilitation (SICF), long-interval intracortical inhibition (LICI), cortical silent period (CSP) duration, and motor-evoked potential (MEP) amplitude in 28 patients with ALS and 17 neuromuscular disease controls. The temporal profile of LICI differed significantly between ALS and neuromuscular disease controls (diagnosis × ISI interaction, F₅,₂₁₅ = 2.756, P = 0.020), without a significant main effect of diagnosis (F₁,₄₃ = 3.192, P = 0.081). . SICI was markedly reduced across interstimulus intervals of 1-7 ms (P < 0.001), with maximal separation at 3 ms (P < 0.001). CSP duration was shortened and SICF enhanced (both P < 0.001), while MEP/CMAP ratio was increased (P = 0.021). SICI correlated with SICF and CSP duration but not with LICI. A composite model incorporating SICI, LICI, and CSP showed excellent discriminatory performance, driven principally by SICI. Cortical hyperexcitability in ALS reflects is characterised by a non-uniform disturbance of of intracortical inhibitory and facilitatory circuits, with predominant impairment of short-latency inhibition, an altered temporal profile of long-latency inhibition and enhanced facilitation.",
+      "abstract": "Cortical hyperexcitability is an important pathophysiological feature of amyotrophic lateral sclerosis (ALS), but the contribution of long-latency inhibitory circuits and their relationship to short-latency inhibitory and facilitatory mechanisms remain incompletely defined. Threshold-tracking transcranial magnetic stimulation was used to assess short-interval intracortical inhibition (SICI), short-interval intracortical facilitation (SICF), long-interval intracortical inhibition (LICI), cortical silent period (CSP) duration, and motor-evoked potential (MEP) amplitude(MEP/CMAP ratio) in 28 patients with ALS and 17 neuromuscular disease controls. The temporal profile of LICI differed significantly between ALS and neuromuscular disease controls (diagnosis × ISI interaction, F₅,₂₁₅ = 2.756, P = 0.020), without a significant main effect of diagnosis (F₁,₄₃ = 3.192, P = 0.081). SICI was markedly reduced across interstimulus intervals of 1-7 ms (P < 0.001), with maximal separation at 3 ms (P < 0.001). CSP duration was shortened and SICF enhanced (both P < 0.001), while MEP/CMAP ratio was increased (P = 0.021). SICI correlated with SICF and CSP duration but not with LICI. A composite model incorporating SICI, LICI, and CSP showed excellent discriminatory performance, driven principally by SICI. Cortical hyperexcitability in ALS is characterised by a non-uniform disturbance of intracortical inhibitory and facilitatory circuits, with predominant impairment of short-latency inhibition, an altered temporal profile of long-latency inhibition and enhanced facilitation.",
       "journal": "Neurobiology of disease",
       "authors": [
         "Ghapar AA",
@@ -516,24 +718,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43241738/"
     },
     {
-      "id": "pmid-43235607",
-      "pmid": "43235607",
-      "doi": "10.1080/14728222.2026.2784665",
-      "title": "Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers.",
-      "abstract": "Neurodegeneration combines proteostatic, mitochondrial, synaptic and inflammatory disturbances with altered gene regulation. MicroRNAs (miRNAs) function primarily as post-transcriptional regulators; their activity is also governed by intracellular retention, degradation and extracellular export. Whether selective extracellular mature-miRNA export is a therapeutic control point rather than a consequence of injury remains uncertain. We distinguish nuclear precursor-miRNA transport from extracellular release of mature miRNAs and review RNA-binding proteins, sequence motifs, organelle routing and neuron-glia extracellular-vesicle (EV) communication. Mechanisms involving HuR/ELAVL1, HuD/ELAVL4 and other sorting factors are critically assessed. We compare direct miRNA intervention, natural or engineered EVs, selective export modulation and synthetic lipid carriers, emphasizing evidence quality and translational limitations. Selective miRNA routing could act as a cell-state-dependent rheostat, influencing both donor-cell repression and signals reaching recipient cells. This hypothesis remains preclinical. Validation requires causal tests in disease-relevant central nervous system (CNS) models, quantification of functional cargo delivery and recipient-cell target engagement, comparison with synthetic carriers, and reproducible manufacture and safety assessment. Broad EV inhibition or ELAVL suppression is unlikely to provide the necessary selectivity without further mechanistic definition.",
-      "journal": "Expert opinion on therapeutic targets",
-      "authors": [
-        "Mukherjee K",
-        "Bhattacharyya SN"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "publishedAt": "2026-12-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43235607/"
-    },
-    {
       "id": "pmid-43234913",
       "pmid": "43234913",
       "doi": "10.1038/s41564-026-02561-7",
@@ -554,133 +738,6 @@
       ],
       "publishedAt": "2026-12-23",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234913/"
-    },
-    {
-      "id": "pmid-43098724",
-      "pmid": "43098724",
-      "doi": "10.1136/jnnp-2026-340162",
-      "title": "Biobank-scale associations of the AR CAG repeat.",
-      "abstract": "Spinal and bulbar muscular atrophy (SBMA), or Kennedy's disease, is an X-linked neuromuscular disorder caused by CAG trinucleotide repeat expansions exceeding 37 units in the androgen receptor ( AR ) gene. Epidemiological estimates suggest a male prevalence of approximately 1 in 30 000, yet recent genomic studies have uncovered a substantially higher frequency of the pathogenic allele in general populations. We used whole-genome sequencing data together with fluid, imaging and clinical markers from 214 226 male participants in the UK Biobank to estimate the frequency and characterise the biomarker and diagnostic associations of the AR CAG repeat at scale. We identified 56 male carriers of expanded alleles (≥38 CAG repeats), corresponding to a frequency of approximately 1 in 3825 males (95% CI 2946 to 5064). Multivariable linear regression confirmed that increasing CAG repeat length was independently associated with higher serum testosterone and sex hormone-binding globulin, consistent with the binary analysis, and additionally revealed associations with lower creatinine, calcium, phosphate, vitamin D, liver proton density fat fraction, albumin, urate and apolipoprotein B. Carriers received neurological diagnoses earlier (adjusted HR 1.89, 95% CI 1.09 to 3.25). These findings suggest that AR CAG expansion carriers in the general population have a multisystem biomarker profile of androgen insensitivity and earlier neurological diagnoses, supporting a reassessment of SBMA prevalence and penetrance.",
-      "journal": "Journal of neurology, neurosurgery, and psychiatry",
-      "authors": [
-        "Zanovello M",
-        "Choy CH",
-        "Clarkson C",
-        "Chiara Pioli M",
-        "Rizza N",
-        "Ibanez K",
-        "Rinaldi C",
-        "Sorarù G",
-        "Fratta P",
-        "Tucci A"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098724/"
-    },
-    {
-      "id": "pmid-43139656",
-      "pmid": "43139656",
-      "doi": "10.1136/pn-2026-005501",
-      "title": "Camptocormia as the presenting motor manifestation of amyotrophic lateral sclerosis-frontotemporal dementia overlap syndrome.",
-      "abstract": "Camptocormia is characterised by marked anterior flexion of the thoracolumbar spine that resolves in the supine position. It is usually associated with idiopathic Parkinson's disease, axial myopathy and degenerative spinal disease. Although recognised in established amyotrophic lateral sclerosis (ALS), it is rarely the presenting motor manifestation. We describe a patient with ALS-frontotemporal dementia overlap syndrome who developed camptocormia as the first recognisable motor feature following several years of behaviour and cognitive change. This case highlights two important clinical lessons: first, that camptocormia should prompt consideration of ALS; and second, that behavioural and cognitive decline may precede the motor syndrome by several years and be obscured by plausible alternative explanations. From the family's perspective, we also illustrate the burden of diagnostic delay and the importance of timely multidisciplinary support.",
-      "journal": "Practical neurology",
-      "authors": [
-        "White LM",
-        "Athersmith J",
-        "Chhetri SK"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139656/"
-    },
-    {
-      "id": "pmid-43253889",
-      "pmid": "43253889",
-      "doi": "10.1016/j.scr.2026.104161",
-      "title": "Generation of gene-corrected hiPSC lines and isogenic controls from ALS patients harboring SOD1 A5V, TARDBPM337V, and TARDBP N390D mutations.",
-      "abstract": "Mutations in theSOD1 and TARDBP (TDP43) genes cause familial Amyotrophic Lateral Sclerosis (ALS). Mutation-corrected and mutation-retained control lines were generated from three ALS-patient-derived hiPSC lines by correcting SOD1 A5V (c.14C > T); TDP43 M337V (c.1009 A > G), and TDP43 N390D (c.1168 A > G) point mutations using CRISPR/Cas9-mediated homology-directed repair. Quality control confirmed the integrity of the hiPSC lines, which were successfully differentiated into lower motor neurons. These isogenic line pairs provide a platform for investigating ALS disease mechanisms, therapeutic drug screening, and targeted gene therapy development.",
-      "journal": "Stem cell research",
-      "authors": [
-        "Shah DA",
-        "Xiong W",
-        "Meepe I",
-        "Galvez E",
-        "Lopez Pina Y",
-        "Lei S",
-        "Frank A",
-        "Liu C",
-        "Moran R",
-        "Fonseca-Torres T",
-        "Perez A",
-        "Gonzalez C",
-        "Sistrunk T",
-        "Joaquin I",
-        "Dodia R",
-        "Tran R",
-        "Irudayam JI",
-        "Cho P",
-        "Ornelas L",
-        "Rodriguez J",
-        "Sareen D"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43253889/"
-    },
-    {
-      "id": "pmid-43227373",
-      "pmid": "43227373",
-      "doi": "10.2196/90949",
-      "title": "Join MND Research Online Platform Enabling Research Participation for People Living With Motor Neuron Disease in the United Kingdom: Development and Pilot Study.",
-      "abstract": "There are numerous barriers to recruiting and engaging people living with motor neuron disease (MND) or amyotrophic lateral sclerosis in research studies. Some MND research requires in-person participation, which can create obstacles to recruitment and engagement. An online research registry can enhance access to MND research. The objectives were (1) to develop an online research registry for people with MND that supports remote recruitment to research studies and longitudinal patient-reported outcome measure (PROM) completion; (2) to explore how stakeholders assess current barriers to MND research participation and how the online registry can address these; (3) to investigate participant demographics and engagement with the platform in its first 12 months following launch. We describe the development of the Join MND Research platform, including functionality, data management, and governance. User demographics are reported using summary statistics; overall cohort completion rates and mean user completion rates for PROMs were calculated. Semistructured qualitative interviews were conducted with key stakeholders (people living with MND, informal carers, researchers, and industry professionals) to explore perceived utility. Data were analyzed using thematic analysis. In the 12-month pilot phase since its launch in December 2024, 100 people with MND have enrolled in Join MND Research. Nine research studies have used Join MND Research for remote recruitment. A total of 3635 (74.3% of 4893 allocated questionnaires) PROMs were collected in the longitudinal dataset, with an approximately 75% completion rate across the allocated PROMs over 12 months. Interviews with 28 stakeholders revealed four themes: (1) challenges in MND research: the impact of deterioration of health and concerns about the potential burden on participants, even in remote research, due to the number of different opportunities presented; (2) benefits of the Join MND Research platform in overcoming these challenges: a centralized system to standardize recruitment and data collection and to capture valuable longitudinal changes; (3) implementation: the need for clear guidelines, robust regulations, data ownership definitions, and long-term sustainability; (4) future recommendations for Join MND Research: the need for the platform to support hybrid data collection, integrating both remote and in-person methods. Stakeholders supported the need for Join MND Research, recognizing its potential to overcome key barriers in MND research. However, they raised concerns about the potential measurement burden that will need to be considered in the future. The platform is seen as a promising, helpful tool for advancing research and democratizing participation. Future work will evaluate and refine the platform to ensure accessibility and ethical, sustainable operation.",
-      "journal": "JMIR formative research",
-      "authors": [
-        "Fisher E",
-        "Ryan G",
-        "Gates C",
-        "Griffiths AW",
-        "Hobson E",
-        "Young C",
-        "McDermott C",
-        "Knox L"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43227373/"
-    },
-    {
-      "id": "pmid-43241661",
-      "pmid": "43241661",
-      "doi": "10.1016/j.jmr.2026.108235",
-      "title": "Solid-state NMR studies of aggregated forms of the T-cell intracellular Antigen-1 (TIA-1).",
-      "abstract": "The T-cell intracellular antigen-1 (TIA-1) is a multifunctional RNA-binding protein that regulates alternative pre-mRNA splicing in the nucleus, is involved in apoptosis, controls mRNA translation and stability in the cytoplasm, and acts as a core nucleating factor for stress granule assembly during cellular adversity. Mutations in the glutamine-rich domain (QRD) of TIA-1 can lead to amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), promoting phase separation and altering stress granule (SG) dynamics. As model for full-length TIA-1, a construct containing the three RNA recognition motifs RRM1, RRM2 and RRM3, as well as the first 44 residues of the QRD, referred to as RRM123-Q44, is employed. We find that RRM123-Q44 aggregates in a concentration-independent manner, while the aggregation for the QRD peptide Q44 follows the expected concentration dependent primary nucleation behaviour. EM images of Q44 and RRM123-Q44 aggregates yield both droplet-like structures and amyloid fibrils. We employ MAS solid-state NMR to identify the rigid core of these TIA-1 aggregates. By comparison of NMR spectra obtained for RRM123-Q44 and Q44, we find that only very few additional side-chain resonances, in particular serine specific correlations, are observed for RRM123-Q44 in the PDSD experiment. We show by mutation that the linker connecting RRM1 and RRM2 is immobilized and rigid in the solid-state. We further demonstrate that this linker affects the aggregation kinetics of RRM123-Q44. INEPT based experiments suggest that the RRM domains remain folded in the aggregated state. Motivated by this observation, we employ a recently published cryo-EM structure of the QRD to investigate the spatial organization of the RRM domains around a TIA-1 fibril core. Our MD simulations show that the conformational flexibility of the connecting loops allows the folded RRM domains to be accommodated around the densely packed amyloid core. We employ a combination of MAS solid-state NMR, Differential Interference Contrast (DIC) microscopy, Electron Microscopy (EM), Thioflavin T (ThT) aggregation assays and Molecular Dynamics simulations to support our findings.",
-      "journal": "Journal of magnetic resonance (San Diego, Calif. : 1997)",
-      "authors": [
-        "Pradhan T",
-        "Sarkar R",
-        "Kachariya N",
-        "Meighen-Berger KM",
-        "Daripa P",
-        "Häupl M",
-        "Schwierz N",
-        "Feige MJ",
-        "Sattler M",
-        "Reif B"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publishedAt": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241661/"
     }
   ]
 }
